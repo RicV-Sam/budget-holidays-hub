@@ -72,6 +72,7 @@ MOJIBAKE_GUARDED_PAGES = {
 }
 MOJIBAKE_CODEPOINT_MARKERS = tuple(chr(codepoint) for codepoint in (0x00C2, 0x00E2, 0x00F0))
 MOJIBAKE_MARKERS = ("â", "ð", "Â", "ï¸", "�")
+MARKDOWN_FORMATTING = re.compile(r"\*\*[^\s*<](?:[^*<\n]*[^\s*<])?\*\*|__[^\s_<](?:[^_<\n]*[^\s_<])?__")
 
 
 def iter_public_pages():
@@ -171,10 +172,12 @@ def main():
 
         if rel.startswith("guides/") and "last updated" not in lower_html:
             issues.append((rel, "Missing visible 'Last updated' marker"))
-        if re.search(r"\*\*[^*]+\*\*|__[^_]+__", html):
+        if MARKDOWN_FORMATTING.search(html):
             issues.append((rel, "Visible Markdown formatting artifact found"))
         if any(marker in html for marker in MOJIBAKE_MARKERS + MOJIBAKE_CODEPOINT_MARKERS):
             issues.append((rel, "Visible mojibake/encoding artifact found"))
+        if re.search(r"[\u00c3\u00c4\u00c5][\u0080-\u00bf\u2010-\u203f]", html):
+            issues.append((rel, "Corrupted UTF-8 place-name bytes found"))
         if '<html lang="en-GB"' not in html:
             issues.append((rel, 'Document language is not "en-GB"'))
         if 'class="site-nav"' in html and 'href="/visit-uk/"' not in html:

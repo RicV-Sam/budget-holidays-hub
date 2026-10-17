@@ -1,0 +1,619 @@
+{
+  "date": "2026-10-17",
+  "base_url": "http://127.0.0.1:8768",
+  "artifact": "_site",
+  "checks": [
+    {
+      "width": 1440,
+      "route": "/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/calculator/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/planner/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheap-holidays-paris-from-uk/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/greece-vs-turkey-all-inclusive/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheap-holidays-new-york-from-uk/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheapest-holiday-destinations-from-uk-2026/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/visit-uk/lands-end-cornwall-on-a-budget/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/visit-uk/uk-trip-cost-7-days/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheap-family-holidays-spain/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheap-holidays-spain-june/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheap-holidays-spain-september/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheapest-places-to-holiday-in-spain/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheap-all-inclusive-holidays-uk/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheapest-holidays-under-500-uk/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/guides/cheapest-winter-sun-destinations-uk/",
+      "status": 200,
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/calculator/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/planner/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheap-holidays-paris-from-uk/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/greece-vs-turkey-all-inclusive/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheap-holidays-new-york-from-uk/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheapest-holiday-destinations-from-uk-2026/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/visit-uk/lands-end-cornwall-on-a-budget/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/visit-uk/uk-trip-cost-7-days/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheap-family-holidays-spain/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheap-holidays-spain-june/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheap-holidays-spain-september/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheapest-places-to-holiday-in-spain/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheap-all-inclusive-holidays-uk/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheapest-holidays-under-500-uk/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/guides/cheapest-winter-sun-destinations-uk/",
+      "status": 200,
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/calculator/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/planner/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheap-holidays-paris-from-uk/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/greece-vs-turkey-all-inclusive/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheap-holidays-new-york-from-uk/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheapest-holiday-destinations-from-uk-2026/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/visit-uk/lands-end-cornwall-on-a-budget/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/visit-uk/uk-trip-cost-7-days/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheap-family-holidays-spain/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheap-holidays-spain-june/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheap-holidays-spain-september/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheapest-places-to-holiday-in-spain/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheap-all-inclusive-holidays-uk/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheapest-holidays-under-500-uk/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/guides/cheapest-winter-sun-destinations-uk/",
+      "status": 200,
+      "client": 376,
+      "scroll": 376,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/calculator/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/planner/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheap-holidays-paris-from-uk/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/greece-vs-turkey-all-inclusive/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheap-holidays-new-york-from-uk/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheapest-holiday-destinations-from-uk-2026/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/visit-uk/lands-end-cornwall-on-a-budget/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/visit-uk/uk-trip-cost-7-days/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheap-family-holidays-spain/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheap-holidays-spain-june/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheap-holidays-spain-september/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheapest-places-to-holiday-in-spain/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheap-all-inclusive-holidays-uk/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheapest-holidays-under-500-uk/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/guides/cheapest-winter-sun-destinations-uk/",
+      "status": 200,
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "brokenImages": []
+    }
+  ]
+}

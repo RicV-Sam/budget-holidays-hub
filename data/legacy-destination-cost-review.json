@@ -1,0 +1,1521 @@
+{
+  "review_date": "2026-10-17",
+  "findings": [
+    "BHH-01",
+    "BHH-02"
+  ],
+  "baseline": "fc9064c",
+  "earliest_reachable_import": "3745162257860e12fc45e0977cc63f75f7ffed46",
+  "source_status": "Committed static HTML; no destination generator or dated quote dataset recovered in current files or reachable git history. Equality is observed; original mapping cause is unknown.",
+  "policy": "Do not treat observed_legacy_costs as usable price data or as illustrative assumptions. New prices require dated source records and explicit party/room/person/day/night scope.",
+  "pages": [
+    {
+      "path": "guides/cheap-holidays-albania-from-uk/index.html",
+      "destination": "Albania",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£48-£124",
+          "£150"
+        ],
+        "Accommodation (per night)": [
+          "£32",
+          "£92"
+        ],
+        "Food (per day)": [
+          "£32",
+          "£59"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-amsterdam-from-uk/index.html",
+      "destination": "Amsterdam",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£134",
+          "£131"
+        ],
+        "Accommodation (per night)": [
+          "£72",
+          "£125"
+        ],
+        "Food (per day)": [
+          "£72",
+          "£105"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-bali-from-uk/index.html",
+      "destination": "Bali",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£580-£920",
+          "£665"
+        ],
+        "Accommodation (per night)": [
+          "£25",
+          "£62"
+        ],
+        "Food (per day)": [
+          "£25",
+          "£60"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-barbados-from-uk/index.html",
+      "destination": "Barbados",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£520-£870",
+          "£618"
+        ],
+        "Accommodation (per night)": [
+          "£58",
+          "£110"
+        ],
+        "Food (per day)": [
+          "£58",
+          "£73"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-bruges-from-uk/index.html",
+      "destination": "Bruges",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£58-£114",
+          "£169"
+        ],
+        "Accommodation (per night)": [
+          "£62",
+          "£113"
+        ],
+        "Food (per day)": [
+          "£62",
+          "£91"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-bulgaria-from-uk/index.html",
+      "destination": "Bulgaria",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£148",
+          "£122"
+        ],
+        "Accommodation (per night)": [
+          "£32",
+          "£68"
+        ],
+        "Food (per day)": [
+          "£32",
+          "£48"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-cambodia-from-uk/index.html",
+      "destination": "Cambodia",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£600-£970",
+          "£667"
+        ],
+        "Accommodation (per night)": [
+          "£22",
+          "£72"
+        ],
+        "Food (per day)": [
+          "£22",
+          "£46"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-canary-islands-from-uk/index.html",
+      "destination": "Canary Islands",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£78-£178",
+          "£218"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£85"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£74"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-cape-verde-from-uk/index.html",
+      "destination": "Cape Verde",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£295-£540",
+          "£402"
+        ],
+        "Accommodation (per night)": [
+          "£42",
+          "£98"
+        ],
+        "Food (per day)": [
+          "£42",
+          "£76"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-corfu-from-uk/index.html",
+      "destination": "Corfu",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£158",
+          "£196"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£88"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£81"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-croatia-from-uk/index.html",
+      "destination": "Croatia",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£78-£168",
+          "£206"
+        ],
+        "Accommodation (per night)": [
+          "£57",
+          "£127"
+        ],
+        "Food (per day)": [
+          "£57",
+          "£82"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-cyprus-all-inclusive-from-uk/index.html",
+      "destination": "Cyprus",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£88-£198",
+          "£175"
+        ],
+        "Accommodation (per night)": [
+          "£52",
+          "£116"
+        ],
+        "Food (per day)": [
+          "£52",
+          "£81"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-cyprus-from-uk/index.html",
+      "destination": "Cyprus",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£88-£198",
+          "£227"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£79"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£71"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-dominican-republic-from-uk/index.html",
+      "destination": "Dominican Republic",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£500-£800",
+          "£632"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£110"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£81"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-dubai-from-uk/index.html",
+      "destination": "Dubai",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£335-£595",
+          "£472"
+        ],
+        "Accommodation (per night)": [
+          "£62",
+          "£123"
+        ],
+        "Food (per day)": [
+          "£62",
+          "£85"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-dubrovnik-from-uk/index.html",
+      "destination": "Dubrovnik",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£78-£178",
+          "£228"
+        ],
+        "Accommodation (per night)": [
+          "£72",
+          "£112"
+        ],
+        "Food (per day)": [
+          "£72",
+          "£95"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-egypt-from-uk/index.html",
+      "destination": "Egypt",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£235-£465",
+          "£303"
+        ],
+        "Accommodation (per night)": [
+          "£32",
+          "£70"
+        ],
+        "Food (per day)": [
+          "£32",
+          "£66"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-florence-from-uk/index.html",
+      "destination": "Florence",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£148",
+          "£125"
+        ],
+        "Accommodation (per night)": [
+          "£67",
+          "£127"
+        ],
+        "Food (per day)": [
+          "£67",
+          "£90"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-florida-from-uk/index.html",
+      "destination": "Florida",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£440-£740",
+          "£544"
+        ],
+        "Accommodation (per night)": [
+          "£77",
+          "£133"
+        ],
+        "Food (per day)": [
+          "£77",
+          "£104"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-fuerteventura-from-uk/index.html",
+      "destination": "Fuerteventura",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£75-£171",
+          "£199"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£116"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£71"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-gran-canaria-from-uk/index.html",
+      "destination": "Gran Canaria",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£78-£178",
+          "£192"
+        ],
+        "Accommodation (per night)": [
+          "£51",
+          "£111"
+        ],
+        "Food (per day)": [
+          "£51",
+          "£85"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-greece-all-inclusive-from-uk/index.html",
+      "destination": "Greece",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£78-£188",
+          "£222"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£94"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£65"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-ibiza-from-uk/index.html",
+      "destination": "Ibiza",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£65-£152",
+          "£194"
+        ],
+        "Accommodation (per night)": [
+          "£68",
+          "£109"
+        ],
+        "Food (per day)": [
+          "£68",
+          "£91"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-indonesia-from-uk/index.html",
+      "destination": "Indonesia",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£575-£975",
+          "£647"
+        ],
+        "Accommodation (per night)": [
+          "£27",
+          "£96"
+        ],
+        "Food (per day)": [
+          "£27",
+          "£45"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-italy-all-inclusive-from-uk/index.html",
+      "destination": "Italy",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£158",
+          "£160"
+        ],
+        "Accommodation (per night)": [
+          "£62",
+          "£116"
+        ],
+        "Food (per day)": [
+          "£62",
+          "£95"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-italy-from-uk/index.html",
+      "destination": "Italy",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£158",
+          "£159"
+        ],
+        "Accommodation (per night)": [
+          "£67",
+          "£115"
+        ],
+        "Food (per day)": [
+          "£67",
+          "£92"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-jamaica-from-uk/index.html",
+      "destination": "Jamaica",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£525-£875",
+          "£612"
+        ],
+        "Accommodation (per night)": [
+          "£58",
+          "£107"
+        ],
+        "Food (per day)": [
+          "£58",
+          "£93"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-kos-from-uk/index.html",
+      "destination": "Kos",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£75-£165",
+          "£162"
+        ],
+        "Accommodation (per night)": [
+          "£42",
+          "£89"
+        ],
+        "Food (per day)": [
+          "£42",
+          "£58"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-krakow-from-uk/index.html",
+      "destination": "Krakow",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£48-£115",
+          "£158"
+        ],
+        "Accommodation (per night)": [
+          "£32",
+          "£69"
+        ],
+        "Food (per day)": [
+          "£32",
+          "£57"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-lanzarote-from-uk/index.html",
+      "destination": "Lanzarote",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£81-£181",
+          "£132"
+        ],
+        "Accommodation (per night)": [
+          "£51",
+          "£116"
+        ],
+        "Food (per day)": [
+          "£51",
+          "£66"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-las-vegas-from-uk/index.html",
+      "destination": "Las Vegas",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£475-£775",
+          "£543"
+        ],
+        "Accommodation (per night)": [
+          "£88",
+          "£129"
+        ],
+        "Food (per day)": [
+          "£88",
+          "£103"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-los-angeles-from-uk/index.html",
+      "destination": "Los Angeles",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£475-£775",
+          "£544"
+        ],
+        "Accommodation (per night)": [
+          "£88",
+          "£140"
+        ],
+        "Food (per day)": [
+          "£88",
+          "£117"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-madeira-from-uk/index.html",
+      "destination": "Madeira",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£88-£188",
+          "£160"
+        ],
+        "Accommodation (per night)": [
+          "£52",
+          "£121"
+        ],
+        "Food (per day)": [
+          "£52",
+          "£73"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-malaysia-from-uk/index.html",
+      "destination": "Malaysia",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£545-£875",
+          "£631"
+        ],
+        "Accommodation (per night)": [
+          "£27",
+          "£68"
+        ],
+        "Food (per day)": [
+          "£27",
+          "£49"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-mallorca-from-uk/index.html",
+      "destination": "Mallorca",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£61-£148",
+          "£114"
+        ],
+        "Accommodation (per night)": [
+          "£57",
+          "£118"
+        ],
+        "Food (per day)": [
+          "£57",
+          "£81"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-malta-from-uk/index.html",
+      "destination": "Malta",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£158",
+          "£150"
+        ],
+        "Accommodation (per night)": [
+          "£52",
+          "£98"
+        ],
+        "Food (per day)": [
+          "£52",
+          "£73"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-menorca-from-uk/index.html",
+      "destination": "Menorca",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£168",
+          "£117"
+        ],
+        "Accommodation (per night)": [
+          "£57",
+          "£119"
+        ],
+        "Food (per day)": [
+          "£57",
+          "£83"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-mexico-from-uk/index.html",
+      "destination": "Mexico",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£475-£775",
+          "£542"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£95"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£70"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-morocco-from-uk/index.html",
+      "destination": "Morocco",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£88-£198",
+          "£185"
+        ],
+        "Accommodation (per night)": [
+          "£37",
+          "£99"
+        ],
+        "Food (per day)": [
+          "£37",
+          "£72"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-new-york-from-uk/index.html",
+      "destination": "New York",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£400-£670",
+          "£541"
+        ],
+        "Accommodation (per night)": [
+          "£105",
+          "£165"
+        ],
+        "Food (per day)": [
+          "£105",
+          "£139"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-paris-from-uk/index.html",
+      "destination": "Paris",
+      "handler": "factual-priority",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£58-£138",
+          "£160"
+        ],
+        "Accommodation (per night)": [
+          "£72",
+          "£121"
+        ],
+        "Food (per day)": [
+          "£72",
+          "£91"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-portugal-all-inclusive-from-uk/index.html",
+      "destination": "Portugal",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£158",
+          "£159"
+        ],
+        "Accommodation (per night)": [
+          "£52",
+          "£90"
+        ],
+        "Food (per day)": [
+          "£52",
+          "£86"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-portugal-from-uk/index.html",
+      "destination": "Portugal",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£158",
+          "£199"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£88"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£80"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-rhodes-from-uk/index.html",
+      "destination": "Rhodes",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£78-£168",
+          "£143"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£110"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£72"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-santorini-from-uk/index.html",
+      "destination": "Santorini",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£88-£218",
+          "£131"
+        ],
+        "Accommodation (per night)": [
+          "£82",
+          "£136"
+        ],
+        "Food (per day)": [
+          "£82",
+          "£101"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-seychelles-from-uk/index.html",
+      "destination": "Seychelles",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£625-£925",
+          "£696"
+        ],
+        "Accommodation (per night)": [
+          "£62",
+          "£102"
+        ],
+        "Food (per day)": [
+          "£62",
+          "£83"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-sharm-el-sheikh-from-uk/index.html",
+      "destination": "Sharm el-Sheikh",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£265-£495",
+          "£315"
+        ],
+        "Accommodation (per night)": [
+          "£37",
+          "£81"
+        ],
+        "Food (per day)": [
+          "£37",
+          "£71"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-singapore-from-uk/index.html",
+      "destination": "Singapore",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£575-£875",
+          "£619"
+        ],
+        "Accommodation (per night)": [
+          "£58",
+          "£115"
+        ],
+        "Food (per day)": [
+          "£58",
+          "£78"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-south-africa-from-uk/index.html",
+      "destination": "South Africa",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£600-£910",
+          "£668"
+        ],
+        "Accommodation (per night)": [
+          "£42",
+          "£86"
+        ],
+        "Food (per day)": [
+          "£42",
+          "£76"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-spain-all-inclusive-from-uk/index.html",
+      "destination": "Spain",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£65-£148",
+          "£162"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£113"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£70"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-split-from-uk/index.html",
+      "destination": "Split",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£78-£168",
+          "£179"
+        ],
+        "Accommodation (per night)": [
+          "£57",
+          "£94"
+        ],
+        "Food (per day)": [
+          "£57",
+          "£91"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-sri-lanka-from-uk/index.html",
+      "destination": "Sri Lanka",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£600-£900",
+          "£649"
+        ],
+        "Accommodation (per night)": [
+          "£25",
+          "£55"
+        ],
+        "Food (per day)": [
+          "£25",
+          "£60"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-thailand-from-uk/index.html",
+      "destination": "Thailand",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£450-£850",
+          "£528"
+        ],
+        "Accommodation (per night)": [
+          "£25",
+          "£76"
+        ],
+        "Food (per day)": [
+          "£25",
+          "£40"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-tunisia-from-uk/index.html",
+      "destination": "Tunisia",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£185-£355",
+          "£262"
+        ],
+        "Accommodation (per night)": [
+          "£32",
+          "£94"
+        ],
+        "Food (per day)": [
+          "£32",
+          "£49"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-turkey-all-inclusive-from-uk/index.html",
+      "destination": "Turkey",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£98-£198",
+          "£199"
+        ],
+        "Accommodation (per night)": [
+          "£37",
+          "£83"
+        ],
+        "Food (per day)": [
+          "£37",
+          "£61"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-venice-from-uk/index.html",
+      "destination": "Venice",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£48-£118",
+          "£156"
+        ],
+        "Accommodation (per night)": [
+          "£77",
+          "£118"
+        ],
+        "Food (per day)": [
+          "£77",
+          "£110"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-vietnam-from-uk/index.html",
+      "destination": "Vietnam",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£500-£880",
+          "£572"
+        ],
+        "Accommodation (per night)": [
+          "£22",
+          "£85"
+        ],
+        "Food (per day)": [
+          "£22",
+          "£57"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    },
+    {
+      "path": "guides/cheap-holidays-zante-from-uk/index.html",
+      "destination": "Zante",
+      "handler": "shared-content",
+      "status": "unsupported-amounts-withdrawn",
+      "observed_legacy_costs": {
+        "Flights (Return)": [
+          "£68-£158",
+          "£186"
+        ],
+        "Accommodation (per night)": [
+          "£47",
+          "£79"
+        ],
+        "Food (per day)": [
+          "£47",
+          "£74"
+        ],
+        "Transport (Daily)": [
+          "£5-£15",
+          "£25-£50"
+        ]
+      },
+      "quote_records": [],
+      "limitation": "No dated quotes or intended room/person cost mapping recovered. Remaining destination facts require separate source review."
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "html_routes": 171,
+  "noindex_routes": 53,
+  "base": "http://127.0.0.1:8768",
+  "results": [
+    {
+      "path": "/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/affiliate-disclosure/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/calculator/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/editorial-standards/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/how-we-research/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/make-money-for-travel/affiliate-marketing-for-travel-fund-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/ai-tools-vs-side-hustles-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/best-ai-tools-to-make-money-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/best-ai-tools-to-make-money-online-2026-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/best-side-hustles-uk-2026-ranked.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/content-writing-side-hustle-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/delivery-apps-to-save-for-holiday-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/earn-500-fast-uk-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/freelance-jobs-for-travel-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/freelancing-for-travel-income.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/how-to-make-500-for-travel-2026.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/how-to-make-money-for-travel-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/how-to-make-money-online-uk-beginners-2026.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/make-money-fast-for-holiday-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/make-money-online-uk-beginners-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/no-experience-remote-work-for-travel-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/online-tutoring-to-fund-travel-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/passive-income-for-travel-beginners-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/passive-income-ideas-for-travel-2026.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/pet-sitting-and-dog-walking-for-travel-money-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/print-on-demand-for-travel-fund-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/remote-jobs-to-fund-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/remote-jobs-to-travel-the-world-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/reselling-items-to-fund-travel-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/sell-digital-products-for-travel-income-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/side-hustles-to-fund-holidays-uk-2026.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/side-hustles-to-pay-for-holidays.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/side-hustles-vs-freelancing-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/side-hustles-vs-passive-income-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/social-media-management-for-travel-income-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/virtual-assistant-work-for-travel-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/make-money-for-travel/weekend-side-hustles-for-travel-fund-uk.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/planner/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/privacy/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/taste-the-world/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/terms/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/videos/ai-tools-to-make-money-2026.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/videos/best-side-hustles-uk-2026.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/videos/how-to-make-500-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/videos/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/videos/passive-income-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/videos/remote-jobs-for-travel.html",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/visit-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/avoid-motorway-fuel-prices/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/best-uk-airport-for-your-itinerary/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/car-hire-and-driving-in-the-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/choosing-uk-accommodation/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/contactless-or-oyster-for-visitors/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/family-and-accessible-airport-transfers/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/first-24-hours-in-the-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/gatwick-airport-to-london/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/heathrow-airport-to-london/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/lands-end-cornwall-on-a-budget/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/london-on-a-budget/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/supermarkets-for-tourists/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/uk-eta-or-visitor-visa/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/uk-itinerary-7-days-without-car/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/visit-uk/uk-trip-cost-7-days/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/taste-the-world/indian-recipes/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/thai-recipes/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/thai-recipes/chicken-satay/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/thai-recipes/pad-thai/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/thai-recipes/thai-basil-chicken/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/thai-recipes/thai-green-curry/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/thai-recipes/thai-red-curry/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/indian-recipes/butter-chicken/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/indian-recipes/chana-masala/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/indian-recipes/chicken-tikka-masala/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/indian-recipes/dal-tadka/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/taste-the-world/indian-recipes/goan-fish-curry/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/guides/best-travel-booking-websites-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/budget-family-beach-holidays-europe/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-all-inclusive-holidays-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-family-holidays-spain/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-albania-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-algarve-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-amsterdam-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-antalya-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-bali-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-barbados-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-barcelona-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-bruges-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-budapest-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-bulgaria-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-cambodia-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-canary-islands-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-cape-verde-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-corfu-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-crete-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-croatia-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-cyprus-all-inclusive-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-cyprus-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-dominican-republic-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-dubai-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-dubrovnik-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-egypt-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-florence-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-florida-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-fuerteventura-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-gran-canaria-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-greece-all-inclusive-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-greece-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-ibiza-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-indonesia-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-italy-all-inclusive-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-italy-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-jamaica-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-kos-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-krakow-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-lanzarote-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-las-vegas-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-los-angeles-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-madeira-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-malaysia-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-mallorca-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-malta-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-marrakech-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-mauritius-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-menorca-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-mexico-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-morocco-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-new-york-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-paris-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-portugal-all-inclusive-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-portugal-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-prague-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-rhodes-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-rome-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-santorini-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-seychelles-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-sharm-el-sheikh-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-singapore-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-south-africa-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-spain-all-inclusive-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-spain-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-spain-june/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-spain-september/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-split-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-sri-lanka-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-tenerife-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-thailand-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-tunisia-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-turkey-all-inclusive-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-turkey-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-venice-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-vietnam-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheap-holidays-zante-from-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheapest-holiday-destinations-from-uk-2026/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheapest-holidays-under-500-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheapest-places-to-holiday-in-spain/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheapest-time-to-book-flights-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/cheapest-winter-sun-destinations-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/free-audiobook-trial-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/greece-vs-turkey-all-inclusive/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/last-minute-holiday-deals-strategy/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/prague-vs-budapest/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/spain-budget-holidays/",
+      "status": 200,
+      "noindex": true
+    },
+    {
+      "path": "/guides/spain-vs-greece-holidays/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/spain-vs-portugal-holidays/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/tenerife-vs-antalya-winter-sun/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/travel-essentials-amazon-uk/",
+      "status": 200,
+      "noindex": false
+    },
+    {
+      "path": "/guides/turkey-vs-spain-all-inclusive/",
+      "status": 200,
+      "noindex": false
+    }
+  ]
+}

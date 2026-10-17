@@ -31,6 +31,7 @@ jobs:
 
       - name: Check SEO and sitemap before publishing
         run: |
+          npm test
           npm run audit:seo
           python sitemap_gen.py
           git diff --exit-code -- sitemap.xml

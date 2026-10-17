@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-10-17",
+  "purpose": "Source and dependency ledger; not a live fare feed. Dated claims must be rechecked before changing copy. This file is not used to fabricate checked badges.",
+  "claims": [
+    {
+      "id": "tfl-bus-current",
+      "status": "confirmed",
+      "value": {
+        "single": 1.75,
+        "daily_cap": 5.25
+      },
+      "currency": "GBP",
+      "unit": "adult pay as you go bus/tram",
+      "effective_to": "2026-10-31",
+      "checked_on": "2026-10-17",
+      "source": "https://tfl.gov.uk/fares/find-fares/bus-and-tram-fares",
+      "pages": [
+        "visit-uk/london-on-a-budget/index.html"
+      ],
+      "next_review_on": "2026-11-01"
+    },
+    {
+      "id": "tfl-bus-announced",
+      "status": "confirmed-announcement",
+      "value": {
+        "single": 1.85,
+        "daily_cap": 5.55
+      },
+      "currency": "GBP",
+      "unit": "adult pay as you go bus/tram",
+      "effective_from": "2026-11-01",
+      "checked_on": "2026-10-17",
+      "source": "https://tfl.gov.uk/fares/find-fares/bus-and-tram-fares",
+      "pages": [
+        "visit-uk/london-on-a-budget/index.html"
+      ],
+      "next_review_on": "2026-11-01"
+    },
+    {
+      "id": "lands-end-current-parking",
+      "status": "confirmed-published-tariff",
+      "value": {
+        "full_day": 7.5,
+        "evening": 4.5
+      },
+      "currency": "GBP",
+      "unit": "car, published seasonal conditions apply",
+      "effective_from": null,
+      "checked_on": "2026-10-17",
+      "source": "https://landsend-landmark.co.uk/plan-your-visit/",
+      "pages": [
+        "visit-uk/lands-end-cornwall-on-a-budget/index.html"
+      ],
+      "limits": "Historic August guide prices retained separately; not a new receipt or visit."
+    },
+    {
+      "id": "paris-metro-train-rer",
+      "status": "confirmed-published-tariff",
+      "value": 2.55,
+      "currency": "EUR",
+      "unit": "one full-fare Metro-Train-RER ticket",
+      "effective_from": null,
+      "checked_on": "2026-10-17",
+      "source": "https://www.iledefrance-mobilites.fr/en/titres-et-tarifs/detail/ticket-metro-train-rer",
+      "pages": [
+        "guides/cheap-holidays-paris-from-uk/index.html"
+      ],
+      "limits": "Airports and bus/tram not included; not a daily budget."
+    },
+    {
+      "id": "greece-four-star-fee",
+      "status": "confirmed-operator-rate-guide",
+      "value": {
+        "april_october": 10,
+        "november_march": 3
+      },
+      "currency": "EUR",
+      "unit": "one four-star hotel room per night",
+      "effective_from": null,
+      "checked_on": "2026-10-17",
+      "source": "https://www.jet2holidays.com/en/in-resort-fees",
+      "authority_context": "https://aade.gr/en/climate-crisis-resilience-fee-issuance-statement",
+      "pages": [
+        "guides/greece-vs-turkey-all-inclusive/index.html"
+      ],
+      "limits": "Check actual hotel category, nights and seasonal boundary; no conversion to GBP."
+    },
+    {
+      "id": "uk-ground-example",
+      "status": "illustrative",
+      "currency": "GBP",
+      "unit": "one room/night; daily rates per person; other quotes per party",
+      "checked_on": "2026-10-17",
+      "source_file": "assets/js/budget-model.js",
+      "generator": "scripts/build-budget-tools.mjs",
+      "pages": [
+        "calculator/index.html",
+        "planner/index.html",
+        "visit-uk/uk-trip-cost-7-days/index.html"
+      ],
+      "limits": "Seven days/six nights. Excludes international flights, bags and required extras. Not a market average."
+    },
+    {
+      "id": "legacy-destination-prices",
+      "status": "withdrawn-unverified",
+      "value": null,
+      "unit": "original room/person and day/night mapping unrecoverable",
+      "source_file": "data/legacy-destination-cost-review.json",
+      "checked_on": "2026-10-17",
+      "pages_manifest": "data/legacy-destination-cost-review.json",
+      "limits": "58 original table pairs are provenance, not current prices or presets."
+    }
+  ]
+}

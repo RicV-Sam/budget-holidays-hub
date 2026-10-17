@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://budgetholidayshub.com/assets/images/turkey-budget-travel.jpg",
+    "status": 200,
+    "content_type": "image/jpeg"
+  },
+  {
+    "url": "https://budgetholidayshub.com/assets/images/cyprus-budget-travel.jpg",
+    "status": 200,
+    "content_type": "image/jpeg"
+  },
+  {
+    "url": "https://budgetholidayshub.com/assets/images/greece-budget-travel.jpg",
+    "status": 200,
+    "content_type": "image/jpeg"
+  },
+  {
+    "url": "https://budgetholidayshub.com/assets/images/italy-budget-travel.jpg",
+    "status": 200,
+    "content_type": "image/jpeg"
+  },
+  {
+    "url": "https://budgetholidayshub.com/assets/images/portugal-budget-travel.jpg",
+    "status": 200,
+    "content_type": "image/jpeg"
+  },
+  {
+    "url": "https://budgetholidayshub.com/assets/images/spain-budget-travel.jpg",
+    "status": 200,
+    "content_type": "image/jpeg"
+  }
+]

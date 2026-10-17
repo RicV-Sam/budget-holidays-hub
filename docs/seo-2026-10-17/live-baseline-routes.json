@@ -1,0 +1,155 @@
+{
+  "checked_date": "2026-10-17",
+  "routes": [
+    {
+      "url": "https://budgetholidayshub.com/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/"
+      ],
+      "robots": []
+    },
+    {
+      "url": "https://budgetholidayshub.com/index.html",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/index.html",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/"
+      ],
+      "robots": []
+    },
+    {
+      "url": "https://budgetholidayshub.com/guides/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/guides/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/guides/"
+      ],
+      "robots": []
+    },
+    {
+      "url": "https://budgetholidayshub.com/guides/index.html",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/guides/index.html",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/guides/"
+      ],
+      "robots": []
+    },
+    {
+      "url": "https://budgetholidayshub.com/guides/cheap-holidays-paris-from-uk/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/guides/cheap-holidays-paris-from-uk/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/guides/cheap-holidays-paris-from-uk/"
+      ],
+      "robots": []
+    },
+    {
+      "url": "https://budgetholidayshub.com/guides/cheap-holidays-paris-from-uk",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/guides/cheap-holidays-paris-from-uk/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/guides/cheap-holidays-paris-from-uk/"
+      ],
+      "robots": []
+    },
+    {
+      "url": "https://budgetholidayshub.com/guides/cheap-holidays-spain-june/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/guides/cheap-holidays-spain-june/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/guides/cheap-holidays-spain-june/"
+      ],
+      "robots": [
+        "index, follow"
+      ]
+    },
+    {
+      "url": "https://budgetholidayshub.com/calculator/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/calculator/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/calculator/"
+      ],
+      "robots": []
+    },
+    {
+      "url": "https://budgetholidayshub.com/planner/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/planner/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/planner/"
+      ],
+      "robots": []
+    },
+    {
+      "url": "https://budgetholidayshub.com/make-money-for-travel/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/make-money-for-travel/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/make-money-for-travel/"
+      ],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "url": "https://budgetholidayshub.com/taste-the-world/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/taste-the-world/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/taste-the-world/"
+      ],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "url": "https://budgetholidayshub.com/videos/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/videos/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/videos/"
+      ],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "url": "https://budgetholidayshub.com/guides/spain-budget-holidays/",
+      "status": 200,
+      "final_url": "https://budgetholidayshub.com/guides/spain-budget-holidays/",
+      "server": "GitHub.com",
+      "canonical": [
+        "https://budgetholidayshub.com/guides/cheap-holidays-spain-from-uk/"
+      ],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "url": "https://budgetholidayshub.com/seo-evidence-negative-control-20261017/",
+      "status": 404,
+      "final_url": "https://budgetholidayshub.com/seo-evidence-negative-control-20261017/"
+    },
+    {
+      "url": "https://budgetholidayshub.com/guides/seo-evidence-negative-control-20261017/",
+      "status": 404,
+      "final_url": "https://budgetholidayshub.com/guides/seo-evidence-negative-control-20261017/"
+    }
+  ]
+}

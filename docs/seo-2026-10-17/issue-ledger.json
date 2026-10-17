@@ -1,0 +1,182 @@
+[
+  {
+    "id": "BHH-01",
+    "batch": "A",
+    "label": "Observed pattern",
+    "status": "Implemented; original cause unknown",
+    "evidence_and_cause": "58 matching pairs reproduced. Static HTML already contains them in earliest import; no recoverable generator/pricing dataset. Withdraw unsupported values consistently rather than infer source mapping.",
+    "records": "data/legacy-destination-cost-review.json; shared-content.md; factual-sources.md",
+    "validation": "6 content regressions and distinct room/food numeric fixture"
+  },
+  {
+    "id": "BHH-02",
+    "batch": "A",
+    "label": "Confirmed",
+    "status": "Implemented for repeated/priority claims; broader research partial",
+    "evidence_and_cause": "Unrecorded recent-check, ranking, visit, price, percentage and booking-window claims withdrawn in shared family/priority pages. Remaining qualitative destination advice is not certified current.",
+    "records": "shared-content.md; review-cleanup.json",
+    "validation": "Source/FAQ/schema checks; independent content review"
+  },
+  {
+    "id": "BHH-03",
+    "batch": "A",
+    "label": "Confirmed",
+    "status": "Implemented",
+    "evidence_and_cause": "Paris museum/ticket guidance, booking windows/hidden-city advice and winter guarantees corrected from current primary sources.",
+    "records": "factual-sources.md",
+    "validation": "Scoped fact/link/schema checks and rendered pages"
+  },
+  {
+    "id": "BHH-04",
+    "batch": "A/B",
+    "label": "Confirmed",
+    "status": "Implemented",
+    "evidence_and_cause": "Current parking published tariffs separated from August experience; harbour tariff unknown; walking alternatives scoped. London bus current/future effective dates explicit.",
+    "records": "factual-sources.md; ../../data/travel-claims.json",
+    "validation": "Preserved five visit images/date; source date/unit checks"
+  },
+  {
+    "id": "BHH-05",
+    "batch": "A",
+    "label": "Confirmed",
+    "status": "Implemented",
+    "evidence_and_cause": "Six absent Article image paths replaced by existing country images already shown in those guides.",
+    "records": "technical-changes.json",
+    "validation": "All main-host body/metadata/schema assets resolve in source and _site"
+  },
+  {
+    "id": "BHH-06",
+    "batch": "A",
+    "label": "Confirmed",
+    "status": "Implemented; count revised to 15 source pages",
+    "evidence_and_cause": "Audit14 cases reproduced; additional Malta corruption found. Paris repaired in factual rewrite and14 other files in encoding pass. Strict candidate-word repair preserves genuine accents.",
+    "records": "technical-changes.json",
+    "validation": "UTF-8 checks across118;3 encoding tests"
+  },
+  {
+    "id": "BHH-07",
+    "batch": "A",
+    "label": "Confirmed",
+    "status": "Implemented",
+    "evidence_and_cause": "62 guide-return destinations fixed.59 remaining nearby lists replaced at static source;3 removed in factual rewrites. Explicit alternative/parent/next-step relationships recorded.",
+    "records": "technical-changes.json; ../../data/guide-relationships.json",
+    "validation": "Return-label/target, fragment and full-link checks"
+  },
+  {
+    "id": "BHH-08",
+    "batch": "A",
+    "label": "Confirmed",
+    "status": "Source/runtime parity implemented; GA4 receipt unknown",
+    "evidence_and_cause": "Before: only JSON-LD, no gtag runtime. After: one incumbent loader/config, runtime loaded. Observed Google Ads collection; GA4 collection request not observed. Account destinations/consent state not changed.",
+    "records": "analytics-zoom.json; analytics-runtime.json",
+    "validation": "118 source loader/config checks plus browser runtime"
+  },
+  {
+    "id": "BHH-09",
+    "batch": "A/C",
+    "label": "Confirmed",
+    "status": "Layout implemented; performance diagnostic only",
+    "evidence_and_cause": "Home8px overflow reproduced/fixed. Browser review also caught nested shortlist images and narrow legacy table; corrected responsible layout. Lighthouse reports valid but Windows cleanup exited1; cleaner browser launch denied by execution policy.",
+    "records": "browser-matrix.json; performance-summary.json",
+    "validation": "9 pages ×4 widths; settled200% text; local mobile lab reports only"
+  },
+  {
+    "id": "BHH-10",
+    "batch": "B",
+    "label": "Confirmed",
+    "status": "Implemented",
+    "evidence_and_cause": "Fixed destination/style assumptions replaced with explicit quote units, days/nights, party/rooms, ages, included/unknown/excluded costs, buffer and totals.",
+    "records": "tools.md",
+    "validation": "12 model/regression tests; browser totals/errors/export/no-JS"
+  },
+  {
+    "id": "BHH-11",
+    "batch": "B",
+    "label": "Confirmed",
+    "status": "Implemented",
+    "evidence_and_cause": "Actual two-quote planner, print worksheet and CSV download; matching scope/room/party/date safeguards; time separate.",
+    "records": "tools.md; tool-flow.json",
+    "validation": "Browser comparison, download parsed, print call and A4 rendering"
+  },
+  {
+    "id": "BHH-12",
+    "batch": "B",
+    "label": "Recommendation",
+    "status": "Implemented without invented quotes",
+    "evidence_and_cause": "Four priority pages improved: Greece/Turkey fee/facility/worksheet, editorial destination shortlist, adjustable UK example and refreshed Lands End. Real matched quotes remain unavailable.",
+    "records": "factual-sources.md; tools.md; shared-content.md",
+    "validation": "Correct£748/£1108/£860.20; sourced fee arithmetic; responsive checks"
+  },
+  {
+    "id": "BHH-13",
+    "batch": "C",
+    "label": "Recommendation",
+    "status": "Intent and unsupported-claim repair implemented; original evidence partial",
+    "evidence_and_cause": "Retain Spain family, June, September and place shortlist with distinct jobs and working tools. Preserve reviewed main Spain guide. Month-specific operating/calendar/quote evidence remains to collect.",
+    "records": "review.md",
+    "validation": "4 unique canonical pages, substantive metadata and link checks"
+  },
+  {
+    "id": "BHH-14",
+    "batch": "C",
+    "label": "Observed pattern",
+    "status": "Local discovery checks complete; recrawl/indexing outcome unknown",
+    "evidence_and_cause": "Paris and Spain June linked and in unchanged sitemap. Selected attached inspections do not explain Google decisions. No indexing request sent.",
+    "records": "verified-search-baseline.json; live-baseline-routes.json",
+    "validation": "Sitemap set/route/link checks; later targeted inspection required after approved release"
+  },
+  {
+    "id": "BHH-15",
+    "batch": "C",
+    "label": "Confirmed",
+    "status": "Preserved and verified",
+    "evidence_and_cause": "52 archive sources byte-equivalent after newline normalization; no broad redirect/noindex migration. Retired alias and index variants retained; live negative controls404.",
+    "records": "baseline.json; live-baseline-routes.json",
+    "validation": "52 normalized hashes, sitemap/core noindex checks"
+  },
+  {
+    "id": "BHH-16",
+    "batch": "A/C",
+    "label": "Recommendation",
+    "status": "Implemented for changed systems",
+    "evidence_and_cause": "Typed price/unit/status/check/effective-date dependency registry,58-price withdrawal manifest, explicit relationship map, issue/file ledgers and shared calculation generator. Not exhaustive all-site travel fact database.",
+    "records": "../../data/travel-claims.json; changed-file-map.json",
+    "validation": "Model/static parity, manifest/asset validation, CI wiring"
+  },
+  {
+    "id": "BHH-17",
+    "batch": "C",
+    "label": "Unknown/blocked",
+    "status": "Reproducible baseline saved; external measurement incomplete",
+    "evidence_and_cause": "58 supplied evidence-file checksums verified, offline GSC totals reproduced; exact main-host and query/country/device limits retained. GA4/property event receipt and audience discrepancies not resolved by local code.",
+    "records": "verified-search-baseline.json; analytics-zoom.json",
+    "validation": "Offline script asserts main page/daily/domain-main totals; no new live analytics fetch"
+  },
+  {
+    "id": "BHH-18",
+    "batch": "D",
+    "label": "Recommendation",
+    "status": "Held pending original evidence",
+    "evidence_and_cause": "No new destination×airport×month pages generated. Pilot needs distinct decision and real field/quote evidence; no fabricated visits or forecast.",
+    "records": "review.md",
+    "validation": "No new sitemap route"
+  },
+  {
+    "id": "BHH-19",
+    "batch": "C",
+    "label": "Confirmed",
+    "status": "Guidance verified; account setting/report unknown",
+    "evidence_and_cause": "Google docs confirm FAQ rich-result retirement and no llms.txt requirement. Useful Q&A retained; no special AI markup added. Generative-AI setting/report not inspected in this local task.",
+    "records": "review.md",
+    "validation": "Current official documentation opened17Oct; no external setting changes"
+  },
+  {
+    "id": "BHH-20",
+    "batch": "A/B/C",
+    "label": "Confirmed",
+    "status": "Implemented for prominent promises",
+    "evidence_and_cause": "Hub shortlist/flight/winter/family/tool promises aligned with targets; Contact London research-team claim replaced with already documented UK-based author identity. Mailbox existence not revalidated.",
+    "records": "review.md; changed-file-map.json",
+    "validation": "Source review, maintained links/canonicals"
+  }
+]

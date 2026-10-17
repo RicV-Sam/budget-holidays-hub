@@ -1,0 +1,1352 @@
+{
+  "completed_at_utc": "2026-10-17T15:29:17.750348+00:00",
+  "branch": "codex/seo-evidence-2026-10-17",
+  "base_commit": "fc9064cd94a78b70ba36ec73cf878ea2047c2246",
+  "publication": {
+    "committed": false,
+    "pushed": false,
+    "deployed": false,
+    "indexing_submitted": false
+  },
+  "commands_passed": [
+    "npm test",
+    "npm run audit:seo",
+    "npm run prepare:pages",
+    "python scripts/seo_audit.py --root _site",
+    "node --check assets/js/budget-model.js",
+    "node --check assets/js/budget-tools.js",
+    "python scripts/repair_legacy_destination_costs.py --check",
+    "python sitemap_gen.py (hash unchanged)",
+    "git diff --check"
+  ],
+  "automated_tests": {
+    "model": 12,
+    "encoding_formatting_artifact_inventory": 6,
+    "legacy_content": 6,
+    "total": 24
+  },
+  "site_checks": {
+    "source_public": 118,
+    "source_noindex_including_templates": 56,
+    "prepared_html": 171,
+    "prepared_public": 118,
+    "prepared_noindex": 53,
+    "sitemap": 118,
+    "unchanged_archives": 52,
+    "http_200_prepared_routes": 171,
+    "live_replacement_image_http_200": 6,
+    "responsive_browser_cases": 68
+  },
+  "browser_receipts": [
+    "browser-matrix.json",
+    "tool-flow.json",
+    "analytics-zoom.json",
+    "analytics-runtime.json"
+  ],
+  "limits": [
+    "GA4 collection and account event receipt unverified; Google Ads collection observed through incumbent tag",
+    "No supported shared consent controller found; no compliance assertion",
+    "Local Lighthouse diagnostic process cleanup failed; separate browser launch blocked by execution policy",
+    "No production CWV/INP or measured traffic uplift",
+    "No fabricated quote survey or original travel evidence; Batch D held",
+    "Remaining broad legacy advice and month-specific Spain evidence require research"
+  ],
+  "prepared_artifact_manifest": [
+    {
+      "path": ".nojekyll",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "about/index.html",
+      "sha256": "a1fd7e6b6a6c12c24149d756c45fe507b7a1025baecdf70da696f405c674b33e"
+    },
+    {
+      "path": "affiliate-disclosure/index.html",
+      "sha256": "0b171e7c7519368adb1d98cf789194b1016c985f1e8c19b273c5a7229c0cb995"
+    },
+    {
+      "path": "assets/css/audible-flight-offer.css",
+      "sha256": "cd737e373e7bdaeed8af2fa432f4c92c6ae7b43061e52f18f36cb623ce261bea"
+    },
+    {
+      "path": "assets/css/budget-tools.css",
+      "sha256": "21547bc979b3ffb3de99857bce58c1868ffc655e102a84a020b1119f27ba1cc8"
+    },
+    {
+      "path": "assets/css/style.css",
+      "sha256": "6ce974f3d16fc9010832a90bac5bb6bd3f84aff621855010300a96ea18e2724c"
+    },
+    {
+      "path": "assets/css/travel-essentials.css",
+      "sha256": "8adcf6b0382f1b0921784da105f5c681fba9a5f70b97299625bc99af73f6af8a"
+    },
+    {
+      "path": "assets/downloads/holiday-budget-worksheet.csv",
+      "sha256": "f0d38584e363260ac70d452fc9d924125822142615e51eeb84ea539374128e7a"
+    },
+    {
+      "path": "assets/images/albania-budget-travel.jpg",
+      "sha256": "6939cc86b7931ea6e8a9ab8696dc6ed8e42e7edb9afd4b80d1a2bb0b2d6dd2a8"
+    },
+    {
+      "path": "assets/images/albania-budget-travel.webp",
+      "sha256": "dee9d233eef581689183daa47628554e5009579f89fe1c555278ee8ce1bd661c"
+    },
+    {
+      "path": "assets/images/algarve-budget-travel.jpg",
+      "sha256": "0c03d90fb1af846a25527b3ac1803257fa51ba1091b6b415e59446ae737bf52d"
+    },
+    {
+      "path": "assets/images/algarve-budget-travel.webp",
+      "sha256": "e6405dadc41ebe3a80700b0cc94473663c3e772a9e90e0aa1fab6d36f8c6abec"
+    },
+    {
+      "path": "assets/images/amsterdam-budget-travel.jpg",
+      "sha256": "3f654e3a51c1ed4df8a43148051801738fa4088a9bacbb3a5d8b37797c8c4f21"
+    },
+    {
+      "path": "assets/images/amsterdam-budget-travel.webp",
+      "sha256": "e2b2d92bd1bbcf6d7731ce38b4dbaeadb5033bf04e14c17432d5c21c062fd2eb"
+    },
+    {
+      "path": "assets/images/antalya-budget-travel.jpg",
+      "sha256": "874c6684eabf98f97961b74d7b72d7c9a9f4b6d8fa95556fd9a1c403e2d752a7"
+    },
+    {
+      "path": "assets/images/antalya-budget-travel.webp",
+      "sha256": "d8fc6eb3923d198b8f944b1eb9c0aaea1983d80fe53d148017869f7e9980e62b"
+    },
+    {
+      "path": "assets/images/bali-budget-travel.jpg",
+      "sha256": "6f57cfa099419db177bd48f26ebb4f1d5933b7aa90de192ecbb3ca2071c6ea3a"
+    },
+    {
+      "path": "assets/images/bali-budget-travel.webp",
+      "sha256": "3a569b08d9562792ba28177e9e230514581574ed5964934e3c5e5e5dc2d2f531"
+    },
+    {
+      "path": "assets/images/barbados-budget-travel.jpg",
+      "sha256": "56abf84e39d711cb1a731ce9be09f52d41bf6928d7664616cb8eff178b8ce9a4"
+    },
+    {
+      "path": "assets/images/barbados-budget-travel.webp",
+      "sha256": "10374b02f926c55bfabe68489e78cf84da62b9f830490cc24a80cc6348e1f843"
+    },
+    {
+      "path": "assets/images/barcelona-budget-travel.jpg",
+      "sha256": "bb30386073a238a054db77ccf2ab13321d744bf4057adbce931fcfb1a3e56069"
+    },
+    {
+      "path": "assets/images/barcelona-budget-travel.webp",
+      "sha256": "fd7539c097c96c3e8982c11b822675d169cd22d7f7e4e33dccf4f505d727f95d"
+    },
+    {
+      "path": "assets/images/bruges-budget-travel.jpg",
+      "sha256": "bb30386073a238a054db77ccf2ab13321d744bf4057adbce931fcfb1a3e56069"
+    },
+    {
+      "path": "assets/images/bruges-budget-travel.webp",
+      "sha256": "fd7539c097c96c3e8982c11b822675d169cd22d7f7e4e33dccf4f505d727f95d"
+    },
+    {
+      "path": "assets/images/budapest-budget-travel.jpg",
+      "sha256": "8796605bd6c6121f1756754a56b188c90296680069605847d65917cfb7f512e8"
+    },
+    {
+      "path": "assets/images/budapest-budget-travel.webp",
+      "sha256": "4803f70265139c98486dd8ad52b958e1b8d172dfba637f2a8428dc3f08a09a84"
+    },
+    {
+      "path": "assets/images/bulgaria-budget-travel.jpg",
+      "sha256": "27c8f1952673ec6dc3f6f1c84ebe96451ce7b155140d56bda2c5e74ad1a95139"
+    },
+    {
+      "path": "assets/images/bulgaria-budget-travel.webp",
+      "sha256": "8663e8f959c0a6e903a1bc93a8b6cec087064b995012b6544c6f84fbf9395a37"
+    },
+    {
+      "path": "assets/images/cambodia-budget-travel.jpg",
+      "sha256": "f1c6f52e73ba3cd8252ceb40352d887b4578438645bf4a811c99ec98c13d5096"
+    },
+    {
+      "path": "assets/images/cambodia-budget-travel.webp",
+      "sha256": "a817a6fc4dfaef227b4e5c1ffa3b4316a0326e31c30e77caeb2630c4728821f0"
+    },
+    {
+      "path": "assets/images/canary-islands-budget-travel.jpg",
+      "sha256": "c68484a543e38d7570902d69dfadbea98c1000827b18c30fdad7dd71a7f2fe9b"
+    },
+    {
+      "path": "assets/images/canary-islands-budget-travel.webp",
+      "sha256": "1892e62f71a4d02a8de254c44de2b6c162c32dc4f5a0028115dce56a04b3c2c4"
+    },
+    {
+      "path": "assets/images/cape-verde-budget-travel.jpg",
+      "sha256": "bb30386073a238a054db77ccf2ab13321d744bf4057adbce931fcfb1a3e56069"
+    },
+    {
+      "path": "assets/images/cape-verde-budget-travel.webp",
+      "sha256": "fd7539c097c96c3e8982c11b822675d169cd22d7f7e4e33dccf4f505d727f95d"
+    },
+    {
+      "path": "assets/images/corfu-budget-travel.jpg",
+      "sha256": "88f22c17bcef3aa9d4ffba53726fab277fcd85d860327041b151e5e42fe6cb67"
+    },
+    {
+      "path": "assets/images/corfu-budget-travel.webp",
+      "sha256": "a877f0b39216aa673edf65e5747dd7991f5d331be2141f92034019ee6f0f9b9e"
+    },
+    {
+      "path": "assets/images/crete-budget-travel.jpg",
+      "sha256": "87acf7a9fdf0eea60a98fbde6362e429a469d810095ed4b9246c9053531958be"
+    },
+    {
+      "path": "assets/images/crete-budget-travel.webp",
+      "sha256": "ad187081ea8f740b33ca2b3ddcaa63a6913ccf41b16ba180d17049e31aa6321e"
+    },
+    {
+      "path": "assets/images/croatia-budget-travel.jpg",
+      "sha256": "4030bf76fd63bb7c1636175ddb0e43aa480f367dd73088a568675ed8b69e8767"
+    },
+    {
+      "path": "assets/images/croatia-budget-travel.webp",
+      "sha256": "b46fc77ee3dbc202b02e6ce83dad2f19ba13a7c8bb6d4a2356d4430c3c76d84c"
+    },
+    {
+      "path": "assets/images/cyprus-budget-travel.jpg",
+      "sha256": "6f669205170ec16166e6d97b969652c4bb7e1e5ef109ab57f6e9d128fdde9e22"
+    },
+    {
+      "path": "assets/images/cyprus-budget-travel.webp",
+      "sha256": "6f78b19b2eaba43c6d0709bb39aaadb13b0da800eed7ec4046d57028f3f32936"
+    },
+    {
+      "path": "assets/images/dominican-republic-budget-travel.jpg",
+      "sha256": "0e5a8717a8a15eb36dafdb3af429fd2bcef2319337637e8715c753de80d21971"
+    },
+    {
+      "path": "assets/images/dominican-republic-budget-travel.webp",
+      "sha256": "c6be901e5961360ce23ea3542e2ded2482a5083a4e01ad861080298d424c56da"
+    },
+    {
+      "path": "assets/images/dubai-budget-travel.jpg",
+      "sha256": "3bbb99d2ac1ac3b3ec1c348857a2c8e073c4c89ce013437c6770ad8b1f61eef7"
+    },
+    {
+      "path": "assets/images/dubai-budget-travel.webp",
+      "sha256": "a436822a93e09f5be29a7d76d849ed39b58a8021982fb86f067571ba3946bb29"
+    },
+    {
+      "path": "assets/images/dubrovnik-budget-travel.jpg",
+      "sha256": "a478f3cecd08dd11f392ff932bf38388b6b370cdc43eee01898e7818eb6c9dbc"
+    },
+    {
+      "path": "assets/images/dubrovnik-budget-travel.webp",
+      "sha256": "260fcbdc428b19d65c5420e78cec69630c0d4bbe4584074f33737e7b3422e40b"
+    },
+    {
+      "path": "assets/images/egypt-budget-travel.jpg",
+      "sha256": "97bd811863ac02f441bed1fe9d1d0f54ed6557b85133de2ac9453365f4f81ea2"
+    },
+    {
+      "path": "assets/images/egypt-budget-travel.webp",
+      "sha256": "0657197d1ce47bf377471b38d756615deb54138875595cdeb88e2e2584da84d9"
+    },
+    {
+      "path": "assets/images/florence-budget-travel.jpg",
+      "sha256": "7826bf26e4e57831a3c2185d44ffa052ed945a29be68829ead0bd45bc29b59a6"
+    },
+    {
+      "path": "assets/images/florence-budget-travel.webp",
+      "sha256": "d843071918d4c38d9c25950c6119728fece327fe5e5a372223e5a2c6aaac57eb"
+    },
+    {
+      "path": "assets/images/florida-budget-travel.jpg",
+      "sha256": "bb30386073a238a054db77ccf2ab13321d744bf4057adbce931fcfb1a3e56069"
+    },
+    {
+      "path": "assets/images/florida-budget-travel.webp",
+      "sha256": "fd7539c097c96c3e8982c11b822675d169cd22d7f7e4e33dccf4f505d727f95d"
+    },
+    {
+      "path": "assets/images/fuerteventura-budget-travel.jpg",
+      "sha256": "702c2af810c3052db7cccb7f008c46eaeba317012a4fafea85b1b552e8df2c17"
+    },
+    {
+      "path": "assets/images/fuerteventura-budget-travel.webp",
+      "sha256": "4b40976615a8e940ea981d524c36990c8e7c16186f4fac9545157962436768e8"
+    },
+    {
+      "path": "assets/images/gran-canaria-budget-travel.jpg",
+      "sha256": "fa4d0c86f4a2714e3b83c9ebab6d5b9c60e56ab213307121cf3793d33c585eae"
+    },
+    {
+      "path": "assets/images/gran-canaria-budget-travel.webp",
+      "sha256": "adafba92897b9dc3fde85f35e9f2e00e5cd694b820c82456e54aa2d6f19b4468"
+    },
+    {
+      "path": "assets/images/greece-budget-travel.jpg",
+      "sha256": "c64f300342bcd276c75629a0887fef2633cd1bec91c98235e7ac176b207f0770"
+    },
+    {
+      "path": "assets/images/greece-budget-travel.webp",
+      "sha256": "f9bfc62565cd7c93de8020dfe74379d8108e2711f3f6c49bb6c330f7bc443776"
+    },
+    {
+      "path": "assets/images/ibiza-budget-travel.jpg",
+      "sha256": "59d4eb782d713946265ea891f426260535a48b444af43c9978363768b007d4d1"
+    },
+    {
+      "path": "assets/images/ibiza-budget-travel.webp",
+      "sha256": "5c5e8637dd4ad5e7e5e54cf6fc79c5a43426cbf6addcd2dcab41117717b8e7ee"
+    },
+    {
+      "path": "assets/images/indonesia-budget-travel.jpg",
+      "sha256": "8398afbe633b0d048901ce7d98fdb228cffa7c3445fb86640dd1e2597b632e8d"
+    },
+    {
+      "path": "assets/images/indonesia-budget-travel.webp",
+      "sha256": "7c367c180381527bc92e243ada0da80b2f0984b47d1fadcd5a796e22d0087be7"
+    },
+    {
+      "path": "assets/images/italy-budget-travel.jpg",
+      "sha256": "8f082dac14fa04a113d926f80e3b75149a9b7f232ef94607982083e6a501f990"
+    },
+    {
+      "path": "assets/images/italy-budget-travel.webp",
+      "sha256": "68554b3f28eedaf324c1576f646ec085052112c8eaf23203ce0cdd731c8b69f4"
+    },
+    {
+      "path": "assets/images/jamaica-budget-travel.jpg",
+      "sha256": "0e00dc43967e0bd94c878eef319a9001d36461de927bbb88238cb89d9985042f"
+    },
+    {
+      "path": "assets/images/jamaica-budget-travel.webp",
+      "sha256": "537d52969d73fd93b249595ce7864c36d2957291fa722c5bb833d816caec1471"
+    },
+    {
+      "path": "assets/images/kos-budget-travel.jpg",
+      "sha256": "e4a4b94ef0a28617d9c302116a9040b5a9e3eb16da9487425b8b948ad955abf8"
+    },
+    {
+      "path": "assets/images/kos-budget-travel.webp",
+      "sha256": "2c867a4d71cf0f270c987779742dc2215e0f397224f46e9f9491aa3e3855a590"
+    },
+    {
+      "path": "assets/images/krakow-budget-travel.jpg",
+      "sha256": "bb30386073a238a054db77ccf2ab13321d744bf4057adbce931fcfb1a3e56069"
+    },
+    {
+      "path": "assets/images/krakow-budget-travel.webp",
+      "sha256": "fd7539c097c96c3e8982c11b822675d169cd22d7f7e4e33dccf4f505d727f95d"
+    },
+    {
+      "path": "assets/images/lands-end-cornwall-coast-walk.webp",
+      "sha256": "3d9efbae8ccc5aaca858d933c4f28bbec1bcb92e79b2020d0ccb441419e80b61"
+    },
+    {
+      "path": "assets/images/lands-end-enys-dodnan-arch.webp",
+      "sha256": "1faf4f44bc0c01fdb33223bb320e10f7e9c751e7d30d7d0cf62aa98b4cacb170"
+    },
+    {
+      "path": "assets/images/lands-end-isles-of-scilly-horizon.webp",
+      "sha256": "f37f0ac7b775d38393fad4506a8fb9ac4afff63aba16f6e1583029bc3b0e5b58"
+    },
+    {
+      "path": "assets/images/lands-end-longships-lighthouse.webp",
+      "sha256": "ca93e98144eb30d75a3a868e278beeb95c66be194226b60038caede9c5575d6a"
+    },
+    {
+      "path": "assets/images/lands-end-pordenack-coast.webp",
+      "sha256": "bb1126d1558722f80976ff6086691ac26a5ed36bbcdb2ef365c4a88e91fba5b1"
+    },
+    {
+      "path": "assets/images/lanzarote-budget-travel.jpg",
+      "sha256": "017c5f81e678675d4647e8b3c333b85450bd227fcee75db5fd01a1a23e4e7111"
+    },
+    {
+      "path": "assets/images/lanzarote-budget-travel.webp",
+      "sha256": "1cde06f4044d9975dfce19d0dc189ec4084b055586f50c554aa50dae4d627224"
+    },
+    {
+      "path": "assets/images/las-vegas-budget-travel.jpg",
+      "sha256": "1fe04e561cc02368c869052f69bfb3b43c7493e2fed21251914c38a3422f90a5"
+    },
+    {
+      "path": "assets/images/las-vegas-budget-travel.webp",
+      "sha256": "0ccf112c414bffa0c7a86d5616e8f90383caaaa27d329d109b280c1f4ab91f81"
+    },
+    {
+      "path": "assets/images/logo.svg",
+      "sha256": "c2f9792f4d76390ae4dcba8c28de053a310998244ba77c850194f46db04cc4b6"
+    },
+    {
+      "path": "assets/images/los-angeles-budget-travel.jpg",
+      "sha256": "21dcfca0e0faa99224bf7ac4973c49d536a2796768f5e6e27aff2353e9b4d2fa"
+    },
+    {
+      "path": "assets/images/los-angeles-budget-travel.webp",
+      "sha256": "665e163c0eee02289358e2b5cc79907a0d053435b5bc943d0b93ad8cdca336a6"
+    },
+    {
+      "path": "assets/images/madeira-budget-travel.jpg",
+      "sha256": "8630a9a35aa5014e101018b0085c8a463032356279b3d8d0e8f7c1d05da0a80f"
+    },
+    {
+      "path": "assets/images/madeira-budget-travel.webp",
+      "sha256": "44aae06ad3126025c722db6ae6ded85b3f721fad9f21ea200825c5598ead60e3"
+    },
+    {
+      "path": "assets/images/malaysia-budget-travel.jpg",
+      "sha256": "47f19b66d9989fc0735594112e9409073e0c30c15e558f2b80652cc0af710e34"
+    },
+    {
+      "path": "assets/images/malaysia-budget-travel.webp",
+      "sha256": "7ad3ae06d162ee5cbf04c3cd46ce8452c65902f4ea4c24e3d87cfb5cadcaef5b"
+    },
+    {
+      "path": "assets/images/mallorca-budget-travel.jpg",
+      "sha256": "74b50c2613755c5948dcd27e842e7bf39e5b5ec14a3f0282449f4419b3f73884"
+    },
+    {
+      "path": "assets/images/mallorca-budget-travel.webp",
+      "sha256": "dcef98949014015f5779e8c05a27d914901a441c053f0985d2d503f61a4137b5"
+    },
+    {
+      "path": "assets/images/malta-budget-travel.jpg",
+      "sha256": "7776e286cce5a2d2d5494f9f2077ce10f3e333f1c3e715351094cb6dfb2ec52c"
+    },
+    {
+      "path": "assets/images/malta-budget-travel.webp",
+      "sha256": "10fbd5322cce0cd658e4f0c166cfb5b7da359f71b1ca611e180828ad4e935549"
+    },
+    {
+      "path": "assets/images/marrakech-budget-travel.jpg",
+      "sha256": "f55646d90beb85b3622e6de236ee862153d3e3439004716c537c895babd35439"
+    },
+    {
+      "path": "assets/images/marrakech-budget-travel.webp",
+      "sha256": "882bdf87242745674035d0ccd0bcdd210c90108fbf901e8192e68be55e7f9961"
+    },
+    {
+      "path": "assets/images/mauritius-budget-travel.jpg",
+      "sha256": "df00da7f9b0be9b61e803f5158465967690499e00a373a9612964c0628575921"
+    },
+    {
+      "path": "assets/images/mauritius-budget-travel.webp",
+      "sha256": "5c66c72a957d17ad73466c9b2f106eba0bc3544cce08790c0f7bd5333aee5171"
+    },
+    {
+      "path": "assets/images/menorca-budget-travel.jpg",
+      "sha256": "6398e71ddf5ad2f7c121d1429c86e0f9e1fab96c0c07620a8641ceb12c91a0b0"
+    },
+    {
+      "path": "assets/images/menorca-budget-travel.webp",
+      "sha256": "72c268ab2366bff8985e5324ada666bbed4cfd5ca4dae53a8879b3275d375a43"
+    },
+    {
+      "path": "assets/images/mexico-budget-travel.jpg",
+      "sha256": "74d98916fa5c3bb2986753c76746a705161acffa8b736458b1ce3ec09a52fb5c"
+    },
+    {
+      "path": "assets/images/mexico-budget-travel.webp",
+      "sha256": "7c33bea3bdf89708f5fa6f3a69b9531278af158f5bea545102bc34b21efb9518"
+    },
+    {
+      "path": "assets/images/morocco-budget-travel.jpg",
+      "sha256": "f19be5e76f15f0a30326a34d4162452b0b0d02e3c7be7f75cd9e863c6d357b40"
+    },
+    {
+      "path": "assets/images/morocco-budget-travel.webp",
+      "sha256": "0d111baff7e5253ba2749da765bc8b2adf013740cc07dce2e35c1a47f60bc350"
+    },
+    {
+      "path": "assets/images/new-york-budget-travel.jpg",
+      "sha256": "6d568a90b6ffb36c2c0f1ada3c10993ee7b07e42eff175cf5831164eca555883"
+    },
+    {
+      "path": "assets/images/new-york-budget-travel.webp",
+      "sha256": "15ad2d0d2c0587ed9fdc85be6d52abd347a379e699073fa83c19770fbbd13b49"
+    },
+    {
+      "path": "assets/images/paris-budget-travel.jpg",
+      "sha256": "ccc37f96515612b25fa1ea45364459d4441e5756ec9004ccab83f1626031feb1"
+    },
+    {
+      "path": "assets/images/paris-budget-travel.webp",
+      "sha256": "1675c9ddfaf56fd98257637a605d851adbb29d940f4a50250233c90ea1ec8e1f"
+    },
+    {
+      "path": "assets/images/portugal-budget-travel.jpg",
+      "sha256": "70da76e209832b0657e80a70b55657b7aaf54262be88ec76806e0d29cdb806b0"
+    },
+    {
+      "path": "assets/images/portugal-budget-travel.webp",
+      "sha256": "b4a1a55d9f260f253692a79dc36d84772b5f2f7697978e4df4f46fa920fe8a9e"
+    },
+    {
+      "path": "assets/images/prague-budget-travel.jpg",
+      "sha256": "00bba0f3e3e9a8812dfb1ca5782a9363716d9402bb174d71c3d881e8183e5bef"
+    },
+    {
+      "path": "assets/images/prague-budget-travel.webp",
+      "sha256": "d7b3e8dc0a95f21368fae2e7e03304030dd0fd3e80daf22ef94fa939ef896a19"
+    },
+    {
+      "path": "assets/images/rhodes-budget-travel.jpg",
+      "sha256": "310641b3b09960e70a4a84ff1f7758cc21ff05afba8079dafb24add330166580"
+    },
+    {
+      "path": "assets/images/rhodes-budget-travel.webp",
+      "sha256": "45626255b9f7533f77ab9a0faa7eaf61448807397a1a12b3fa1ff9ed77406f5c"
+    },
+    {
+      "path": "assets/images/rome-budget-travel.jpg",
+      "sha256": "1a91f4a6fa136ebb075c3cfd7f7dbaa696228aecd324171d0ea39ba970a75f51"
+    },
+    {
+      "path": "assets/images/rome-budget-travel.webp",
+      "sha256": "8812d2eedad7649de2935410295368c32453c484956a6614b1f24cb742591046"
+    },
+    {
+      "path": "assets/images/santorini-budget-travel.jpg",
+      "sha256": "2ea49e014767c29a03ccf6cf78c42387523f0e18224aa9a52732376478cd87f4"
+    },
+    {
+      "path": "assets/images/santorini-budget-travel.webp",
+      "sha256": "72993dacf3f50d5448dacb1945a3783ca963819cbf27aa921f5e26f7b6a2faca"
+    },
+    {
+      "path": "assets/images/seychelles-budget-travel.jpg",
+      "sha256": "72df699d4d3e8610e37df3d32c29c16d0c03479b75d0162aeefc4decc91ce257"
+    },
+    {
+      "path": "assets/images/seychelles-budget-travel.webp",
+      "sha256": "da385b34dda97dc15ee6ddc406f0dd9bb70692fe11dac14db2f2b5fca45b258a"
+    },
+    {
+      "path": "assets/images/sharm-el-sheikh-budget-travel.jpg",
+      "sha256": "05463c58c2a886a30b58945ec6f5061752805efaff1ba4f71c329ea57e43c5b5"
+    },
+    {
+      "path": "assets/images/sharm-el-sheikh-budget-travel.webp",
+      "sha256": "355ff5c3f42b88be5b9413e12626fbe6b2c0b3ac26662f2fb2209ad3e9171708"
+    },
+    {
+      "path": "assets/images/singapore-budget-travel.jpg",
+      "sha256": "bb30386073a238a054db77ccf2ab13321d744bf4057adbce931fcfb1a3e56069"
+    },
+    {
+      "path": "assets/images/singapore-budget-travel.webp",
+      "sha256": "fd7539c097c96c3e8982c11b822675d169cd22d7f7e4e33dccf4f505d727f95d"
+    },
+    {
+      "path": "assets/images/south-africa-budget-travel.jpg",
+      "sha256": "c1e077e0bf75b1c14b3995fa081457d45957e4a107183a47ed72633f8fbe2626"
+    },
+    {
+      "path": "assets/images/south-africa-budget-travel.webp",
+      "sha256": "05fc16522c74a8db4850205bf5ea3d0830cd90958c898503f56438ec479355e8"
+    },
+    {
+      "path": "assets/images/spain-budget-travel.jpg",
+      "sha256": "a102848a2ae306be38ec46926899a4effc2575f2e27be8a1ed306bc472ac95ed"
+    },
+    {
+      "path": "assets/images/spain-budget-travel.webp",
+      "sha256": "30ea3f56aaf263c0d51ad44ce3ca1be83913482b224cc8fc27bb762093fc5c1e"
+    },
+    {
+      "path": "assets/images/split-budget-travel.jpg",
+      "sha256": "d348dd4b414c46a17fba6e7cd2c6f29a975e77cf6dd5acdbefb742285b8c91bf"
+    },
+    {
+      "path": "assets/images/split-budget-travel.webp",
+      "sha256": "0467db34a8a886c1b510528f553c33736353a8368cc7b589a1d0d83f7759c4d7"
+    },
+    {
+      "path": "assets/images/sri-lanka-budget-travel.jpg",
+      "sha256": "c0d68163c33c63a04cf362aefe943370eb8b3934964db95d54347aede04ddd90"
+    },
+    {
+      "path": "assets/images/sri-lanka-budget-travel.webp",
+      "sha256": "0acdbd9cadf72a47e634553b1e50803b22f4ca80ed97c59427f90e17cb2c609c"
+    },
+    {
+      "path": "assets/images/taste-the-world-global.svg",
+      "sha256": "402cae45115dfbaa16f2df57252e3d5f6155618e75c706dfd12a63d32c0ded65"
+    },
+    {
+      "path": "assets/images/taste-the-world-hero.svg",
+      "sha256": "bf00bd3e8b2ba78d82dd12530d3a555d19f78501ed12041ce97aa8f88775f533"
+    },
+    {
+      "path": "assets/images/taste-the-world-indian.svg",
+      "sha256": "402249cc87f40816c210ab802cf5b478bf5a721cab9d693435fd808efc806d09"
+    },
+    {
+      "path": "assets/images/taste-the-world-thai.svg",
+      "sha256": "99b5b1867ee4d3e8adc3c697950ebf4f60413492c4c725e1cd2f55af51967438"
+    },
+    {
+      "path": "assets/images/tenerife-budget-travel.jpg",
+      "sha256": "733ba95930d856f6e1ec3abfeead08714a13ea27d198fd6cfbf2309877eaeb46"
+    },
+    {
+      "path": "assets/images/tenerife-budget-travel.webp",
+      "sha256": "a2eaf14819a08352c95979c85459f86d8a7afa4abd46864df52b1ef351ae926d"
+    },
+    {
+      "path": "assets/images/thailand-budget-travel.jpg",
+      "sha256": "ce447947ee5df28235fc2c5692f9ac84fa8a3b1f682cfe4c70bcfc8c11c9086d"
+    },
+    {
+      "path": "assets/images/thailand-budget-travel.webp",
+      "sha256": "77014172caaacdfdc43b74e3b3633e30da16a12bc558c5e39b799a85d8b606d6"
+    },
+    {
+      "path": "assets/images/tunisia-budget-travel.jpg",
+      "sha256": "2d4387aa6dd99f1464351ce0b82f362d914ae2b65a9e6fad684af1379fd8c344"
+    },
+    {
+      "path": "assets/images/tunisia-budget-travel.webp",
+      "sha256": "7afb7a794064f266cc8cd215abf89767afafa6718482ef76bc6124f86791187d"
+    },
+    {
+      "path": "assets/images/turkey-budget-travel.jpg",
+      "sha256": "685a3f62cf94d9ef33c6a27e8c44aa6e4d41d8b5e3eaad693737fbb4c440ecfa"
+    },
+    {
+      "path": "assets/images/turkey-budget-travel.webp",
+      "sha256": "f33fd888ff05dddcfcbf914f6de79fadf72f120809471806ba18f4e1ec812104"
+    },
+    {
+      "path": "assets/images/uk-supermarket-food-for-tourists.webp",
+      "sha256": "91c8513e50df5cafe93a230e6445a89cecb25ec708c7764184b7bba9a567047f"
+    },
+    {
+      "path": "assets/images/venice-budget-travel.jpg",
+      "sha256": "f45f73d710b1b9daa54900e862707a5b9b2a6352a7a7fad82895f3e1df88b52c"
+    },
+    {
+      "path": "assets/images/venice-budget-travel.webp",
+      "sha256": "33c393401de26a4581ef2c47dbeb281b259a3ed3ae17fddd409325a492624e71"
+    },
+    {
+      "path": "assets/images/vietnam-budget-travel.jpg",
+      "sha256": "630d776d9a1fb6ef515609ae0e5b2d2d47b22c6214acb3e156167f5d4167a9a6"
+    },
+    {
+      "path": "assets/images/vietnam-budget-travel.webp",
+      "sha256": "ea55a0056fa7116eb9d86fdcd0c3c18c1c3c63f0ebfbdd65dc67dd5570e5fea2"
+    },
+    {
+      "path": "assets/js/budget-model.js",
+      "sha256": "ebc9c12acabec46a4efd21e72d0f053c090d39619288c92851feb21dff5df83f"
+    },
+    {
+      "path": "assets/js/budget-tools.js",
+      "sha256": "ed4cf2a66556962893e09be1f6ce6a580becdce18c66cd6484bc94b027a3d7a9"
+    },
+    {
+      "path": "assets/js/filter.js",
+      "sha256": "c1137191974536c5e2c55eece6ce78e1d1fc51521e28a9f7729fe8631547457a"
+    },
+    {
+      "path": "assets/js/taste-the-world.js",
+      "sha256": "afbddf441a87b84f5b58dc5c2b37d7c5d390eee50455dd86cf7345248405c914"
+    },
+    {
+      "path": "b686a7138c594c208fb6d2a10279f474.txt",
+      "sha256": "49419518beba69510b1b7272bb09642f345bf1b6ee6aa296f5aacf2c012ff9b9"
+    },
+    {
+      "path": "calculator/index.html",
+      "sha256": "a5db1998e54c09ac8a4a311535e31197e0947296375de5f5a55fc5e28a38e027"
+    },
+    {
+      "path": "CNAME",
+      "sha256": "c5be6362b1abbe83f6c3b07feee32e84826545dc87ab85d91ad6576fb63831e4"
+    },
+    {
+      "path": "contact/index.html",
+      "sha256": "342f1b9a3b65cabaea31540dc86fcd91a58351aab3bcb213252184ed55074bae"
+    },
+    {
+      "path": "editorial-standards/index.html",
+      "sha256": "665747e126b24751c80875bb2df5fcb0b293c420e261c4e6c144e1752e0b193a"
+    },
+    {
+      "path": "guides/best-travel-booking-websites-uk/index.html",
+      "sha256": "45b845226a9131a58ff5808fa087cf00c27174b236d55a8f231258649452fc5f"
+    },
+    {
+      "path": "guides/budget-family-beach-holidays-europe/index.html",
+      "sha256": "2af436e5edca8b2f7343bff2bb555e033ea580123ee543873acd3385fb5a024f"
+    },
+    {
+      "path": "guides/cheap-all-inclusive-holidays-uk/index.html",
+      "sha256": "3bff27cb7f5364aba9a32268108d8c0c7d0a5fca18f85ec6dd30cba73b411b8e"
+    },
+    {
+      "path": "guides/cheap-family-holidays-spain/index.html",
+      "sha256": "e1a5be288652d2dedf4e9e8bc5bc20a80e4cdb27155b9b6b78aecfff9d7d2156"
+    },
+    {
+      "path": "guides/cheap-holidays-albania-from-uk/index.html",
+      "sha256": "64492096dfea455cf68a2b4eb20fee65b96ad457e9c957561a0f058e9d1dc7ae"
+    },
+    {
+      "path": "guides/cheap-holidays-algarve-from-uk/index.html",
+      "sha256": "f566f9a69ad34cdac13cfe835f1291f188acc2708c2f278f976652614e9d6778"
+    },
+    {
+      "path": "guides/cheap-holidays-amsterdam-from-uk/index.html",
+      "sha256": "3771b6361608df53f25900f73b52fb50e3f3b8c7c41b304345c2d92980a3eecc"
+    },
+    {
+      "path": "guides/cheap-holidays-antalya-from-uk/index.html",
+      "sha256": "0188a4ee3e0333f6995f03bfb6544de633568f4d34de99cf888fadce6afa884e"
+    },
+    {
+      "path": "guides/cheap-holidays-bali-from-uk/index.html",
+      "sha256": "5b349669b01b22d793ee9758eaa60e62bf52fd8a4ed34b6894eb0f5685d9a116"
+    },
+    {
+      "path": "guides/cheap-holidays-barbados-from-uk/index.html",
+      "sha256": "4d690174a00950d59cd70bf5666f52229cf6ff498ce470ce79d25d7e6bf1ba28"
+    },
+    {
+      "path": "guides/cheap-holidays-barcelona-from-uk/index.html",
+      "sha256": "3f334ed9807485f7de19ec33d23536cf9cd8add19d4974b66854a30a61a0b216"
+    },
+    {
+      "path": "guides/cheap-holidays-bruges-from-uk/index.html",
+      "sha256": "78a8bd5e72eb1c17f6b695167773e3d69aa7bddb34ece9a85f7fefd63d062370"
+    },
+    {
+      "path": "guides/cheap-holidays-budapest-from-uk/index.html",
+      "sha256": "6189034bc9d6b291749c2a8cf655699ae4165a72986d6dd5c4c8f09bb441b6a6"
+    },
+    {
+      "path": "guides/cheap-holidays-bulgaria-from-uk/index.html",
+      "sha256": "857603352b9249a566ae6321aac73cf4619483d4b56273c78e59ceab12f6453c"
+    },
+    {
+      "path": "guides/cheap-holidays-cambodia-from-uk/index.html",
+      "sha256": "e90f547daf62e5c0d7424efbd9e8dab8cee340571b069ea604681b2951e9a98c"
+    },
+    {
+      "path": "guides/cheap-holidays-canary-islands-from-uk/index.html",
+      "sha256": "f5f8ff208a22b98da2a541c30d507793190885a13dc6a2a049fd1772c2dd012a"
+    },
+    {
+      "path": "guides/cheap-holidays-cape-verde-from-uk/index.html",
+      "sha256": "f66151f076bcca9c51d667f56d387c630e81bfefeb5b6d7ef2b02a4b6e7f760d"
+    },
+    {
+      "path": "guides/cheap-holidays-corfu-from-uk/index.html",
+      "sha256": "02f55bf76a26c7bd3c69e4bc5ab76089904c65f4671212a856de50befb63d951"
+    },
+    {
+      "path": "guides/cheap-holidays-crete-from-uk/index.html",
+      "sha256": "880cc14abd70e57ad837e080be1c7f7784c8ddbe12fc51753248359785cea1c1"
+    },
+    {
+      "path": "guides/cheap-holidays-croatia-from-uk/index.html",
+      "sha256": "063930607ebc3e1c2609eeb8e6d03778dac2f27e77bc4c6e52f546ab037ff871"
+    },
+    {
+      "path": "guides/cheap-holidays-cyprus-all-inclusive-from-uk/index.html",
+      "sha256": "751f4b9442a014b6560b179248c5920c8a2fb40e80086080d72b24cca23748d8"
+    },
+    {
+      "path": "guides/cheap-holidays-cyprus-from-uk/index.html",
+      "sha256": "dc47a10455603ef634c8fe3a75598d1f23282240f67bc020e2d70c2bcf16593f"
+    },
+    {
+      "path": "guides/cheap-holidays-dominican-republic-from-uk/index.html",
+      "sha256": "7c4bfd249bd997f0e5b3cd43002e872525e6d7ad0953c70033704be92561d1d5"
+    },
+    {
+      "path": "guides/cheap-holidays-dubai-from-uk/index.html",
+      "sha256": "5f0feb526ce3830861c0a3afee4cbb2bcd34cd8e3923ea9015f0e97ebc34c582"
+    },
+    {
+      "path": "guides/cheap-holidays-dubrovnik-from-uk/index.html",
+      "sha256": "da45e2eef5c058c93703514f295772d21a08fbb2e16ae3eed3f9fc05f1398a1b"
+    },
+    {
+      "path": "guides/cheap-holidays-egypt-from-uk/index.html",
+      "sha256": "4b8f8b6aa4903d215925c10c1a6d5e9e2e917d79dc13fb20add778381d7a6687"
+    },
+    {
+      "path": "guides/cheap-holidays-florence-from-uk/index.html",
+      "sha256": "cfe1c699c79d4e2e5d7ea8abff2d853f21278d3ecfe502fc30b0c1103884d5ca"
+    },
+    {
+      "path": "guides/cheap-holidays-florida-from-uk/index.html",
+      "sha256": "8bc5245591fcb192ecd1d56de3659e6383326b24365490f61c56a9ee6a96d6b3"
+    },
+    {
+      "path": "guides/cheap-holidays-fuerteventura-from-uk/index.html",
+      "sha256": "c9d644288940fcddedb4b476413a65ee1c78f3bfa96b9352a72e37fa166ceac2"
+    },
+    {
+      "path": "guides/cheap-holidays-gran-canaria-from-uk/index.html",
+      "sha256": "eaea978eb7e6fbf1451db0b12d213201a93c03ee80a54abe7a495f147deea55f"
+    },
+    {
+      "path": "guides/cheap-holidays-greece-all-inclusive-from-uk/index.html",
+      "sha256": "4c46dfd8471af8090573f576099affa0edf469b564e07736f31e5daad2df0aec"
+    },
+    {
+      "path": "guides/cheap-holidays-greece-from-uk/index.html",
+      "sha256": "cb2834ea3d52562c93c62dd4d870ceb661c01ea01c91a4e75f3e5ee96359adc6"
+    },
+    {
+      "path": "guides/cheap-holidays-ibiza-from-uk/index.html",
+      "sha256": "55f1ffb31fcd711927b6f3ea193eb13ad8a7886e92d1e7f5ceb4387d848d5d1c"
+    },
+    {
+      "path": "guides/cheap-holidays-indonesia-from-uk/index.html",
+      "sha256": "fef83766fa4640fbfbf92ee73eb1baf90469ca7695a725a0a8fbc831ec633167"
+    },
+    {
+      "path": "guides/cheap-holidays-italy-all-inclusive-from-uk/index.html",
+      "sha256": "b821335faa737e08d7bcf7fe2674ba14eebf04f0edeb2618200ec935184c3195"
+    },
+    {
+      "path": "guides/cheap-holidays-italy-from-uk/index.html",
+      "sha256": "219e0a4bc7f76967708dd1db8a5ff1c9797a499f3f3a425024cc40476eb08ec6"
+    },
+    {
+      "path": "guides/cheap-holidays-jamaica-from-uk/index.html",
+      "sha256": "49848ca48018e7844bbad9937fa5edeca3e2ee06ad88d01e2f8f27615d2b3b5e"
+    },
+    {
+      "path": "guides/cheap-holidays-kos-from-uk/index.html",
+      "sha256": "614e70767d76e0c8924412686b5f5c0dc0fa5c2369a6018215ce5158b0f3220f"
+    },
+    {
+      "path": "guides/cheap-holidays-krakow-from-uk/index.html",
+      "sha256": "0ea949afc62e039e57247f9b5f05bbe992453b45a81ff4ae0c4778a56fc34dea"
+    },
+    {
+      "path": "guides/cheap-holidays-lanzarote-from-uk/index.html",
+      "sha256": "708f497a45ebcdccbae9d7f452ff82d74b0903e0e316818ac1c21696c659ecd0"
+    },
+    {
+      "path": "guides/cheap-holidays-las-vegas-from-uk/index.html",
+      "sha256": "82324372ce75dff194364d5fba08da15162014c6171c122b3cbb7c063d95788b"
+    },
+    {
+      "path": "guides/cheap-holidays-los-angeles-from-uk/index.html",
+      "sha256": "65c652867ecaa5fd1adfc3d98e427c46f5fe91c31e09293c8032424439a9bbf0"
+    },
+    {
+      "path": "guides/cheap-holidays-madeira-from-uk/index.html",
+      "sha256": "529de3e1403eb22b9993a33dc9e971c96232e562591ad86241dbda789eb2b8aa"
+    },
+    {
+      "path": "guides/cheap-holidays-malaysia-from-uk/index.html",
+      "sha256": "5443818abcc9c16c93c6cca3ed03232ca723e7c3d5c363a83ddbc33a2cda7aba"
+    },
+    {
+      "path": "guides/cheap-holidays-mallorca-from-uk/index.html",
+      "sha256": "62d422fd1aaeca24975643329487a1a21378681c05698e93b5bdee95747c1c77"
+    },
+    {
+      "path": "guides/cheap-holidays-malta-from-uk/index.html",
+      "sha256": "36b647b6aa060c7d3366d5c646ad428fa660b6fee58149c0f6c1587d60337316"
+    },
+    {
+      "path": "guides/cheap-holidays-marrakech-from-uk/index.html",
+      "sha256": "af812590acc18e66ae064609690acb9b0e5cf831ad915e81776016f4c1c8ea3d"
+    },
+    {
+      "path": "guides/cheap-holidays-mauritius-from-uk/index.html",
+      "sha256": "101756bb851578b12f87fcf6f1569979b9b57bbbb42209d677126c80f6d128ff"
+    },
+    {
+      "path": "guides/cheap-holidays-menorca-from-uk/index.html",
+      "sha256": "b210db6850498ae964e1cfe1d2139c988f5e8d6b7c82dd8afe86b7613c7cebf9"
+    },
+    {
+      "path": "guides/cheap-holidays-mexico-from-uk/index.html",
+      "sha256": "73c2a5ca526db9d1cbd6c2c3bd6ad5d60781ee222ec7655dbb74d85c54163818"
+    },
+    {
+      "path": "guides/cheap-holidays-morocco-from-uk/index.html",
+      "sha256": "502537ea4abf0de0001111f12bbf98e032b900d9fb850c47b19753a380bcc184"
+    },
+    {
+      "path": "guides/cheap-holidays-new-york-from-uk/index.html",
+      "sha256": "aa9c98c7fddfc833fb5f3233aa667416b03b8414c311c07f6d15e718c899ffcc"
+    },
+    {
+      "path": "guides/cheap-holidays-paris-from-uk/index.html",
+      "sha256": "3659a2b0071234b25db6a82859069a531c871e4efd4e8da4561ce13f4aa8be6c"
+    },
+    {
+      "path": "guides/cheap-holidays-portugal-all-inclusive-from-uk/index.html",
+      "sha256": "2acb05ba0b60a71cac69f9193831c1ca0b9e1dffb2c3cdd69e506d5ac491f186"
+    },
+    {
+      "path": "guides/cheap-holidays-portugal-from-uk/index.html",
+      "sha256": "74af54d1fcdcc261696879a0ca1a5074095838cb27134acf5ec3bb873befad47"
+    },
+    {
+      "path": "guides/cheap-holidays-prague-from-uk/index.html",
+      "sha256": "38c98f042d0f0c5764565adeb1cfd0a0f764a93aa134a5f9d59fbe43d3c638c4"
+    },
+    {
+      "path": "guides/cheap-holidays-rhodes-from-uk/index.html",
+      "sha256": "dd40ad32135233d4ed106403daaa1a017614d1ce3bbd888c19aae8f284708031"
+    },
+    {
+      "path": "guides/cheap-holidays-rome-from-uk/index.html",
+      "sha256": "74d09d26a71d83b0997f3ab70fdd4200e708b89ae7ca082d701beb17dd7f5862"
+    },
+    {
+      "path": "guides/cheap-holidays-santorini-from-uk/index.html",
+      "sha256": "c2d05b0ffd00d04f580fa678cc751316ec7e4bb80003ceb397e113c454e45142"
+    },
+    {
+      "path": "guides/cheap-holidays-seychelles-from-uk/index.html",
+      "sha256": "92f440acf2dd0ca1ca33a2ed5a7673885a9ddeb6bf5ab28a7480c44752d7f969"
+    },
+    {
+      "path": "guides/cheap-holidays-sharm-el-sheikh-from-uk/index.html",
+      "sha256": "23e020b04a4038d41cb02942f3d3a93028d36ccaa69972b16a9b44311550c3fc"
+    },
+    {
+      "path": "guides/cheap-holidays-singapore-from-uk/index.html",
+      "sha256": "e4a6be872d46306ead8b7d80d74ee54a81eb14a1649c6ea0cc48b109b107d37b"
+    },
+    {
+      "path": "guides/cheap-holidays-south-africa-from-uk/index.html",
+      "sha256": "0fe04ac00a9cccebc7d4a35470e4c0e8379546ed1e1f3e43c630c3b4966d5ffc"
+    },
+    {
+      "path": "guides/cheap-holidays-spain-all-inclusive-from-uk/index.html",
+      "sha256": "cd53ad4c632149c273115a03dff3bb87d86443c29f878c3094811f82e161726f"
+    },
+    {
+      "path": "guides/cheap-holidays-spain-from-uk/index.html",
+      "sha256": "d3123d757701177412b63547eeff7a9f47f6e549685c3cf6e677869e849dcb84"
+    },
+    {
+      "path": "guides/cheap-holidays-spain-june/index.html",
+      "sha256": "f1dddf87e891ef55bd7094a621421af4e53fed29e06f7b8144c1b56d3f169d3e"
+    },
+    {
+      "path": "guides/cheap-holidays-spain-september/index.html",
+      "sha256": "9319b8370797e958dac4c9165674a3bb7602c8fb12cce3cfb61db621f34a04e0"
+    },
+    {
+      "path": "guides/cheap-holidays-split-from-uk/index.html",
+      "sha256": "09d95fd41e650a2121e6c20cd9a97b22a1a88f1637be3eff6d98f802371fe5d4"
+    },
+    {
+      "path": "guides/cheap-holidays-sri-lanka-from-uk/index.html",
+      "sha256": "ab8d1352e66ad9747b1800ee571cc977c13e6c7338666d2e5d50a0fb48f06285"
+    },
+    {
+      "path": "guides/cheap-holidays-tenerife-from-uk/index.html",
+      "sha256": "9fcd618451dfa326d1d622f13a0be2fe64916c91ea28d6d78862c91d9ca86bcb"
+    },
+    {
+      "path": "guides/cheap-holidays-thailand-from-uk/index.html",
+      "sha256": "43fac7e91652a91aed797c5d27d1464558e2a2b6ff410080bebe130d5b020d42"
+    },
+    {
+      "path": "guides/cheap-holidays-tunisia-from-uk/index.html",
+      "sha256": "d49728b8ec14ea5e5d3e478ff9ed3a7aec52abbce590da7e274a424e06fcfd8e"
+    },
+    {
+      "path": "guides/cheap-holidays-turkey-all-inclusive-from-uk/index.html",
+      "sha256": "d6ee65488c18c795573257a481d0539699a1e411bd7713f53bdb6cfbc403ea11"
+    },
+    {
+      "path": "guides/cheap-holidays-turkey-from-uk/index.html",
+      "sha256": "ae90ac333e33b1bdbece689fbd355c70ddfcd2f0ea9555e57fa0cacdc335957e"
+    },
+    {
+      "path": "guides/cheap-holidays-venice-from-uk/index.html",
+      "sha256": "be8d9ffdc4d07434fa9d2b3989cc4473d8e7540f7e0d90dbdb73d1be8fec3ab8"
+    },
+    {
+      "path": "guides/cheap-holidays-vietnam-from-uk/index.html",
+      "sha256": "b84e73d96f4371941e1ca1228c4548fc012c60e91f1c99dc9de34e83f9c30b81"
+    },
+    {
+      "path": "guides/cheap-holidays-zante-from-uk/index.html",
+      "sha256": "57ad7b7424ee003753e140e2f97ac50597451b0ab90cad053f43411ca4839f40"
+    },
+    {
+      "path": "guides/cheapest-holiday-destinations-from-uk-2026/index.html",
+      "sha256": "337bc822f99549f5260d09f0923e0e7eabaa3851ca937a9ffe1af62af2b27c3d"
+    },
+    {
+      "path": "guides/cheapest-holidays-under-500-uk/index.html",
+      "sha256": "e76be631a7327ed970a2a44a8af6db8d7ddce26381337464b88ced27e89d2538"
+    },
+    {
+      "path": "guides/cheapest-places-to-holiday-in-spain/index.html",
+      "sha256": "3be60c174c6cd2d47c5904705a47704c0a01ba0310742cc406f334a0135a2847"
+    },
+    {
+      "path": "guides/cheapest-time-to-book-flights-uk/index.html",
+      "sha256": "2b2032b82289a3611cba438b5528c312a93963538b3b34001461207080e21ac5"
+    },
+    {
+      "path": "guides/cheapest-winter-sun-destinations-uk/index.html",
+      "sha256": "14cabff8e78a3cbc731ace9e802269980149abaf18b33521d606f36f1e51f3e9"
+    },
+    {
+      "path": "guides/free-audiobook-trial-uk/index.html",
+      "sha256": "19cfbd2ec529ed128c23611437f02a945e6f6a511616871897521fe8439ef270"
+    },
+    {
+      "path": "guides/greece-vs-turkey-all-inclusive/index.html",
+      "sha256": "4cfdeb6a73606f9d1bced0746362956c223b579e5629c687934a90d4fabdae5d"
+    },
+    {
+      "path": "guides/index.html",
+      "sha256": "3edcc085a16f29a34efb29159ab0550740906460bc525b9ecafdfd031e253e16"
+    },
+    {
+      "path": "guides/last-minute-holiday-deals-strategy/index.html",
+      "sha256": "6d460bd58b8cc6bc97d9e2df3895378c8f9c4adeb121c8da778d1f48461a4e99"
+    },
+    {
+      "path": "guides/prague-vs-budapest/index.html",
+      "sha256": "f98e720bff14600f44371314600bf2a89e591177eee96578999b40b86278df25"
+    },
+    {
+      "path": "guides/spain-budget-holidays/index.html",
+      "sha256": "5af12cf9230ba588e31d12c1d26dea9cce9fda644c25cab52939276d179c6187"
+    },
+    {
+      "path": "guides/spain-vs-greece-holidays/index.html",
+      "sha256": "f3529e6fc41db8d7c55894b44a4b72d6a2cf60607b3ec103dfa853b3b3c345a4"
+    },
+    {
+      "path": "guides/spain-vs-portugal-holidays/index.html",
+      "sha256": "684711cfd63d0bac8d0ceb89a568add22a6e62ffc4ac5a5be2452e179769f982"
+    },
+    {
+      "path": "guides/tenerife-vs-antalya-winter-sun/index.html",
+      "sha256": "7f5a1db27d6ecf32bb4a596b4ede0c19bd18f0de8177151404998503c5b6b822"
+    },
+    {
+      "path": "guides/travel-essentials-amazon-uk/index.html",
+      "sha256": "b8fd53d743e6971776cab4d001f34e6eb60e71407c350b1c0e26a103ed330df7"
+    },
+    {
+      "path": "guides/turkey-vs-spain-all-inclusive/index.html",
+      "sha256": "9fe8e93c9fc1a16f9cca937e6c61e3165d4fda962253b42f2a8616b5b2fefc6d"
+    },
+    {
+      "path": "how-we-research/index.html",
+      "sha256": "99ddb58ab0121d451af0cc91cca5488c5af84405c95ca2e702b9a11efb8de994"
+    },
+    {
+      "path": "index.html",
+      "sha256": "f862f8a8f038758a08b42a4ec67f3c23b7057d329841e4175762efdf5b46cdf9"
+    },
+    {
+      "path": "make-money-for-travel/affiliate-marketing-for-travel-fund-uk.html",
+      "sha256": "c8b5e0e864bf0af453a034128625f1c3176a55cf32b4ac0a317683fbe9ec404f"
+    },
+    {
+      "path": "make-money-for-travel/ai-tools-vs-side-hustles-for-travel.html",
+      "sha256": "88148ea10fcff42de0c41ce375d0b19b152b32690ad54619ced2de50bed9d5e0"
+    },
+    {
+      "path": "make-money-for-travel/best-ai-tools-to-make-money-for-travel.html",
+      "sha256": "5d58d5510ac72f4a2fd47845f5b09f6f9a8c9b7fa28f99ab8eaa5500033304bb"
+    },
+    {
+      "path": "make-money-for-travel/best-ai-tools-to-make-money-online-2026-uk.html",
+      "sha256": "5ccaf1ef72d7e6512593174819508a229c9723d990740688959856624c19d158"
+    },
+    {
+      "path": "make-money-for-travel/best-side-hustles-uk-2026-ranked.html",
+      "sha256": "2c40694391b2ec5abb790821c26c919681b1459c91b76b0b2b77c6896b83d519"
+    },
+    {
+      "path": "make-money-for-travel/content-writing-side-hustle-for-travel.html",
+      "sha256": "6ac11fc901a99c3499c3f44925edffd5a241258ad71b7caa905cc789e2e46150"
+    },
+    {
+      "path": "make-money-for-travel/delivery-apps-to-save-for-holiday-uk.html",
+      "sha256": "640364704c74689035197f0ec57d8f96c965d9d95d621d0512a66170aeac7175"
+    },
+    {
+      "path": "make-money-for-travel/earn-500-fast-uk-for-travel.html",
+      "sha256": "43b843ca8988cefa655b7dcb292c9d1127398a7629893965adb23e6a94fc9fcc"
+    },
+    {
+      "path": "make-money-for-travel/freelance-jobs-for-travel-uk.html",
+      "sha256": "a3edb20a2b98685d334b78f3c7b72f74269c73f578e1887585dd4f13561b0096"
+    },
+    {
+      "path": "make-money-for-travel/freelancing-for-travel-income.html",
+      "sha256": "4453c9216ebda9368913f0a1d0aa7967c7b1e88dd60fc0bceb5139328305047c"
+    },
+    {
+      "path": "make-money-for-travel/how-to-make-500-for-travel-2026.html",
+      "sha256": "123d6cffec214d690b96e699873a19432466c6e2efa5ce251a7d337ded53c7cc"
+    },
+    {
+      "path": "make-money-for-travel/how-to-make-money-for-travel-uk.html",
+      "sha256": "fd7bfdbc6b6b6d93335ae18f316b86ad75c65b6ccd725b3d3f17baae90b21d21"
+    },
+    {
+      "path": "make-money-for-travel/how-to-make-money-online-uk-beginners-2026.html",
+      "sha256": "331f3cf6a70cada63eb14435f40861809b77cb6bfcbc0457022337fe91d516ed"
+    },
+    {
+      "path": "make-money-for-travel/index.html",
+      "sha256": "5fb6f53810230c443e6562128c185bd67ea74f50257a709c8750162b6bde4053"
+    },
+    {
+      "path": "make-money-for-travel/make-money-fast-for-holiday-uk.html",
+      "sha256": "e881bb97e877056eb19d96c85b562b0b45a88fba46c0090124a422ef4dd62af7"
+    },
+    {
+      "path": "make-money-for-travel/make-money-online-uk-beginners-for-travel.html",
+      "sha256": "13a0e135dbeda680c673959aa8219484f2c24dbc2277e679efdb1bea9d0874a2"
+    },
+    {
+      "path": "make-money-for-travel/no-experience-remote-work-for-travel-uk.html",
+      "sha256": "b177563826d952964b07b30079a14c7139c8e630f33db29e920d4ae2d33dc16e"
+    },
+    {
+      "path": "make-money-for-travel/online-tutoring-to-fund-travel-uk.html",
+      "sha256": "a621078f5f82f6f88c5dc35193f874b4ce66e0af050ba8e03b91b72296702040"
+    },
+    {
+      "path": "make-money-for-travel/passive-income-for-travel-beginners-uk.html",
+      "sha256": "1e34de29f2f1a928e6e753d29a44c98f2e7c0ecc014d17f6df5508429f6e8f8e"
+    },
+    {
+      "path": "make-money-for-travel/passive-income-ideas-for-travel-2026.html",
+      "sha256": "46eaeb88348e1843add62b6dcfe8a2f585b785e56bdb6a574435823e1024e9a8"
+    },
+    {
+      "path": "make-money-for-travel/pet-sitting-and-dog-walking-for-travel-money-uk.html",
+      "sha256": "377790e83f30e0b7455edd07b7794bfc5d248d6bfca68571d3159524846f0c50"
+    },
+    {
+      "path": "make-money-for-travel/print-on-demand-for-travel-fund-uk.html",
+      "sha256": "5f8ca4df1d27dde34236257e7b8393fc06036e687886bc1f4cea7d13fa2c9fb1"
+    },
+    {
+      "path": "make-money-for-travel/remote-jobs-to-fund-travel.html",
+      "sha256": "0f5980e7ca5504db30a6bf31eb56961fd16cee3ca5b6f9562074e5b1698add69"
+    },
+    {
+      "path": "make-money-for-travel/remote-jobs-to-travel-the-world-uk.html",
+      "sha256": "6c251e7f19d40707ec6cf0afbcea70f48e28b3551b0b7e258d27592be29eded9"
+    },
+    {
+      "path": "make-money-for-travel/reselling-items-to-fund-travel-uk.html",
+      "sha256": "658d1fa54ea625475634b47c45d9458e995cfd3e7d16e995f2f71d787cbd80b5"
+    },
+    {
+      "path": "make-money-for-travel/sell-digital-products-for-travel-income-uk.html",
+      "sha256": "3a50d881336a84054bced7162a290d0beb94660e290bfbf6407f5259ff10d78c"
+    },
+    {
+      "path": "make-money-for-travel/side-hustles-to-fund-holidays-uk-2026.html",
+      "sha256": "c1e86a127efc503e0f570e06977e51def4d59d3c68098c09951a85d63b9e28c7"
+    },
+    {
+      "path": "make-money-for-travel/side-hustles-to-pay-for-holidays.html",
+      "sha256": "4e15096126e6e134021d5d26fd9d3bd27bee117b06fed2525ad21a0d0cc894fb"
+    },
+    {
+      "path": "make-money-for-travel/side-hustles-vs-freelancing-for-travel.html",
+      "sha256": "70aa16d9bfcede8b0fd55699ff8e0857236d0373e4db1acb5c19ee927c2aa346"
+    },
+    {
+      "path": "make-money-for-travel/side-hustles-vs-passive-income-for-travel.html",
+      "sha256": "00e616f802ed26e07a2dfbc04baa43132fa8536af118309dc10a7270ddc85cb6"
+    },
+    {
+      "path": "make-money-for-travel/social-media-management-for-travel-income-uk.html",
+      "sha256": "16b93cdf022f6a90b7f0f4a640382983b76c24f4e5641a7a0c7421077f1d09e8"
+    },
+    {
+      "path": "make-money-for-travel/virtual-assistant-work-for-travel-uk.html",
+      "sha256": "94e17f955798397cad7158ae15f0dd9941233ddad100318195200fbab92616ca"
+    },
+    {
+      "path": "make-money-for-travel/weekend-side-hustles-for-travel-fund-uk.html",
+      "sha256": "86c4a7a503c64bc414e6ece8f09772f9909f8d71b2f0a0e3ae36c385824fd84a"
+    },
+    {
+      "path": "planner/index.html",
+      "sha256": "0acaf8d9ff7a642cbdb5d0582021302562e021bc64937681635ea38cb9f86826"
+    },
+    {
+      "path": "privacy/index.html",
+      "sha256": "28e6d3193212eb2f18903eaec65d12b57b4691dd431511e48c88c0a8e915c9a8"
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "33a7f3d7239889920122e81c57ca031a1b7c474f914f428b32d768b8ce355436"
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "8184a4b089245779fa223767d7d584df153eccd99b85cce377f0d02d2c2ef538"
+    },
+    {
+      "path": "taste-the-world/index.html",
+      "sha256": "304be81ace2e3213a8ec7a5bafc175d7a8249271b8f8561ed194f373f97086c9"
+    },
+    {
+      "path": "taste-the-world/indian-recipes/butter-chicken/index.html",
+      "sha256": "bab5b35dc9d730c0db5721146a908fe7ae2af49cc3bfcc2e80e84bcfed7e4bc8"
+    },
+    {
+      "path": "taste-the-world/indian-recipes/chana-masala/index.html",
+      "sha256": "dd7e8a90d3e138a2c71dfec9135a542be7942f6723ec4349ca62cff73197d90f"
+    },
+    {
+      "path": "taste-the-world/indian-recipes/chicken-tikka-masala/index.html",
+      "sha256": "387c0de94b28ed4602eaf2327e8b1e6077edf42c55ce42bbae4186576f68592d"
+    },
+    {
+      "path": "taste-the-world/indian-recipes/dal-tadka/index.html",
+      "sha256": "9b9379cc28c69da2796e28a5475599dea6f9229724fdd1b9b2585cc19cc205d5"
+    },
+    {
+      "path": "taste-the-world/indian-recipes/goan-fish-curry/index.html",
+      "sha256": "f1d4a68c9d2f7b02f9991b48202bb9f8f1df2182a02287bc1b1cc369b4c4f9b5"
+    },
+    {
+      "path": "taste-the-world/indian-recipes/index.html",
+      "sha256": "cd4ee85b5ff383a49af46676ed3c74490737d4a59ca91b49d03cfbdf420ed1b8"
+    },
+    {
+      "path": "taste-the-world/thai-recipes/chicken-satay/index.html",
+      "sha256": "dcac2d3ce7d860ef811c0e1c410f9d4ab5fac87f0df0c1b0d14cafc157aa47dc"
+    },
+    {
+      "path": "taste-the-world/thai-recipes/index.html",
+      "sha256": "c0299128b984a13b729f1018eba9c9b4b8ae7dedbceaa464cf1184e42f466a5c"
+    },
+    {
+      "path": "taste-the-world/thai-recipes/pad-thai/index.html",
+      "sha256": "d225054cc8fe7fdf4483399f019567fdfbba460d6dc666dde077a071253b6ca6"
+    },
+    {
+      "path": "taste-the-world/thai-recipes/thai-basil-chicken/index.html",
+      "sha256": "a2fa613ce1a430dcf84480ad8562da8ae33494703818a5077daa508eb35f0817"
+    },
+    {
+      "path": "taste-the-world/thai-recipes/thai-green-curry/index.html",
+      "sha256": "95d572ee44548b3484740f3200ecb2bfd476c3d0f1ad132686a8333d4f5d4461"
+    },
+    {
+      "path": "taste-the-world/thai-recipes/thai-red-curry/index.html",
+      "sha256": "bef8a033b5168c9bed6150e0d50632881df960f5d8e154f17257d1d17532dd37"
+    },
+    {
+      "path": "terms/index.html",
+      "sha256": "e07be0bd8ff29fb0f61712c0e928122ba6dd755b36714f94cef0faab82fc7b39"
+    },
+    {
+      "path": "videos/ai-tools-to-make-money-2026.html",
+      "sha256": "4f75e1d327f917ec92f3c57598401aa8c25299f9cc30ac7ebc87dc083ffe912e"
+    },
+    {
+      "path": "videos/best-side-hustles-uk-2026.html",
+      "sha256": "cf45e5ab738aed48c0a657657b99098e00137b5dadbfc9ed5d34472a9685f544"
+    },
+    {
+      "path": "videos/how-to-make-500-for-travel.html",
+      "sha256": "2b2654262ec427e861038bcbe1848d1dec572cf802f4721bb080bd32035dfaf4"
+    },
+    {
+      "path": "videos/index.html",
+      "sha256": "4ee480d98ca30e33bc1448451257f8f2188c6e8f52baf9eb5adcd7d10406d5c5"
+    },
+    {
+      "path": "videos/passive-income-for-travel.html",
+      "sha256": "7e0e9eebf0842bbb1c85644b3338e3d2da1590effe3de0f18622358cb7f230e4"
+    },
+    {
+      "path": "videos/remote-jobs-for-travel.html",
+      "sha256": "dbb84e630eaa1c128f515eeb65283febd7933ea6f71be8a72e51a72bb759e2da"
+    },
+    {
+      "path": "visit-uk/avoid-motorway-fuel-prices/index.html",
+      "sha256": "48cd10be786bc5a019a28cdd92b66a34665ab18d6f9a0dd6c6929c43c7f0405d"
+    },
+    {
+      "path": "visit-uk/best-uk-airport-for-your-itinerary/index.html",
+      "sha256": "63fed7c70ea1d4312a811455b9c7fd190de6a224e6cd6bf3d6bb3de5310bab22"
+    },
+    {
+      "path": "visit-uk/car-hire-and-driving-in-the-uk/index.html",
+      "sha256": "f7666cdb75fbddbf548b5e37eaf7b76d662c3c33bee92c4fe5e671c0c0c2b1c1"
+    },
+    {
+      "path": "visit-uk/choosing-uk-accommodation/index.html",
+      "sha256": "7e14f1f384b6536b41d846c95e11e435ede997460fdf45ee382ece2e7b258b79"
+    },
+    {
+      "path": "visit-uk/contactless-or-oyster-for-visitors/index.html",
+      "sha256": "cdbd61aff2bdedc51c2da98826e796a76ba17bc4ab35806ef840009e84db157b"
+    },
+    {
+      "path": "visit-uk/family-and-accessible-airport-transfers/index.html",
+      "sha256": "e0c105dad8dee4447c86938579d580fe7730f65ee93734b7a5da95b56c6f826f"
+    },
+    {
+      "path": "visit-uk/first-24-hours-in-the-uk/index.html",
+      "sha256": "6fbae482c10800197632d26f8e925b94c328984ee279f7ddbd4fdf64eca10431"
+    },
+    {
+      "path": "visit-uk/gatwick-airport-to-london/index.html",
+      "sha256": "9ace24d34b86c8e966e3e357989ab78f03698f7d3538d15019deed39c2a261c7"
+    },
+    {
+      "path": "visit-uk/heathrow-airport-to-london/index.html",
+      "sha256": "394fba7667012e8c73c7646d606e70347c122007d646d32928046ca1de877117"
+    },
+    {
+      "path": "visit-uk/index.html",
+      "sha256": "305916567bfb2f68847305e5756b47fef8241e807582322e11c58865c175fad2"
+    },
+    {
+      "path": "visit-uk/lands-end-cornwall-on-a-budget/index.html",
+      "sha256": "8572982968d38514212f231cc6304fb111819b5404346c9ba3883164ce511ac9"
+    },
+    {
+      "path": "visit-uk/london-on-a-budget/index.html",
+      "sha256": "8f1732299e43d83d125d59574f86fa3bb8bb68419575f6563569ca4acca48133"
+    },
+    {
+      "path": "visit-uk/supermarkets-for-tourists/index.html",
+      "sha256": "950959d891dc2eb2bb18f2b18e23afc8361ade589017ac21c0264b2a6eccf305"
+    },
+    {
+      "path": "visit-uk/uk-eta-or-visitor-visa/index.html",
+      "sha256": "3493698679611a9963839fc56627076a9c4d403ad55e2373c95935af9b8b1687"
+    },
+    {
+      "path": "visit-uk/uk-itinerary-7-days-without-car/index.html",
+      "sha256": "7fe31cc753c3aa1a3297d29e995aeec9201ea8bdef112416cbb76f210fdb8944"
+    },
+    {
+      "path": "visit-uk/uk-trip-cost-7-days/index.html",
+      "sha256": "ebe2a9b2af1c88008c14ad912f1306be8189cfb3aaddd3c6ef5cb3759d8ab61d"
+    }
+  ]
+}

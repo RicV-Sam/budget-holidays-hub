@@ -104,7 +104,9 @@ class PageParser(HTMLParser):
 
 def html_files(root):
     for path in root.rglob("*.html"):
-        if any(part in IGNORED_DIRS for part in path.parts):
+        # An explicitly selected _site root is the artifact to audit, not an
+        # ignored descendant of the repository currently being traversed.
+        if any(part in IGNORED_DIRS for part in path.relative_to(root).parts):
             continue
         yield path
 

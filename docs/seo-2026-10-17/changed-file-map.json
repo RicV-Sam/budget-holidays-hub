@@ -1,0 +1,1079 @@
+[
+  {
+    "file": ".github/workflows/pages.yml",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "README.md",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "assets/css/budget-tools.css",
+    "findings": [
+      "BHH-10",
+      "BHH-11"
+    ],
+    "url": null
+  },
+  {
+    "file": "assets/css/style.css",
+    "findings": [
+      "BHH-09"
+    ],
+    "url": null
+  },
+  {
+    "file": "assets/downloads/holiday-budget-worksheet.csv",
+    "findings": [],
+    "url": null
+  },
+  {
+    "file": "assets/js/budget-model.js",
+    "findings": [
+      "BHH-10",
+      "BHH-11"
+    ],
+    "url": null
+  },
+  {
+    "file": "assets/js/budget-tools.js",
+    "findings": [
+      "BHH-10",
+      "BHH-11"
+    ],
+    "url": null
+  },
+  {
+    "file": "calculator/index.html",
+    "findings": [
+      "BHH-10",
+      "BHH-11"
+    ],
+    "url": "https://budgetholidayshub.com/calculator/"
+  },
+  {
+    "file": "contact/index.html",
+    "findings": [
+      "BHH-20"
+    ],
+    "url": "https://budgetholidayshub.com/contact/"
+  },
+  {
+    "file": "data/guide-relationships.json",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "data/legacy-destination-cost-review.json",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "data/travel-claims.json",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/analytics-runtime.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/analytics-zoom.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/baseline.json",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/browser-matrix.json",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/changed-file-map.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/factual-sources.md",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/input/Budget_Holidays_Hub_SEO_Evidence_2026-10-17.zip",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/issue-ledger.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/live-baseline-routes.json",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/performance-summary.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/pr-description.md",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/prepared-route-checks.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/preview/calculator-390.png",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/preview/greece-vs-turkey-all-inclusive-390.png",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/preview/home-1440.png",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/preview/home-390.png",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/preview/lands-end-cornwall-on-a-budget-390.png",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/replacement-images-http.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/review-cleanup.json",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/review.md",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/shared-content.md",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/technical-changes.json",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/tool-flow.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/tools.md",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/validation.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "docs/seo-2026-10-17/verified-search-baseline.json",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "guides/budget-family-beach-holidays-europe/index.html",
+    "findings": [
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/budget-family-beach-holidays-europe/"
+  },
+  {
+    "file": "guides/cheap-all-inclusive-holidays-uk/index.html",
+    "findings": [
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-all-inclusive-holidays-uk/"
+  },
+  {
+    "file": "guides/cheap-family-holidays-spain/index.html",
+    "findings": [
+      "BHH-13",
+      "BHH-14"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-family-holidays-spain/"
+  },
+  {
+    "file": "guides/cheap-holidays-albania-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-albania-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-amsterdam-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-amsterdam-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-antalya-from-uk/index.html",
+    "findings": [],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-antalya-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-bali-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-bali-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-barbados-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-barbados-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-bruges-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-bruges-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-bulgaria-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-bulgaria-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-cambodia-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-cambodia-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-canary-islands-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-canary-islands-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-cape-verde-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-cape-verde-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-corfu-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-corfu-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-croatia-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-croatia-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-cyprus-all-inclusive-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-05",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-cyprus-all-inclusive-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-cyprus-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-cyprus-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-dominican-republic-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-dominican-republic-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-dubai-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-dubai-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-dubrovnik-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-dubrovnik-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-egypt-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-egypt-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-florence-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-florence-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-florida-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-florida-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-fuerteventura-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-fuerteventura-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-gran-canaria-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-gran-canaria-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-greece-all-inclusive-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-05",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-greece-all-inclusive-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-greece-from-uk/index.html",
+    "findings": [],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-greece-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-ibiza-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-ibiza-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-indonesia-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-indonesia-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-italy-all-inclusive-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-05",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-italy-all-inclusive-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-italy-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-italy-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-jamaica-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-jamaica-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-kos-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-kos-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-krakow-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-krakow-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-lanzarote-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-lanzarote-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-las-vegas-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-las-vegas-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-los-angeles-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-los-angeles-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-madeira-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-madeira-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-malaysia-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-malaysia-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-mallorca-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-mallorca-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-malta-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-malta-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-menorca-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-menorca-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-mexico-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-mexico-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-morocco-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-morocco-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-new-york-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-new-york-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-paris-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-03",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-paris-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-portugal-all-inclusive-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-05",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-portugal-all-inclusive-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-portugal-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-portugal-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-rhodes-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-rhodes-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-santorini-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-santorini-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-seychelles-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-seychelles-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-sharm-el-sheikh-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-sharm-el-sheikh-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-singapore-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-singapore-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-south-africa-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-south-africa-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-spain-all-inclusive-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-05",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-spain-all-inclusive-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-spain-june/index.html",
+    "findings": [
+      "BHH-13",
+      "BHH-14"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-spain-june/"
+  },
+  {
+    "file": "guides/cheap-holidays-spain-september/index.html",
+    "findings": [
+      "BHH-13",
+      "BHH-14"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-spain-september/"
+  },
+  {
+    "file": "guides/cheap-holidays-split-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-06",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-split-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-sri-lanka-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-sri-lanka-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-tenerife-from-uk/index.html",
+    "findings": [],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-tenerife-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-thailand-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-thailand-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-tunisia-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-tunisia-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-turkey-all-inclusive-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-05",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-turkey-all-inclusive-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-turkey-from-uk/index.html",
+    "findings": [],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-turkey-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-venice-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-venice-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-vietnam-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-vietnam-from-uk/"
+  },
+  {
+    "file": "guides/cheap-holidays-zante-from-uk/index.html",
+    "findings": [
+      "BHH-01",
+      "BHH-02",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheap-holidays-zante-from-uk/"
+  },
+  {
+    "file": "guides/cheapest-holiday-destinations-from-uk-2026/index.html",
+    "findings": [
+      "BHH-12"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheapest-holiday-destinations-from-uk-2026/"
+  },
+  {
+    "file": "guides/cheapest-holidays-under-500-uk/index.html",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheapest-holidays-under-500-uk/"
+  },
+  {
+    "file": "guides/cheapest-places-to-holiday-in-spain/index.html",
+    "findings": [
+      "BHH-13",
+      "BHH-14"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheapest-places-to-holiday-in-spain/"
+  },
+  {
+    "file": "guides/cheapest-time-to-book-flights-uk/index.html",
+    "findings": [
+      "BHH-03",
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/cheapest-time-to-book-flights-uk/"
+  },
+  {
+    "file": "guides/cheapest-winter-sun-destinations-uk/index.html",
+    "findings": [],
+    "url": "https://budgetholidayshub.com/guides/cheapest-winter-sun-destinations-uk/"
+  },
+  {
+    "file": "guides/greece-vs-turkey-all-inclusive/index.html",
+    "findings": [
+      "BHH-08",
+      "BHH-12"
+    ],
+    "url": "https://budgetholidayshub.com/guides/greece-vs-turkey-all-inclusive/"
+  },
+  {
+    "file": "guides/index.html",
+    "findings": [
+      "BHH-20"
+    ],
+    "url": "https://budgetholidayshub.com/guides/"
+  },
+  {
+    "file": "guides/last-minute-holiday-deals-strategy/index.html",
+    "findings": [
+      "BHH-07"
+    ],
+    "url": "https://budgetholidayshub.com/guides/last-minute-holiday-deals-strategy/"
+  },
+  {
+    "file": "guides/prague-vs-budapest/index.html",
+    "findings": [],
+    "url": "https://budgetholidayshub.com/guides/prague-vs-budapest/"
+  },
+  {
+    "file": "guides/tenerife-vs-antalya-winter-sun/index.html",
+    "findings": [
+      "BHH-03"
+    ],
+    "url": "https://budgetholidayshub.com/guides/tenerife-vs-antalya-winter-sun/"
+  },
+  {
+    "file": "package.json",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "planner/index.html",
+    "findings": [
+      "BHH-10",
+      "BHH-11"
+    ],
+    "url": "https://budgetholidayshub.com/planner/"
+  },
+  {
+    "file": "scripts/build-budget-tools.mjs",
+    "findings": [
+      "BHH-10",
+      "BHH-11"
+    ],
+    "url": null
+  },
+  {
+    "file": "scripts/check_legacy_cost_content.py",
+    "findings": [],
+    "url": null
+  },
+  {
+    "file": "scripts/repair_legacy_destination_costs.py",
+    "findings": [],
+    "url": null
+  },
+  {
+    "file": "scripts/review-spain-cluster.py",
+    "findings": [
+      "BHH-13",
+      "BHH-14"
+    ],
+    "url": null
+  },
+  {
+    "file": "scripts/seo_audit.py",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "scripts/seo_consistency_audit.py",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "scripts/seo_release_checks.py",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "scripts/standardise_site_shell.py",
+    "findings": [],
+    "url": null
+  },
+  {
+    "file": "sitemap.xml",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "sitemap_gen.py",
+    "findings": [
+      "BHH-16",
+      "BHH-17"
+    ],
+    "url": null
+  },
+  {
+    "file": "tests/budget-model.test.mjs",
+    "findings": [
+      "BHH-10",
+      "BHH-11",
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "tests/test_consistency.py",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "tests/test_encoding.py",
+    "findings": [
+      "BHH-16"
+    ],
+    "url": null
+  },
+  {
+    "file": "visit-uk/lands-end-cornwall-on-a-budget/index.html",
+    "findings": [
+      "BHH-04",
+      "BHH-12"
+    ],
+    "url": "https://budgetholidayshub.com/visit-uk/lands-end-cornwall-on-a-budget/"
+  },
+  {
+    "file": "visit-uk/london-on-a-budget/index.html",
+    "findings": [],
+    "url": "https://budgetholidayshub.com/visit-uk/london-on-a-budget/"
+  },
+  {
+    "file": "visit-uk/uk-trip-cost-7-days/index.html",
+    "findings": [
+      "BHH-12"
+    ],
+    "url": "https://budgetholidayshub.com/visit-uk/uk-trip-cost-7-days/"
+  }
+]

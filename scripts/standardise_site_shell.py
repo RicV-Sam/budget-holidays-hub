@@ -6,6 +6,31 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+
+def repair_place_name_encoding(html: str) -> str:
+    """Recover UTF-8 place-name bytes previously read as Windows-1252/Latin-1.
+
+    Only candidate words containing a known leading byte are considered. Correct
+    accented text either has no candidate byte or fails the strict UTF-8 decode
+    and is left intact. Never strip accents or decode the entire document twice.
+    """
+    def repair(match: re.Match[str]) -> str:
+        word = match.group(0)
+        if not any(char in word for char in ("\u00c3", "\u00c4", "\u00c5")):
+            return word
+        try:
+            raw = bytearray()
+            for char in word:
+                try:
+                    raw.extend(char.encode("cp1252"))
+                except UnicodeEncodeError:
+                    raw.extend(char.encode("latin1"))
+            return raw.decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            return word
+
+    return re.sub(r"[\w\u0080-\u024f\u2000-\u206f]+", repair, html)
+
 NAV_PATTERN = re.compile(
     r'<nav\s+aria-label="Main navigation"\s+class="site-nav">.*?</nav>',
     flags=re.IGNORECASE | re.DOTALL,
@@ -97,6 +122,8 @@ def main() -> None:
 
         for broken, fixed in replacements.items():
             updated = updated.replace(broken, fixed)
+
+        updated = repair_place_name_encoding(updated)
 
         if updated != html:
             path.write_text(updated, encoding="utf-8", newline="\n")

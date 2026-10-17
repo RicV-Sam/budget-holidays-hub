@@ -1,0 +1,21 @@
+[
+  "Unknown costs remain partial",
+  "UK example \u00a31496 party / \u00a3748 each",
+  "15% buffer \u00a31720.40 / \u00a3860.20",
+  "Invalid days rejected; error receives focus",
+  "Child ages required",
+  "Completed quote CSV downloaded",
+  "Print action requests browser print",
+  "A4 print PDF rendered",
+  "Matched budgets show \u00a3120 difference; confirmation required",
+  "Different room counts block comparison",
+  "No-JS example and blank worksheet available",
+  "Keyboard skip link reaches main",
+  "Keyboard controls follow days to nights",
+  {
+    "textZoom200": {
+      "client": 625,
+      "scroll": 629
+    }
+  }
+]

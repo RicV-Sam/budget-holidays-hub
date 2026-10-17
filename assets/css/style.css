@@ -773,6 +773,15 @@ main {
     margin-bottom: 24px;
 }
 
+.card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.cost-breakdown-wrapper {
+    overflow-wrap: anywhere;
+}
+
 .card h1 {
     margin: 0;
     font-size: clamp(1.8rem, 1.4rem + 1vw, 2.6rem);
@@ -1872,8 +1881,8 @@ section.card table td:last-child {
 
 .route-section {
     background: #eaf1f3;
-    margin-inline: calc(50% - 50vw);
-    padding-inline: max(24px, calc((100vw - 1160px) / 2));
+    /* Stay inside the containing block: 100vw includes the vertical scrollbar. */
+    padding-inline: clamp(24px, 4vw, 48px);
 }
 
 .route-grid,

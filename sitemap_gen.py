@@ -60,6 +60,7 @@ def resolved_lastmod(path, fallback):
     return article_date_modified(path) or fallback
 
 
+substantive_2026_10_17_lastmod_paths = {"guides/", "calculator/", "planner/", "contact/"}
 substantive_2026_09_08_lastmod_paths = {"guides/", "guides/cheap-holidays-spain-from-uk/"}
 substantive_2026_09_05_lastmod_paths = {"", "about/", "visit-uk/"}
 
@@ -303,6 +304,8 @@ sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n\n'
 for path, freq, prio in pages:
     if path == "visit-uk/":
         lastmod = "2026-09-15"  # Reworked visitor planning hub.
+    elif path in substantive_2026_10_17_lastmod_paths:
+        lastmod = "2026-10-17"
     elif path in substantive_2026_09_08_lastmod_paths:
         lastmod = "2026-09-08"
     elif path in substantive_2026_09_05_lastmod_paths:
@@ -330,7 +333,9 @@ for path, freq, prio in pages:
 
 # Focus pages
 for path in focus_pages:
-    if path in substantive_2026_09_08_lastmod_paths:
+    if path in substantive_2026_10_17_lastmod_paths:
+        lastmod = "2026-10-17"
+    elif path in substantive_2026_09_08_lastmod_paths:
         lastmod = "2026-09-08"
     elif path in substantive_2026_09_05_lastmod_paths:
         lastmod = "2026-09-05"
@@ -353,7 +358,9 @@ for path in focus_pages:
 
 # Other guides
 for path in guides:
-    if path in substantive_2026_09_08_lastmod_paths:
+    if path in substantive_2026_10_17_lastmod_paths:
+        lastmod = "2026-10-17"
+    elif path in substantive_2026_09_08_lastmod_paths:
         lastmod = "2026-09-08"
     elif path in substantive_2026_09_05_lastmod_paths:
         lastmod = "2026-09-05"

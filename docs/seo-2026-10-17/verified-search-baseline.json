@@ -1,0 +1,148 @@
+{
+  "audit_date": "2026-10-17",
+  "gsc_settled_through": "2026-10-14",
+  "gsc_date_basis": "America/Los_Angeles",
+  "periods": {
+    "current": [
+      "2026-09-17",
+      "2026-10-14"
+    ],
+    "previous": [
+      "2026-08-20",
+      "2026-09-16"
+    ],
+    "ninety_days": [
+      "2026-07-17",
+      "2026-10-14"
+    ]
+  },
+  "main_current": {
+    "row_count": 29,
+    "clicks": 5,
+    "impressions": 4269,
+    "ctr_percent": 0.11712344811431248,
+    "impression_weighted_position": 32.15624267978449
+  },
+  "main_previous": {
+    "row_count": 28,
+    "clicks": 11,
+    "impressions": 5577,
+    "ctr_percent": 0.19723865877712032,
+    "impression_weighted_position": 44.27362381208535
+  },
+  "main_90d_page_aggregate": {
+    "row_count": 40,
+    "clicks": 25,
+    "impressions": 15619,
+    "ctr_percent": 0.16006146360202317,
+    "impression_weighted_position": 42.20148537038223
+  },
+  "domain_current_daily_aggregate": {
+    "row_count": 28,
+    "clicks": 55,
+    "impressions": 5215,
+    "ctr_percent": 1.0546500479386385,
+    "impression_weighted_position": 29.809395973154363
+  },
+  "domain_current_page_aggregate": {
+    "row_count": 52,
+    "clicks": 55,
+    "impressions": 5429,
+    "ctr_percent": 1.013077914901455,
+    "impression_weighted_position": 29.180512064836986
+  },
+  "nature_current_page_aggregate": {
+    "row_count": 23,
+    "clicks": 50,
+    "impressions": 1160,
+    "ctr_percent": 4.310344827586207,
+    "impression_weighted_position": 18.229310344827585
+  },
+  "change": {
+    "clicks_absolute": -6,
+    "clicks_percent": -54.54545454545454,
+    "impressions_absolute": -1308,
+    "impressions_percent": -23.453469607315757,
+    "ctr_percentage_points": -0.08011521066280784
+  },
+  "sitemap_urls": 118,
+  "current_visible_sitemap_urls": 29,
+  "ninety_day_visible_sitemap_urls": 33,
+  "ninety_day_historical_urls": [
+    {
+      "keys": [
+        "https://budgetholidayshub.com/make-money-for-travel/"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 36.333333333333336
+    },
+    {
+      "keys": [
+        "https://budgetholidayshub.com/make-money-for-travel/best-side-hustles-uk-2026-ranked.html"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 23
+    },
+    {
+      "keys": [
+        "https://budgetholidayshub.com/taste-the-world/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 46
+    },
+    {
+      "keys": [
+        "https://budgetholidayshub.com/taste-the-world/indian-recipes/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 38
+    },
+    {
+      "keys": [
+        "https://budgetholidayshub.com/taste-the-world/thai-recipes/"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 62.38461538461539
+    },
+    {
+      "keys": [
+        "https://budgetholidayshub.com/taste-the-world/thai-recipes/thai-red-curry/"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 58
+    },
+    {
+      "keys": [
+        "https://budgetholidayshub.com/videos/ai-tools-to-make-money-2026.html"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    }
+  ],
+  "inspection_counts": {
+    "Submitted and indexed": 10,
+    "Crawled - currently not indexed": 1,
+    "URL is unknown to Google": 1
+  },
+  "limits": [
+    "Visible performance rows are not an indexation inventory.",
+    "Page-group and property-group impressions can differ; do not add Nature page impressions to main impressions and compare that sum to domain daily impressions.",
+    "Named query/page rows omit traffic present in page totals. Clicks cannot be attributed to an unseen query.",
+    "Main country and device responses each total zero clicks and 3168 impressions, matching the named query/page subset rather than the reconciled main baseline. Do not use as full-audience estimates until independently reconciled.",
+    "Small click counts do not establish a cause of change or a reliable forecast."
+  ]
+}

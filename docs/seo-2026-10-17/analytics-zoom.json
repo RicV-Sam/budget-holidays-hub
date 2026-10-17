@@ -1,0 +1,12 @@
+{
+  "analytics": {
+    "loaders": 1,
+    "configs": 1,
+    "consentController": false
+  },
+  "collectionRequests": [],
+  "textZoom200Settled": {
+    "client": 625,
+    "scroll": 625
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-10-17",
+  "url": "http://127.0.0.1:8768/guides/greece-vs-turkey-all-inclusive/",
+  "source_loader_count": 1,
+  "source_config_count": 1,
+  "runtime_gtag": "function",
+  "google_tag_manager_runtime_loaded": true,
+  "resources_observed": [
+    {
+      "host": "www.googletagmanager.com",
+      "path": "/gtag/js"
+    },
+    {
+      "host": "www.google.com",
+      "path": "/ccm/collect",
+      "event": "page_view",
+      "measurement_id": "AW-11481256899"
+    },
+    {
+      "host": "googleads.g.doubleclick.net",
+      "path": "/pagead/viewthroughconversion/11481256899/",
+      "event": "gtag.config"
+    }
+  ],
+  "ga4_collection_requests_observed": 0,
+  "limits": "Incumbent tag loaded and Google Ads collection observed; this is not GA4 event receipt. No account destination or consent controller changed. No local shared consent-state controller was found in source. No GA4 admin/event or consent-compliance claim."
+}

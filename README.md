@@ -20,6 +20,22 @@ Or run both crawl and consistency audits:
 npm run audit:seo
 ```
 
+The 17 October 2026 evidence review and local implementation handoff are in
+[`docs/seo-2026-10-17/review.md`](docs/seo-2026-10-17/review.md). Run the shared
+calculation, encoding, content and asset regressions before preparing a release:
+
+```powershell
+npm test
+python sitemap_gen.py
+npm run audit:seo
+npm run prepare:pages
+```
+
+After changing the cost model or its marked static examples, run
+`npm run generate:budget`. Preparation checks that the committed static examples
+and blank worksheet match that model. It checks the prepared `_site` artifact
+without publishing or submitting URLs.
+
 Site-wide navigation, language metadata, favicons and deferred local scripts
 can be normalised with:
 
