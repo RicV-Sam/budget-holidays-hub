@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VEDYHTE156"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VEDYHTE156');
+</script>
+<meta charset="UTF-8">
+<link rel="icon" href="/assets/images/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://budgetholidayshub.com/calculator/">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a4da3">
+<title>Holiday Budget Calculator in GBP | Budget Holidays Hub</title>
+<meta name="description" content="Build a holiday budget from your own GBP quotes. Separate days, nights, room sharing, missing costs and contingency; print or export a worksheet.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://budgetholidayshub.com/calculator/">
+<meta property="og:title" content="Holiday Budget Calculator in GBP | Budget Holidays Hub">
+<meta property="og:description" content="Build a holiday budget from your own GBP quotes. Separate days, nights, room sharing, missing costs and contingency; print or export a worksheet.">
+<meta property="og:image" content="https://budgetholidayshub.com/assets/images/spain-budget-travel.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://budgetholidayshub.com/calculator/">
+<meta name="twitter:title" content="Holiday Budget Calculator in GBP | Budget Holidays Hub">
+<meta name="twitter:description" content="Build a holiday budget from your own GBP quotes. Separate days, nights, room sharing, missing costs and contingency; print or export a worksheet.">
+<meta name="twitter:image" content="https://budgetholidayshub.com/assets/images/spain-budget-travel.jpg">
+
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/budget-tools.css">
+<script type="module" src="/assets/js/budget-tools.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Holiday Budget Calculator in GBP | Budget Holidays Hub",
+  "description": "Build a holiday budget from your own GBP quotes. Separate days, nights, room sharing, missing costs and contingency; print or export a worksheet.",
+  "url": "https://budgetholidayshub.com/calculator/"
+}
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<nav aria-label="Main navigation" class="site-nav">
+  <div class="nav-inner">
+    <a href="/" class="brand"><span class="brand-icon" aria-hidden="true">&#9992;</span>Budget Holidays Hub</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/visit-uk/">Visit the UK</a>
+      <a href="/guides/">Holidays from the UK</a>
+      <a href="/planner/">Planner</a>
+      <a href="/how-we-research/">Research</a>
+      <a href="/about/">About</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main-content" class="article-layout budget-layout">
+<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/planner/">Planner</a></li><li aria-current="page">Budget calculator</li></ol></nav>
+<article class="card"><header><h1>Holiday budget calculator</h1><p class="article-deck">Build a budget from your quotes, with clear GBP units and a separate list of costs still to price.</p></header>
+<p>For holidays from the UK or visits to Britain. Start with your real travel dates and quotes. There are no live prices or destination averages here. The optional UK ground example is a planning illustration with international flights outside its scope.</p>
+<p>Values stay in this page's memory until you clear them, reload or close it. The tool does not send your entries to a server or put them in the URL. Download a CSV if you want to keep a copy. <a href="/privacy/">Site privacy policy</a>.</p>
+<noscript><p class="experience-note">JavaScript is off. Use the worked example and <a href="#worksheet">printable worksheet</a> below, or download the blank CSV. Interactive totals need JavaScript.</p></noscript>
+<!-- budget-tool:start -->
+<section class="budget-editor" data-budget-editor data-preset="blank">
+<h3>Your holiday budget</h3>
+<p class="budget-instructions">Use your own quotes in GBP. Daily costs apply to <strong>every adult and child</strong>; no child discounts are assumed. Enter actual party ticket quotes on the whole-party lines. A room rate is multiplied by rooms and paid nights. Changing dates or travellers does not reprice whole-party quotes: replace those amounts for the new trip.</p>
+<div class="budget-fields">
+<fieldset><legend>Trip and quote details</legend><div class="budget-grid">
+<div class="budget-field"><label for="calc-name">Quote / trip name</label><input id="calc-name" data-field="name" type="text" value=""></div>
+<div class="budget-field"><label for="calc-dates">Travel dates</label><input id="calc-dates" data-field="dates" type="text" value="" aria-describedby="calc-dates-hint"><small id="calc-dates-hint">For example: 2–9 June 2027. Use identical wording in both quotes when comparing.</small></div>
+<div class="budget-field"><label for="calc-quoteDate">Quote checked date</label><input id="calc-quoteDate" data-field="quoteDate" type="text" value="" aria-describedby="calc-quoteDate-hint"><small id="calc-quoteDate-hint">Record when the quote was available; prices can change.</small></div>
+<div class="budget-field"><label for="calc-route">Route and departure airport / station</label><input id="calc-route" data-field="route" type="text" value=""></div>
+<div class="budget-field"><label for="calc-scope">Budget scope</label><select id="calc-scope" data-field="scope"><option selected>Whole holiday</option><option>UK ground budget</option></select></div>
+<div class="budget-field"><label for="calc-days">Trip days</label><input id="calc-days" data-field="days" type="number" value="7" min="1" max="365" step="1"></div>
+<div class="budget-field"><label for="calc-nights">Paid nights</label><input id="calc-nights" data-field="nights" type="number" value="6" min="0" max="365" step="1"></div>
+<div class="budget-field"><label for="calc-rooms">Rooms paid for each night</label><input id="calc-rooms" data-field="rooms" type="number" value="1" min="1" max="100" step="1"></div>
+<div class="budget-field"><label for="calc-adults">Adults (18+)</label><input id="calc-adults" data-field="adults" type="number" value="2" min="1" max="100" step="1"></div>
+<div class="budget-field"><label for="calc-children">Children (0–17)</label><input id="calc-children" data-field="children" type="number" value="0" min="0" max="99" step="1"></div>
+<div class="budget-field"><label for="calc-ages">Child ages at travel, separated by commas</label><input id="calc-ages" data-field="ages" type="text" value="" aria-describedby="calc-ages-hint"><small id="calc-ages-hint">One age per child, for example 4, 10. Ages record the party; they do not change prices.</small></div>
+<div class="budget-field"><label for="calc-travelMinutes">Total travel time, minutes (optional)</label><input id="calc-travelMinutes" data-field="travelMinutes" type="number" value="" min="0" max="100000" step="1" aria-describedby="calc-travelMinutes-hint"><small id="calc-travelMinutes-hint">Include both directions and transfers. Time is shown separately from money.</small></div>
+<div class="budget-field"><label for="calc-contingency">Optional contingency (%)</label><input id="calc-contingency" data-field="contingency" type="number" value="0" min="0" max="100" step="0.01" aria-describedby="calc-contingency-hint"><small id="calc-contingency-hint">Applied once to the known subtotal only.</small></div>
+</div>
+<div class="budget-field"><label for="calc-terms">Room type, board, baggage and cancellation terms</label><input id="calc-terms" data-field="terms" type="text" value="" aria-describedby="calc-terms-hint"><small id="calc-terms-hint">Record what is included, room occupancy, arrival times and any non-refundable restrictions.</small></div>
+</fieldset>
+<fieldset><legend>Enter each cost once</legend>
+<p>Choose <strong>Priced</strong> for a quote or your stated allowance, including a genuine £0 cost. Leave missing prices <strong>Unknown</strong>. Use <strong>Included elsewhere</strong> only when another entered price already covers the item and name that price in the note. <strong>Outside scope</strong> is excluded from this budget and still needs separate consideration.</p>
+<p>If a package quote includes flights and accommodation, enter its whole-party total on Flights / main transport, mark Accommodation Included elsewhere and note the package. For split stays, divide the total room bill by rooms × nights to enter an equivalent room-night rate; record the actual split in the note.</p>
+<div class="budget-costs"><div class="budget-cost" data-cost="accommodation"><h4>Accommodation</h4><p class="budget-unit">GBP per room per paid night</p><div class="budget-cost-controls"><div class="budget-field"><label for="calc-accommodation-status">Accommodation: status</label><select id="calc-accommodation-status" data-cost-field="status"><option value="unknown" selected>Unknown</option><option value="known">Priced</option><option value="included">Included elsewhere</option><option value="excluded">Outside scope</option></select></div><div class="budget-field"><label for="calc-accommodation-amount">Accommodation: amount (GBP)</label><input id="calc-accommodation-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="" disabled></div><div class="budget-field budget-note"><label for="calc-accommodation-note">Accommodation: source / inclusion note</label><input id="calc-accommodation-note" data-cost-field="note" type="text" value=""></div></div></div>
+<div class="budget-cost" data-cost="flights"><h4>Flights / main transport</h4><p class="budget-unit">GBP for the whole party, return</p><div class="budget-cost-controls"><div class="budget-field"><label for="calc-flights-status">Flights / main transport: status</label><select id="calc-flights-status" data-cost-field="status"><option value="unknown" selected>Unknown</option><option value="known">Priced</option><option value="included">Included elsewhere</option><option value="excluded">Outside scope</option></select></div><div class="budget-field"><label for="calc-flights-amount">Flights / main transport: amount (GBP)</label><input id="calc-flights-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="" disabled></div><div class="budget-field budget-note"><label for="calc-flights-note">Flights / main transport: source / inclusion note</label><input id="calc-flights-note" data-cost-field="note" type="text" value=""></div></div></div>
+<div class="budget-cost" data-cost="baggage"><h4>Baggage and seats</h4><p class="budget-unit">GBP for the whole party, return</p><div class="budget-cost-controls"><div class="budget-field"><label for="calc-baggage-status">Baggage and seats: status</label><select id="calc-baggage-status" data-cost-field="status"><option value="unknown" selected>Unknown</option><option value="known">Priced</option><option value="included">Included elsewhere</option><option value="excluded">Outside scope</option></select></div><div class="budget-field"><label for="calc-baggage-amount">Baggage and seats: amount (GBP)</label><input id="calc-baggage-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="" disabled></div><div class="budget-field budget-note"><label for="calc-baggage-note">Baggage and seats: source / inclusion note</label><input id="calc-baggage-note" data-cost-field="note" type="text" value=""></div></div></div>
+<div class="budget-cost" data-cost="transfers"><h4>Airport / arrival transfers</h4><p class="budget-unit">GBP for the whole party, both directions</p><div class="budget-cost-controls"><div class="budget-field"><label for="calc-transfers-status">Airport / arrival transfers: status</label><select id="calc-transfers-status" data-cost-field="status"><option value="unknown" selected>Unknown</option><option value="known">Priced</option><option value="included">Included elsewhere</option><option value="excluded">Outside scope</option></select></div><div class="budget-field"><label for="calc-transfers-amount">Airport / arrival transfers: amount (GBP)</label><input id="calc-transfers-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="" disabled></div><div class="budget-field budget-note"><label for="calc-transfers-note">Airport / arrival transfers: source / inclusion note</label><input id="calc-transfers-note" data-cost-field="note" type="text" value=""></div></div></div>
+<div class="budget-cost" data-cost="local"><h4>Local transport</h4><p class="budget-unit">GBP per person per trip day</p><div class="budget-cost-controls"><div class="budget-field"><label for="calc-local-status">Local transport: status</label><select id="calc-local-status" data-cost-field="status"><option value="unknown" selected>Unknown</option><option value="known">Priced</option><option value="included">Included elsewhere</option><option value="excluded">Outside scope</option></select></div><div class="budget-field"><label for="calc-local-amount">Local transport: amount (GBP)</label><input id="calc-local-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="" disabled></div><div class="budget-field budget-note"><label for="calc-local-note">Local transport: source / inclusion note</label><input id="calc-local-note" data-cost-field="note" type="text" value=""></div></div></div>
+<div class="budget-cost" data-cost="intercity"><h4>Intercity transport</h4><p class="budget-unit">GBP for the whole party, all journeys</p><div class="budget-cost-controls"><div class="budget-field"><label for="calc-intercity-status">Intercity transport: status</label><select id="calc-intercity-status" data-cost-field="status"><option value="unknown" selected>Unknown</option><option value="known">Priced</option><option value="included">Included elsewhere</option><option value="excluded">Outside scope</option></select></div><div class="budget-field"><label for="calc-intercity-amount">Intercity transport: amount (GBP)</label><input id="calc-intercity-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="" disabled></div><div class="budget-field budget-note"><label for="calc-intercity-note">Intercity transport: source / inclusion note</label><input id="calc-intercity-note" data-cost-field="note" type="text" value=""></div></div></div>
+<div class="budget-cost" data-cost="meals"><h4>Meals and drinks</h4><p class="budget-unit">GBP per person per trip day</p><div class="budget-cost-controls"><div class="budget-field"><label for="calc-meals-status">Meals and drinks: status</label><select id="calc-meals-status" data-cost-field="status"><option value="unknown" selected>Unknown</option><option value="known">Priced</option><option value="included">Included elsewhere</option><option value="excluded">Outside scope</option></select></div><div class="budget-field"><label for="calc-meals-amount">Meals and drinks: amount (GBP)</label><input id="calc-meals-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="" disabled></div><div class="budget-field budget-note"><label for="calc-meals-note">Meals and drinks: source / inclusion note</label><input id="calc-meals-note" data-cost-field="note" type="text" value=""></div></div></div>
+<div class="budget-cost" data-cost="activities"><h4>Activities and tickets</h4><p class="budget-unit">GBP for the whole party, entire trip</p><div class="budget-cost-controls"><div class="budget-field"><label for="calc-activities-status">Activities and tickets: status</label><select id="calc-activities-status" data-cost-field="status"><option value="unknown" selected>Unknown</option><option value="known">Priced</option><option value="included">Included elsewhere</option><option value="excluded">Outside scope</option></select></div><div class="budget-field"><label for="calc-activities-amount">Activities and tickets: amount (GBP)</label><input id="calc-activities-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="" disabled></div><div class="budget-field budget-note"><label for="calc-activities-note">Activities and tickets: source / inclusion note</label><input id="calc-activities-note" data-cost-field="note" type="text" value=""></div></div></div>
+<div class="budget-cost" data-cost="extras"><h4>Required extras</h4><p class="budget-unit">GBP for the whole party, entire trip</p><div class="budget-cost-controls"><div class="budget-field"><label for="calc-extras-status">Required extras: status</label><select id="calc-extras-status" data-cost-field="status"><option value="unknown" selected>Unknown</option><option value="known">Priced</option><option value="included">Included elsewhere</option><option value="excluded">Outside scope</option></select></div><div class="budget-field"><label for="calc-extras-amount">Required extras: amount (GBP)</label><input id="calc-extras-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="" disabled></div><div class="budget-field budget-note"><label for="calc-extras-note">Required extras: source / inclusion note</label><input id="calc-extras-note" data-cost-field="note" type="text" value=""></div></div></div></div></fieldset>
+</div>
+<div class="budget-actions" data-enhanced hidden><button type="button" data-action="calculate" class="budget-primary">Update budget</button><button type="button" data-action="uk">Load UK ground example</button><button type="button" data-action="reset">Clear this quote</button><button type="button" data-action="export">Download this quote (CSV)</button></div>
+<p class="budget-error" role="alert" tabindex="-1" data-error></p>
+<div data-result class="budget-result" aria-live="polite" aria-atomic="true"><p>With JavaScript enabled, update the budget to see your known subtotal, missing prices and equal per-person share. The printable worksheet and worked example below also work without JavaScript.</p></div>
+</section>
+<!-- budget-tool:end -->
+<div class="budget-actions" data-enhanced hidden><button type="button" data-print>Print budget and worksheet</button></div>
+<!-- budget-example:start -->
+<section id="worked-example" class="budget-static-example"><h2>A seven-day UK ground-budget example</h2><p>These are illustrative planning assumptions, not market averages or live offers: seven days, six paid nights, two adults sharing one £120 room per night. International flights, baggage, entry permission, insurance and other required extras are outside this example.</p>
+<div class="decision-table-wrap" tabindex="0" role="region" aria-label="UK budget example; scroll horizontally if needed"><table class="cost-table"><caption>GBP allowances for two adults sharing; replace with your own quotes</caption><thead><tr><th scope="col">Cost</th><th scope="col">Input and unit</th><th scope="col">Whole party</th><th scope="col">Equal share per adult</th></tr></thead><tbody><tr><th scope="row">Accommodation</th><td>£120.00 · per room per paid night</td><td>£720.00</td><td>£360.00</td></tr><tr><th scope="row">Airport / arrival transfers</th><td>£60.00 · for the whole party, both directions</td><td>£60.00</td><td>£30.00</td></tr><tr><th scope="row">Local transport</th><td>£9.00 · per person per trip day</td><td>£126.00</td><td>£63.00</td></tr><tr><th scope="row">Intercity transport</th><td>£120.00 · for the whole party, all journeys</td><td>£120.00</td><td>£60.00</td></tr><tr><th scope="row">Meals and drinks</th><td>£25.00 · per person per trip day</td><td>£350.00</td><td>£175.00</td></tr><tr><th scope="row">Activities and tickets</th><td>£120.00 · for the whole party, entire trip</td><td>£120.00</td><td>£60.00</td></tr><tr><th scope="row">Base total</th><td>Before contingency</td><td>£1,496.00</td><td>£748.00</td></tr></tbody></table></div>
+<p>Sharing adult: <strong>£748.00</strong>. Solo traveller paying for the same room: <strong>£1,108.00</strong>. Adding 15% contingency to the sharing example gives <strong>£860.20 each</strong>, or <strong>£1,720.40 for two</strong>. This buffer is a planning choice, not a guaranteed price. The equal share is an arithmetic split of the party total, not an adult or child fare.</p></section>
+<!-- budget-example:end -->
+<!-- budget-worksheet:start -->
+<section id="worksheet" class="budget-worksheet"><h2>Printable holiday cost worksheet</h2><p><a href="/assets/downloads/holiday-budget-worksheet.csv" download>Download the blank worksheet (CSV)</a>, or print this page from your browser. With JavaScript, you can also export each completed quote above. No sign-up is needed.</p><p class="worksheet-lines">Dates: ____________________ &nbsp; Days: ____ Nights: ____ Rooms: ____<br>Adults: ____ Children and ages: ____________________<br>Route / airports: ____________________ &nbsp; Quote checked: ____________________<br>Room, board, baggage and cancellation terms: ____________________</p><div class="decision-table-wrap" tabindex="0" role="region" aria-label="Blank worksheet; scroll horizontally if needed"><table class="cost-table"><caption>Record status, quote source and what each price includes</caption><thead><tr><th scope="col">Cost and unit</th><th scope="col">Priced / unknown / included / excluded</th><th scope="col">Entered GBP</th><th scope="col">Party GBP / source note</th></tr></thead><tbody><tr><th scope="row">Accommodation<br><small>GBP per room per paid night</small></th><td>________________</td><td>________</td><td>________________</td></tr><tr><th scope="row">Flights / main transport<br><small>GBP for the whole party, return</small></th><td>________________</td><td>________</td><td>________________</td></tr><tr><th scope="row">Baggage and seats<br><small>GBP for the whole party, return</small></th><td>________________</td><td>________</td><td>________________</td></tr><tr><th scope="row">Airport / arrival transfers<br><small>GBP for the whole party, both directions</small></th><td>________________</td><td>________</td><td>________________</td></tr><tr><th scope="row">Local transport<br><small>GBP per person per trip day</small></th><td>________________</td><td>________</td><td>________________</td></tr><tr><th scope="row">Intercity transport<br><small>GBP for the whole party, all journeys</small></th><td>________________</td><td>________</td><td>________________</td></tr><tr><th scope="row">Meals and drinks<br><small>GBP per person per trip day</small></th><td>________________</td><td>________</td><td>________________</td></tr><tr><th scope="row">Activities and tickets<br><small>GBP for the whole party, entire trip</small></th><td>________________</td><td>________</td><td>________________</td></tr><tr><th scope="row">Required extras<br><small>GBP for the whole party, entire trip</small></th><td>________________</td><td>________</td><td>________________</td></tr><tr><th scope="row">Known subtotal</th><td colspan="3">________________</td></tr><tr><th scope="row">Optional contingency</th><td>____ % of known subtotal</td><td colspan="2">________________</td></tr><tr><th scope="row">Party total / equal share</th><td colspan="3">________________ / ________________</td></tr></tbody></table></div><p>Keep unknown items on your checklist; do not enter zero to make a total look complete. Add visa/ETA, insurance, taxes, card fees, mobile data, departure-airport travel and any mandatory resort fees under Required extras as appropriate. If priced elsewhere, mark the corresponding line Included elsewhere to avoid counting it twice.</p></section>
+<!-- budget-worksheet:end -->
+<section><h2>Before you rely on the total</h2><p>The equal per-person figure splits the whole-party cost evenly; it does not predict individual fares. Enter actual child ticket and room quotes, and check occupancy, age rules and whether infants count. Daily rates apply equally to all travellers. If adults and children have different meal costs, use their weighted daily average, then record the calculation in the note.</p><p>Included meals, bags and transfers belong in one quoted line only. A partial total is not a complete holiday price. Quotes can change and a contingency only covers the amount you choose to set aside.</p><p><a href="/planner/">Compare two holiday quotes</a> or see the <a href="/visit-uk/uk-trip-cost-7-days/">seven-day UK ground budget and its assumptions</a>.</p></section>
+</article></main>
+<footer class="site-footer">
+    <a href="/" class="brand"><span class="brand-icon" aria-hidden="true">✈</span>Budget Holidays Hub</a>
+    <nav aria-label="Footer navigation">
+        <a href="/">Home</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about/">About</a>
+        <a href="/how-we-research/">Research</a>
+        <a href="/editorial-standards/">Standards</a>
+        <a href="/affiliate-disclosure/">Disclosure</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+    </nav>
+    <p>© 2026 Budget Holidays Hub • For UK Travellers</p>
+</footer>
+</body>
+</html>
