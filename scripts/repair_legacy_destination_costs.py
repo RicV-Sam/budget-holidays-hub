@@ -116,7 +116,11 @@ def repair_all_inclusive_identity(source: str, name: str) -> str:
     result = re.sub(r'<title>[\s\S]*?</title>', lambda _: '<title>' + html.escape(title) + '</title>', source, count=1)
     result = re.sub(r'<h1\b[^>]*>[\s\S]*?</h1>', lambda _: '<h1>' + html.escape(title) + '</h1>', result, count=1)
     result = re.sub(r'<li aria-current="page">[\s\S]*?</li>', lambda _: '<li aria-current="page">' + html.escape(title) + '</li>', result, count=1)
-    result = re.sub(r'<p class="last-updated">[\s\S]*?</p>', '<p class="last-updated">Last updated (all-inclusive guide identity and price-claim review): <time datetime="2026-10-17">17 October 2026</time></p>', result, count=1)
+    # Retain a later editorial update when rerunning the October migration.
+    visible_date = re.search(r'<p class="last-updated">[^<]*<time datetime="(\d{4}-\d{2}-\d{2})"', result)
+    modified = max("2026-10-17", visible_date[1] if visible_date else "")
+    if modified == "2026-10-17":
+        result = re.sub(r'<p class="last-updated">[\s\S]*?</p>', '<p class="last-updated">Last updated (all-inclusive guide identity and price-claim review): <time datetime="2026-10-17">17 October 2026</time></p>', result, count=1)
 
     def metadata(match: re.Match[str]) -> str:
         tag = match[0]
@@ -134,7 +138,7 @@ def repair_all_inclusive_identity(source: str, name: str) -> str:
         # Parse first: JSON can encode the withdrawn pound sign as \\u00a3.
         payload = json.loads(match[1])
         if payload.get("@type") == "Article":
-            payload.update(headline=title, description=description, dateModified="2026-10-17")
+            payload.update(headline=title, description=description, dateModified=modified)
         elif payload.get("@type") == "BreadcrumbList":
             payload["itemListElement"][-1]["name"] = title
         else:
