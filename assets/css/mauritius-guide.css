@@ -1,0 +1,85 @@
+/* Layout for the Mauritius photo essay. */
+.trip-story {
+    background: #fff;
+    padding: clamp(1.1rem, 4vw, 3rem);
+}
+.trip-story h1 {
+    max-width: 23ch;
+    font: 600 clamp(2.1rem, 5.1vw, 3.8rem)/1.05 Georgia, serif;
+    letter-spacing: -.035em;
+}
+.trip-story h2 {
+    margin-top: 2.4rem;
+    line-height: 1.18;
+    scroll-margin-top: 5rem;
+}
+.trip-story > p, .trip-story > ul {
+    max-width: 74ch;
+}
+.trip-story .last-updated {
+    margin: .8rem 0 1.25rem;
+}
+.trip-story .trip-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.15rem;
+    padding: 1rem 0;
+    margin: 1.35rem 0 2rem;
+    border-block: 1px solid var(--border);
+}
+.trip-nav a {
+    font-weight: 600;
+    text-underline-offset: .2em;
+}
+.trip-media {
+    margin: 1.4rem 0;
+}
+.trip-media img, .trip-media video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: .5rem;
+    background: var(--surface-soft);
+}
+.trip-media figcaption, .trip-story caption {
+    padding: .55rem 0;
+    font-size: .94rem;
+    line-height: 1.5;
+    text-align: left;
+    color: #42556a;
+}
+.trip-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.4rem 0;
+}
+.trip-pair .trip-media {
+    margin: 0;
+}
+.trip-pair img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+.trip-story .cost-breakdown-wrapper {
+    overflow-x: auto;
+}
+.trip-story .cost-table {
+    min-width: 32rem;
+}
+.trip-story .cost-table th, .trip-story .cost-table td {
+    padding: .65rem;
+}
+@media (max-width: 600px) {
+    .trip-pair {
+        grid-template-columns: 1fr;
+        gap: .9rem;
+    }
+    .trip-story .cost-table {
+        min-width: 0;
+    }
+    .trip-story .cost-table th, .trip-story .cost-table td {
+        padding: .4rem .25rem;
+        font-size: .9rem;
+    }
+}
