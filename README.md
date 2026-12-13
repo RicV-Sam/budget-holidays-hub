@@ -36,11 +36,17 @@ After changing the cost model or its marked static examples, run
 and blank worksheet match that model. It checks the prepared `_site` artifact
 without publishing or submitting URLs.
 
-Site-wide navigation, language metadata, favicons and deferred local scripts
-can be normalised with:
+The shared navigation and footer come from the two travel templates in
+`templates/`. After updating those templates, page titles or the public route
+list, rebuild the sitemap, apply the shell and regenerate the local search
+index. Only sitemap pages receive the shell. Search includes individual UK
+and overseas guides. The archive pages outside the sitemap stay unchanged.
 
 ```powershell
+python sitemap_gen.py
 npm run standardise:shell
+npm run generate:search
+npm run check:guides
 ```
 
 Responsive WebP versions of the committed JPEG library can be regenerated

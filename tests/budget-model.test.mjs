@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from 'nod
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { COST_ITEMS, blankBudget, ukExample, calculateBudget, compareBudgets, budgetCsv, csvCell } from '../assets/js/budget-model.js';
+import { COST_ITEMS, blankBudget, ukExample, calculateBudget, compareBudgets, budgetCsv, csvCell, spendingLimit, money } from '../assets/js/budget-model.js';
 
 const known = (amount, note = '') => ({ status: 'known', amount, note });
 const copy = value => structuredClone(value);
@@ -204,4 +204,45 @@ test('static controls and no-JS examples match the shared module without rewriti
   }
   const html = readFileSync(new URL('../calculator/index.html', import.meta.url), 'utf8');
   for (const value of ['£748.00', '£1,108.00', '£860.20', '£1,720.40']) assert.ok(html.includes(value));
+});
+
+test('spending cap reserves party extras once, handles odd pennies and optional quotes', () => {
+  assert.deepEqual(spendingLimit({ people: 2, each: 500, extras: 140 }), {
+    people: 2, capPence: 100000, bookingPence: 86000, remainingPence: null
+  });
+  assert.equal(spendingLimit({ people: '3', each: '100.01', extras: '0.02', quote: '300' }).remainingPence, 1);
+  assert.equal(spendingLimit({ people: 1, each: 100, extras: 10, quote: 90 }).remainingPence, 0);
+  assert.equal(spendingLimit({ people: 1, each: 100, extras: 0, quote: 150 }).remainingPence, -5000);
+  assert.equal(spendingLimit({ people: 2, each: 25, extras: 70, quote: 0 }).bookingPence, -2000);
+  for (const [field, value] of [['people', 0], ['people', 1.5], ['people', 101], ['each', ''], ['extras', ''], ['quote', -1], ['each', '0.001']]) {
+    assert.throws(() => spendingLimit({ people: 2, each: 500, extras: 140, [field]: value }));
+  }
+});
+
+test('empty budgets cannot tie, but a genuine zero price is valid', () => {
+  const a = completeQuote();
+  for (const cost of Object.values(a.costs)) cost.status = 'excluded';
+  assert.equal(calculateBudget(a).complete, false);
+  assert.match(budgetCsv(a), /Partial total GBP/);
+  const result = compareBudgets(a, copy(a), true);
+  assert.equal(result.comparable, false);
+  assert.equal(result.differencePence, null);
+  assert.match(result.reasons.join(' '), /at least one priced cost/);
+  a.costs.transfers = known(0);
+  assert.equal(compareBudgets(a, copy(a), true).differencePence, 0);
+});
+
+test('Readers without scripts see the same examples as the homepage controls', () => {
+  const page = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  const value = id => Number(page.match(new RegExp('<input [^>]*id="' + id + '"[^>]+value="([0-9.]+)"'))[1]);
+  const visible = id => page.match(new RegExp('id="' + id + '"[^>]*>([^<]+)<'))[1];
+  const price = pence => money(pence).replace(/\.00$/, '');
+  const room = ukExample();
+  assert.equal(value('room'), room.costs.accommodation.amount);
+  const result = calculateBudget(room);
+  assert.equal(visible('amount'), price(result.perPersonPence));
+  assert.equal(visible('total'), price(result.totalPence) + ' for two');
+  const limit = spendingLimit({ people: 2, each: value('budget'), extras: value('extras') });
+  assert.equal(visible('limit'), 'Up to ' + price(limit.bookingPence) + ' for two (' +
+    price(Math.floor(limit.bookingPence / 2)) + ' each)');
 });

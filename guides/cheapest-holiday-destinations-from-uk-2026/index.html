@@ -80,20 +80,25 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/css/edition.css">
+<script type="module" src="/assets/js/find-guide.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<nav aria-label="Main navigation" class="site-nav">
-  <div class="nav-inner">
-    <a href="/" class="brand"><span class="brand-icon" aria-hidden="true">&#9992;</span>Budget Holidays Hub</a>
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/visit-uk/">Visit the UK</a>
-      <a href="/guides/" aria-current="page">Holidays from the UK</a>
+<nav aria-label="Main navigation" class="site-nav" data-edition>
+  <div class="mast">
+    <a class="headword" href="/"><img src="/assets/images/logo.svg" width="52" height="45" alt=""><span>Budget Holidays Hub</span></a>
+    <div class="editions">
+      <a href="/visit-uk/">Visit Britain</a>
+      <a href="/guides/">Holidays abroad</a>
+      <a href="/calculator/">Calculator</a>
       <a href="/planner/">Planner</a>
-      <a href="/how-we-research/">Research</a>
-      <a href="/about/">About</a>
+      <a href="/#notes">Field notes</a>
     </div>
+    <a class="open-finder" href="/guides/#guide-search" aria-label="Search guides">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" stroke="currentColor" stroke-width="1.9" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <span>Search guides</span>
+    </a>
   </div>
 </nav>
 <main class="article-layout" id="main-content">
@@ -126,7 +131,7 @@
 </section>
 <section id="ranking">
 <h2>City-break ideas: start with the same three paid nights</h2>
-<img alt="Krakow city view, one option to compare for a city break" height="675" loading="lazy" src="/assets/images/krakow-budget-travel.webp" width="1200"/>
+
 <p>This selection is editorial. Choose the activities you want and check their cost before deciding whether a low flight fare makes the whole trip affordable.</p>
 <div style="overflow-x:auto"><table class="cost-table"><caption>City options and the decision to price</caption><thead><tr><th scope="col">Destination guide</th><th scope="col">What to compare for your trip</th></tr></thead><tbody>
 <tr><th scope="row"><a href="/guides/cheap-holidays-krakow-from-uk/">Krakow</a></th><td>Old Town and Kazimierz accommodation against the cost of reaching your planned sights.</td></tr>
@@ -140,7 +145,7 @@
 </section>
 <section id="beach-week">
 <h2>Beach-week ideas: compare seven paid nights separately</h2>
-<img alt="Algarve coastline, one option for a beach holiday comparison" height="675" loading="lazy" src="/assets/images/algarve-budget-travel.webp" width="1200"/>
+
 <p>Choose the board you will actually use. Compare self-catering with groceries and meals added, or compare all-inclusive packages with their exclusions added. Neither board basis is automatically cheaper.</p>
 <div style="overflow-x:auto"><table class="cost-table"><caption>Beach options and the decision to price</caption><thead><tr><th scope="col">Destination guide</th><th scope="col">What to compare for your trip</th></tr></thead><tbody>
 <tr><th scope="row"><a href="/guides/cheap-holidays-algarve-from-uk/">Algarve</a></th><td>Self-catering facilities, arrival transfer and whether you need a car for your chosen base.</td></tr>
@@ -203,19 +208,27 @@
 </article>
 </main>
 <script src="/assets/js/filter.js" defer></script>
-<footer class="site-footer">
-    <a href="/" class="brand"><span class="brand-icon" aria-hidden="true">✈</span>Budget Holidays Hub</a>
-    <nav aria-label="Footer navigation">
-        <a href="/">Home</a>
-        <a href="/guides/" aria-current="page">Guides</a>
-        <a href="/about/">About</a>
-        <a href="/how-we-research/">Research</a>
-        <a href="/editorial-standards/">Standards</a>
-        <a href="/affiliate-disclosure/">Disclosure</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
+<footer class="site-footer" data-edition>
+  <div class="colophon">
+    <div><a href="/" class="press-title">Budget Holidays Hub</a><p>Travel guides and field notes by <a href="/about/#ric-vallaro">Ric Vallaro</a>.</p></div>
+    <nav aria-label="Planning tools and guides">
+      <a href="/visit-uk/">Visit Britain</a>
+      <a href="/guides/">Holidays from the UK</a>
+      <a href="/calculator/">Budget calculator</a>
+      <a href="/planner/">Compare quotes</a>
     </nav>
-    <p>© 2026 Budget Holidays Hub • For UK Travellers</p>
+    <nav aria-label="About the site">
+      <a href="/about/">About</a>
+      <a href="/how-we-research/">How we research</a>
+      <a href="/editorial-standards/">Editorial standards</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <nav aria-label="Site policies">
+      <a href="/affiliate-disclosure/">Affiliate disclosure</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>

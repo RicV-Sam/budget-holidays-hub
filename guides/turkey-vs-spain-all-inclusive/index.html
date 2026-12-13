@@ -78,20 +78,25 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/css/edition.css">
+<script type="module" src="/assets/js/find-guide.js" defer></script>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
-<nav aria-label="Main navigation" class="site-nav">
-  <div class="nav-inner">
-    <a href="/" class="brand"><span class="brand-icon" aria-hidden="true">&#9992;</span>Budget Holidays Hub</a>
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/visit-uk/">Visit the UK</a>
-      <a href="/guides/" aria-current="page">Holidays from the UK</a>
+<nav aria-label="Main navigation" class="site-nav" data-edition>
+  <div class="mast">
+    <a class="headword" href="/"><img src="/assets/images/logo.svg" width="52" height="45" alt=""><span>Budget Holidays Hub</span></a>
+    <div class="editions">
+      <a href="/visit-uk/">Visit Britain</a>
+      <a href="/guides/">Holidays abroad</a>
+      <a href="/calculator/">Calculator</a>
       <a href="/planner/">Planner</a>
-      <a href="/how-we-research/">Research</a>
-      <a href="/about/">About</a>
+      <a href="/#notes">Field notes</a>
     </div>
+    <a class="open-finder" href="/guides/#guide-search" aria-label="Search guides">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" stroke="currentColor" stroke-width="1.9" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <span>Search guides</span>
+    </a>
   </div>
 </nav>
 <main id="main-content" class="article-layout">
@@ -223,19 +228,27 @@
 <a href="/guides/" class="back-link"><span aria-hidden="true">&larr;</span> Back to all Budget Holiday Guides</a>
 </article>
 </main>
-<footer class="site-footer">
-    <a href="/" class="brand"><span class="brand-icon" aria-hidden="true">&#9992;</span>Budget Holidays Hub</a>
-    <nav aria-label="Footer navigation">
-        <a href="/">Home</a>
-        <a href="/guides/" aria-current="page">Guides</a>
-        <a href="/about/">About</a>
-        <a href="/how-we-research/">Research</a>
-        <a href="/editorial-standards/">Standards</a>
-        <a href="/affiliate-disclosure/">Disclosure</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
+<footer class="site-footer" data-edition>
+  <div class="colophon">
+    <div><a href="/" class="press-title">Budget Holidays Hub</a><p>Travel guides and field notes by <a href="/about/#ric-vallaro">Ric Vallaro</a>.</p></div>
+    <nav aria-label="Planning tools and guides">
+      <a href="/visit-uk/">Visit Britain</a>
+      <a href="/guides/">Holidays from the UK</a>
+      <a href="/calculator/">Budget calculator</a>
+      <a href="/planner/">Compare quotes</a>
     </nav>
-    <p>&copy; 2026 Budget Holidays Hub &bull; For UK Travellers</p>
+    <nav aria-label="About the site">
+      <a href="/about/">About</a>
+      <a href="/how-we-research/">How we research</a>
+      <a href="/editorial-standards/">Editorial standards</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <nav aria-label="Site policies">
+      <a href="/affiliate-disclosure/">Affiliate disclosure</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>

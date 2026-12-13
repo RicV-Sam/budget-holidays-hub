@@ -57,6 +57,10 @@ def article_date_modified(path):
 
 def resolved_lastmod(path, fallback):
     """Prefer a page's verifiable Article date over rollout-date fallbacks."""
+    if path in {"", "visit-uk/", "guides/", "planner/", "calculator/"}:
+        # New directory, planning tools and home feature, not a sitewide
+        # timestamp bump for the shared typographic and navigation changes.
+        fallback = "2026-12-13"
     return article_date_modified(path) or fallback
 
 

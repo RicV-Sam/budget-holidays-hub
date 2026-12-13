@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-  <title id="title">Budget Holidays Hub Logo</title>
-  <desc id="desc">Blue square logo with white BHH letters and a small plane mark.</desc>
-  <rect width="512" height="512" rx="80" fill="#0a4da3"/>
-  <text x="64" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="180" font-weight="700" fill="#ffffff">BHH</text>
-  <path d="M372 145l40-9-15 37 25 18-44 4-18 36-9-36-43-9 35-18 10-38 19 15z" fill="#ffd24d"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" color="#102f3c" viewBox="0 0 64 54" fill="none" role="img" aria-label="Budget Holidays Hub"><path fill="#df6138" d="M10 29a21 21 0 0 1 42 0L34 27 24 31Z"/><path stroke="currentColor" stroke-width="3.4" stroke-linecap="round" d="M3 30c14 0 15 8 30 1s17-7 28-7M4 37c14 0 14 8 30 1s17-7 26-7M12 46c14 5 17 2 25-2s12-5 17-5"/><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M37 9q6-2 10 3 4-8 13-8M3 13q5-2 8 2 1-4 7-5"/></svg>

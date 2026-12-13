@@ -31,110 +31,75 @@ def repair_place_name_encoding(html: str) -> str:
 
     return re.sub(r"[\w\u0080-\u024f\u2000-\u206f]+", repair, html)
 
-NAV_PATTERN = re.compile(
-    r'<nav\s+aria-label="Main navigation"\s+class="site-nav">.*?</nav>',
-    flags=re.IGNORECASE | re.DOTALL,
-)
+NAV_PATTERN = re.compile(r'<nav\b(?=[^>]*class="site-nav")[^>]*>.*?</nav>', re.S)
+FOOTER_PATTERN = re.compile(r'<footer\b(?=[^>]*class="site-footer")[^>]*>.*?</footer>', re.S)
+STYLE = '<link rel="stylesheet" href="/assets/css/edition.css">'
+SEARCH = '<script type="module" src="/assets/js/find-guide.js" defer></script>'
 
 
-def iter_public_html() -> list[Path]:
-    paths: list[Path] = []
-    for path in ROOT.rglob("*.html"):
-        relative = path.relative_to(ROOT).as_posix()
-        if relative.startswith(("_site/", "templates/", ".")):
-            continue
-        paths.append(path)
-    return paths
+def site_pages():
+    """Only the public, indexable travel site shares this shell."""
+    from xml.etree import ElementTree
+    from urllib.parse import urlsplit
+    for node in ElementTree.parse(ROOT / 'sitemap.xml').iter():
+        if node.tag.endswith('}loc'):
+            route = urlsplit(node.text).path
+            yield route, ROOT / route.strip('/') / 'index.html'
 
 
-def nav_for(relative: str) -> str:
-    current = "home"
-    if relative.startswith("visit-uk/"):
-        current = "visit"
-    elif relative.startswith("guides/"):
-        current = "outbound"
-    elif relative.startswith("planner/"):
-        current = "planner"
-    elif relative.startswith("how-we-research/"):
-        current = "research"
-    elif relative.startswith("about/"):
-        current = "about"
-    elif relative != "index.html":
-        current = ""
-
-    def link(href: str, label: str, key: str) -> str:
-        active = ' aria-current="page"' if current == key else ""
-        return f'      <a href="{href}"{active}>{label}</a>'
-
-    return "\n".join(
-        [
-            '<nav aria-label="Main navigation" class="site-nav">',
-            '  <div class="nav-inner">',
-            '    <a href="/" class="brand"><span class="brand-icon" aria-hidden="true">&#9992;</span>Budget Holidays Hub</a>',
-            '    <div class="nav-links">',
-            link("/", "Home", "home"),
-            link("/visit-uk/", "Visit the UK", "visit"),
-            link("/guides/", "Holidays from the UK", "outbound"),
-            link("/planner/", "Planner", "planner"),
-            link("/how-we-research/", "Research", "research"),
-            link("/about/", "About", "about"),
-            "    </div>",
-            "  </div>",
-            "</nav>",
-        ]
-    )
-
-
-def main() -> None:
-    changed = 0
-    missing_nav: list[str] = []
-
-    replacements = {
-        "Â£": "£",
-        "âœˆ": "✈",
-        "â†\x90": "←",
-        "Â©": "©",
-        "â€¢": "•",
-    }
-
-    for path in iter_public_html():
-        relative = path.relative_to(ROOT).as_posix()
-        html = path.read_text(encoding="utf-8")
-        updated = re.sub(r'<html\s+lang="en">', '<html lang="en-GB">', html, count=1)
-        if 'rel="icon"' not in updated:
-            updated = re.sub(
-                r'(<meta\s+charset="[^"]+"\s*/?>)',
-                r'\1\n<link rel="icon" href="/assets/images/logo.svg" type="image/svg+xml">',
-                updated,
-                count=1,
-                flags=re.IGNORECASE,
-            )
+def shell(text, route):
+    nav = (ROOT / 'templates/travel-nav.inc').read_text(encoding='utf-8').strip()
+    footer = (ROOT / 'templates/travel-footer.inc').read_text(encoding='utf-8').strip()
+    if route != '/':
+        nav = nav.replace(f'href="{route}"', f'href="{route}" aria-current="page"')
+    updated, count = NAV_PATTERN.subn(lambda _: nav, text, count=1)
+    if not count:
+        raise ValueError(f'No travel navigation found on {route}')
+    updated, count = FOOTER_PATTERN.subn(lambda _: footer, updated, count=1)
+    if not count:
+        raise ValueError(f'No travel footer found on {route}')
+    updated = re.sub(r'<html\s+lang="en">', '<html lang="en-GB">', updated, count=1)
+    if 'rel="icon"' not in updated:
         updated = re.sub(
-            r'<script\s+src="(/assets/js/[^"]+)"\s*></script>',
-            r'<script src="\1" defer></script>',
+            r'(<meta\s+charset="[^"]+"\s*/?>)',
+            r'\1\n<link rel="icon" href="/assets/images/logo.svg" type="image/svg+xml">',
             updated,
+            count=1,
+            flags=re.IGNORECASE,
         )
-
-        if NAV_PATTERN.search(updated):
-            updated = NAV_PATTERN.sub(nav_for(relative), updated, count=1)
-        else:
-            missing_nav.append(relative)
-
-        for broken, fixed in replacements.items():
-            updated = updated.replace(broken, fixed)
-
-        updated = repair_place_name_encoding(updated)
-
-        if updated != html:
-            path.write_text(updated, encoding="utf-8", newline="\n")
-            changed += 1
-
-    print(f"Standardised {changed} public HTML files.")
-    if missing_nav:
-        print("Pages without a standard main navigation:")
-        for relative in missing_nav:
-            print(f"- {relative}")
+    updated = re.sub(
+        r'<script\s+src="(/assets/js/[^"]+)"\s*></script>',
+        r'<script src="\1" defer></script>',
+        updated,
+    )
+    if STYLE not in updated:
+        updated = updated.replace('</head>', f'{STYLE}\n</head>', 1)
+    if SEARCH not in updated:
+        updated = updated.replace('</head>', f'{SEARCH}\n</head>', 1)
+    updated = updated.replace('content="#073b4c"', 'content="#102f3c"')
+    return repair_place_name_encoding(updated)
 
 
-if __name__ == "__main__":
+def main():
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--check', action='store_true')
+    parser.add_argument('paths', nargs='*', help='Optional URL paths to update')
+    args = parser.parse_args()
+    changed = []
+    for route, file in site_pages():
+        if args.paths and route not in args.paths:
+            continue
+        before = file.read_text(encoding='utf-8')
+        after = shell(before, route)
+        if after != before:
+            changed.append(route)
+            if not args.check:
+                file.write_text(after, encoding='utf-8', newline='\n')
+    if args.check and changed:
+        raise SystemExit('Run npm run standardise:shell for ' + ', '.join(changed))
+    print(f'Travel shell updates: {len(changed)}')
+
+
+if __name__ == '__main__':
     main()

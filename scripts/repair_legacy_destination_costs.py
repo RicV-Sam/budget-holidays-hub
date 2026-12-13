@@ -107,12 +107,23 @@ def finish_claim_repairs(result: str) -> str:
     return result
 
 
+# Preserve reviewed search summaries when applying the earlier cost migration.
+PACKAGE_DESCRIPTIONS = {
+    "Turkey": "Check the airport, coach time and restaurant rules before booking an all-inclusive holiday in Turkey. See a Gatwick example and compare two quotes.",
+    "Cyprus": "Compare Paphos and Protaras all-inclusive holidays from the UK. Check airport transfers, room choices and meal times against two dated Gatwick examples.",
+    "Greece": "Choosing an all-inclusive Greek island holiday? Check room fees, island airports and the meals you will miss. Includes a seven-night Crete example from Gatwick.",
+    "Spain": "Compare all-inclusive trips to Tenerife and mainland Spain. Check room occupancy and transfer costs, then compare seven-night quotes from the UK.",
+    "Portugal": "Compare all-inclusive holidays to Portugal from the UK. Count lunches away from the hotel, check transfers and see a February example in Madeira."
+}
+
+
 def repair_all_inclusive_identity(source: str, name: str) -> str:
     """Keep each dedicated all-inclusive guide distinct from its country guide."""
     if not re.search(r'<link\b[^>]*href="https://budgetholidayshub\.com/guides/cheap-holidays-[^"/]+-all-inclusive-from-uk/"[^>]*rel="canonical"', source):
         return source
     title = f"All-Inclusive {name} From The UK: Compare Resort Quotes"
     description = f"Compare all-inclusive {name} holidays from the UK. Check the resort, room, board, baggage and transfers against current quotes for your party and dates."
+    description = PACKAGE_DESCRIPTIONS.get(name, description)
     result = re.sub(r'<title>[\s\S]*?</title>', lambda _: '<title>' + html.escape(title) + '</title>', source, count=1)
     result = re.sub(r'<h1\b[^>]*>[\s\S]*?</h1>', lambda _: '<h1>' + html.escape(title) + '</h1>', result, count=1)
     result = re.sub(r'<li aria-current="page">[\s\S]*?</li>', lambda _: '<li aria-current="page">' + html.escape(title) + '</li>', result, count=1)

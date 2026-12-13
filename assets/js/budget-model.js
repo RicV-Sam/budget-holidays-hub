@@ -34,6 +34,22 @@ function numeric(value, label, { integer = false, min = 0, max = 1000000 } = {})
   if (!Number.isFinite(number) || number < min || number > max || (integer && !Number.isInteger(number))) throw new Error(`${label}: enter ${integer ? 'a whole number' : 'a number'} between ${min} and ${max}.`);
   return number;
 }
+function poundsToPence(value, label) {
+  const amount = numeric(value, label);
+  const pence = Math.round(amount * 100);
+  if (Math.abs(amount * 100 - pence) > 0.000001) throw new Error(`${label}: use at most two decimal places.`);
+  return pence;
+}
+
+// Extras and quote cover the whole party. A blank quote means no offer to check yet.
+export function spendingLimit({ people, each, extras, quote = '' }) {
+  const count = numeric(people, 'Travellers', { integer: true, min: 1, max: 100 });
+  const capPence = poundsToPence(each, 'Budget per person') * count;
+  const bookingPence = capPence - poundsToPence(extras, 'Extras for everyone');
+  const remainingPence = quote === '' ? null : bookingPence - poundsToPence(quote, 'Package quote');
+  return { people: count, capPence, bookingPence, remainingPence };
+}
+
 export function calculateBudget(budget) {
   const days = numeric(budget.days, 'Trip days', { integer: true, min: 1, max: 365 });
   const nights = numeric(budget.nights, 'Paid nights', { integer: true, max: 365 });
@@ -53,23 +69,22 @@ export function calculateBudget(budget) {
     if (!cost || !STATUSES.includes(cost.status)) throw new Error(`${item.label}: choose a cost status.`);
     let pence = 0;
     if (cost.status === 'known') {
-      const amount = numeric(cost.amount, item.label);
-      if (Math.abs(amount * 100 - Math.round(amount * 100)) > 0.000001) throw new Error(`${item.label}: use at most two decimal places.`);
       const factor = item.basis === 'room-night' ? rooms * nights : item.basis === 'person-day' ? people * days : 1;
-      pence = Math.round(amount * 100) * factor;
+      pence = poundsToPence(cost.amount, item.label) * factor;
     }
     if (cost.status === 'included' && !String(cost.note ?? '').trim()) throw new Error(`${item.label}: say which other entered price includes this cost.`);
     if (cost.status === 'unknown') unknown.push(item.label);
     if (cost.status === 'excluded') excluded.push(item.label);
     return { ...item, status: cost.status, amount: cost.amount, note: String(cost.note ?? ''), pence };
   });
-  if (rows.some(row => row.status === 'included') && !rows.some(row => row.status === 'known')) throw new Error('Included costs: enter at least one covering price as Priced before relying on a total.');
+  const priced = rows.some(row => row.status === 'known');
+  if (rows.some(row => row.status === 'included') && !priced) throw new Error('Included costs: enter at least one covering price as Priced before relying on a total.');
   const subtotalPence = rows.reduce((total, row) => total + row.pence, 0);
   const bufferPence = Math.round(subtotalPence * contingency / 100);
   const totalPence = subtotalPence + bufferPence;
   return { days, nights, rooms, adults, children, ages: ages.map(Number), people, contingency, travelMinutes,
     rows, subtotalPence, bufferPence, totalPence, perPersonPence: totalPence / people,
-    unknown, excluded, complete: unknown.length === 0 };
+    unknown, excluded, priced, complete: priced && unknown.length === 0 };
 }
 export function compareBudgets(first, second, confirmed = false) {
   const a = calculateBudget(first), b = calculateBudget(second);
@@ -81,7 +96,8 @@ export function compareBudgets(first, second, confirmed = false) {
   if (!String(first.terms ?? '').trim() || !String(second.terms ?? '').trim()) reasons.push('Record room, board, baggage and cancellation terms in both quotes.');
   if (['days', 'nights', 'rooms', 'adults', 'children'].some(key => a[key] !== b[key]) || a.ages.join(',') !== b.ages.join(',')) reasons.push('Use the same trip length, room count, party and traveller ages for both quotes.');
   if (first.scope !== second.scope) reasons.push('Use the same budget scope for both quotes.');
-  if (!a.complete || !b.complete) reasons.push('Price every unknown item before comparing complete totals.');
+  if (!a.priced || !b.priced) reasons.push('Enter at least one priced cost in each quote.');
+  if (a.unknown.length || b.unknown.length) reasons.push('Price every unknown item before comparing complete totals.');
   if (a.rows.some((row, index) => (row.status === 'excluded') !== (b.rows[index].status === 'excluded'))) reasons.push('Both quotes must cover the same cost categories.');
   if (a.contingency !== b.contingency) reasons.push('Use the same contingency percentage for both quotes.');
   return { a, b, reasons, comparable: reasons.length === 0, differencePence: reasons.length ? null : a.totalPence - b.totalPence,

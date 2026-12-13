@@ -1,0 +1,59 @@
+{
+  "conditions": "TravelSupermarket displayed these examples for Gatwick departures, seven nights and all-inclusive board. The search forms defaulted to two adults and no children. The price cards did not confirm occupancy or room category. Each page said prices included mandatory fees and taxes. Luggage, transfers, actual room and exact flights unconfirmed. Availability and prices may change. These advertised figures are dated research examples only. They do not confirm a bookable total.",
+  "examples": [
+    {
+      "source": "https://www.travelsupermarket.com/en-gb/holidays/cyprus/all-inclusive/",
+      "checked_utc": "2026-12-13T13:37:43+00:00",
+      "country": "Cyprus",
+      "property": "Akti Beach Village Resort",
+      "departure_date": "2027-08-01",
+      "from_gbp_per_person": 1052,
+      "source_text_sha256": "e45848feb8f834bef6d87b5c2dd23f3d981b7e5bb540fcd0dbb7c54b57041126"
+    },
+    {
+      "source": "https://www.travelsupermarket.com/en-gb/holidays/greece/crete/all-inclusive/",
+      "checked_utc": "2026-12-13T13:37:54+00:00",
+      "country": "Greece",
+      "property": "Hersonissos Village",
+      "departure_date": "2027-08-01",
+      "from_gbp_per_person": 722,
+      "source_text_sha256": "3a5521667423fd5dd7ee69d6286dbb96961df8e7ba52e42d6eb05aba39c154f3"
+    },
+    {
+      "source": "https://www.travelsupermarket.com/en-gb/holidays/spain/all-inclusive/",
+      "checked_utc": "2026-12-13T13:37:42+00:00",
+      "country": "Spain",
+      "property": "Paradise Park Fun Lifestyle Hotel",
+      "departure_date": "2027-06-02",
+      "from_gbp_per_person": 669,
+      "source_text_sha256": "dc4387232de9a0a2afb3bcb29fef684a6fbe5daf0e5a155594f6560f1e793c63"
+    },
+    {
+      "source": "https://www.travelsupermarket.com/en-gb/holidays/cyprus/all-inclusive/",
+      "checked_utc": "2026-12-13T13:37:43+00:00",
+      "country": "Cyprus",
+      "property": "Aliathon Resort",
+      "departure_date": "2027-06-02",
+      "from_gbp_per_person": 1267,
+      "source_text_sha256": "e45848feb8f834bef6d87b5c2dd23f3d981b7e5bb540fcd0dbb7c54b57041126"
+    },
+    {
+      "source": "https://www.travelsupermarket.com/en-gb/holidays/portugal/all-inclusive/",
+      "checked_utc": "2026-12-13T13:37:42+00:00",
+      "country": "Portugal",
+      "property": "Calheta Beach",
+      "departure_date": "2027-02-09",
+      "from_gbp_per_person": 905,
+      "source_text_sha256": "f85567252d36e6655e6ed7149696f11e4e3ad02b8a21fb6a97075460804cb3a4"
+    },
+    {
+      "source": "https://www.travelsupermarket.com/en-gb/holidays/turkey/all-inclusive/",
+      "checked_utc": "2026-12-13T13:37:42+00:00",
+      "country": "Turkey",
+      "property": "Alaiye Resort & Spa Hotel",
+      "departure_date": "2027-08-07",
+      "from_gbp_per_person": 1030,
+      "source_text_sha256": "0fd91f8c7d0570046021fbdbb20faac02bf6b36c03fc1d9964117fd63b4ea854"
+    }
+  ]
+}

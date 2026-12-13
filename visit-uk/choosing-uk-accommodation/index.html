@@ -13,7 +13,7 @@
 <link rel="icon" href="/assets/images/logo.svg" type="image/svg+xml">
 <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#073b4c">
+<meta name="theme-color" content="#102f3c">
 <title>Choosing UK Accommodation: Location and Total Cost</title>
 <meta name="description" content="Compare UK accommodation by full stay cost, airport transfers, daily travel, parking, check-in, family room layout and accessibility.">
 <link rel="canonical" href="https://budgetholidayshub.com/visit-uk/choosing-uk-accommodation/">
@@ -83,20 +83,25 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/css/edition.css">
+<script type="module" src="/assets/js/find-guide.js" defer></script>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
-<nav aria-label="Main navigation" class="site-nav">
-  <div class="nav-inner">
-    <a href="/" class="brand"><span class="brand-icon" aria-hidden="true">&#9992;</span>Budget Holidays Hub</a>
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/visit-uk/" aria-current="page">Visit the UK</a>
-      <a href="/guides/">Holidays from the UK</a>
+<nav aria-label="Main navigation" class="site-nav" data-edition>
+  <div class="mast">
+    <a class="headword" href="/"><img src="/assets/images/logo.svg" width="52" height="45" alt=""><span>Budget Holidays Hub</span></a>
+    <div class="editions">
+      <a href="/visit-uk/">Visit Britain</a>
+      <a href="/guides/">Holidays abroad</a>
+      <a href="/calculator/">Calculator</a>
       <a href="/planner/">Planner</a>
-      <a href="/how-we-research/">Research</a>
-      <a href="/about/">About</a>
+      <a href="/#notes">Field notes</a>
     </div>
+    <a class="open-finder" href="/guides/#guide-search" aria-label="Search guides">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" stroke="currentColor" stroke-width="1.9" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <span>Search guides</span>
+    </a>
   </div>
 </nav>
 
@@ -112,19 +117,27 @@
 <section id="room-details"><h2>Does the room actually fit the stay?</h2><p>Check the booked room category, not just the hotel's general facilities. Confirm the number of real beds, sofa beds or cots, whether connecting rooms are guaranteed, and the occupancy rules for your children's ages. Request confirmation of anything essential before paying a non-refundable rate.</p><p>For self-catering, ask what cooking facilities, fridge space, utensils and laundry are actually provided. Compare grocery savings with the location and any extra fees. See <a href="/visit-uk/supermarkets-for-tourists/">food shopping for your accommodation facilities</a>.</p><p>For access requirements, request the property's detailed accessibility guide and confirm the specific room: entrance steps, lift dimensions where relevant, bathroom layout, bed access and any equipment you need. VisitEngland promotes detailed descriptions, measurements and photos so visitors can judge suitability themselves. <a href="https://www.visitbritain.org/business-advice/make-your-business-accessible-and-inclusive/providing-accessibility-information" rel="noopener noreferrer">VisitEngland: detailed accessibility information</a>. A general “accessible” filter is a starting point.</p></section>
 <section id="parking-arrival"><h2>Parking and check-in can change the decision</h2><p>Confirm whether parking is on site, reserved or first-come-first-served, and whether it belongs to another operator. Ask about height restrictions, overnight charges, entry/exit rules and vehicle registration. “Parking nearby” does not guarantee a space when you arrive.</p><p>Check the booking's arrival window, luggage-storage arrangements and late check-in procedure. Supplier conditions differ: Premier Inn's published terms include a 3pm standard check-in and advance notification for arrivals after 11pm. <a href="https://www.premierinn.com/gb/en/terms/booking-terms-and-conditions.html" rel="noopener noreferrer">Premier Inn: booking terms</a>. Ask your own property for its rules and use the <a href="/visit-uk/first-24-hours-in-the-uk/">first-day arrival checklist</a>.</p><p>If a city stay comes before a rural trip, compare collecting your <a href="/visit-uk/car-hire-and-driving-in-the-uk/">rental car later</a> rather than paying to park it unused.</p></section>
 <section id="one-base"><h2>Is changing hotels worth it?</h2><p>Compare the travel saved with the effort of packing, checking out, storing bags, transferring and checking in again. One well-placed base may work better for short stays; a second base can make sense when it removes repeated long return journeys. The <a href="/visit-uk/uk-itinerary-7-days-without-car/">London and York itinerary</a> shows one existing two-base example.</p><p>For a documented day-out perspective, our <a href="/visit-uk/lands-end-cornwall-on-a-budget/">Land's End field guide</a> includes original photography from the recorded August 2026 visit. It helps explain why the approach to a destination matters. It is not an accommodation inspection or an accessibility assessment.</p></section><section id="sources"><h2>Sources and review scope</h2><p>Official and operator sources checked on 15 September 2026. This is desk research and practical planning advice; quoted supplier examples are not rules for every provider. Check your own booking and live operational information before travelling.</p><ul><li><a href="https://www.premierinn.com/gb/en/terms/booking-terms-and-conditions.html" rel="noopener noreferrer">Premier Inn: booking terms</a></li><li><a href="https://www.visitbritain.org/business-advice/make-your-business-accessible-and-inclusive/providing-accessibility-information" rel="noopener noreferrer">VisitEngland: detailed accessibility information</a></li><li><a href="https://tfl.gov.uk/transport-accessibility/wheelchair-access-and-avoiding-stairs" rel="noopener noreferrer">TfL: wheelchair access and avoiding stairs</a></li></ul></section><p><a class="back-link" href="/visit-uk/">Back to the UK planning hub</a></p></article></main>
-<footer class="site-footer">
-  <a href="/" class="brand"><span class="brand-icon" aria-hidden="true">&#9992;</span>Budget Holidays Hub</a>
-  <nav aria-label="Footer navigation">
-    <a href="/visit-uk/" aria-current="page">Visit the UK</a>
-    <a href="/guides/">Holidays from the UK</a>
-    <a href="/about/">About</a>
-    <a href="/how-we-research/">Research</a>
-    <a href="/editorial-standards/">Standards</a>
-    <a href="/privacy/">Privacy</a>
-    <a href="/terms/">Terms</a>
-    <a href="/contact/">Contact</a>
-  </nav>
-  <p>&copy; 2026 Budget Holidays Hub &middot; UK travel advice from a local perspective</p>
+<footer class="site-footer" data-edition>
+  <div class="colophon">
+    <div><a href="/" class="press-title">Budget Holidays Hub</a><p>Travel guides and field notes by <a href="/about/#ric-vallaro">Ric Vallaro</a>.</p></div>
+    <nav aria-label="Planning tools and guides">
+      <a href="/visit-uk/">Visit Britain</a>
+      <a href="/guides/">Holidays from the UK</a>
+      <a href="/calculator/">Budget calculator</a>
+      <a href="/planner/">Compare quotes</a>
+    </nav>
+    <nav aria-label="About the site">
+      <a href="/about/">About</a>
+      <a href="/how-we-research/">How we research</a>
+      <a href="/editorial-standards/">Editorial standards</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <nav aria-label="Site policies">
+      <a href="/affiliate-disclosure/">Affiliate disclosure</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>

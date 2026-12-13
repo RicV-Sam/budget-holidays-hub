@@ -13,36 +13,46 @@ function editor(prefix, heading, preset = 'blank') {
   const b = preset === 'uk' ? ukExample() : { days: 7, nights: 6, rooms: 1, adults: 2, children: 0, scope: 'Whole holiday', costs: {} };
   return `<section class="budget-editor" data-budget-editor data-preset="${preset}">
 <h3>${heading}</h3>
-<p class="budget-instructions">Use your own quotes in GBP. Daily costs apply to <strong>every adult and child</strong>; no child discounts are assumed. Enter actual party ticket quotes on the whole-party lines. A room rate is multiplied by rooms and paid nights. Changing dates or travellers does not reprice whole-party quotes: replace those amounts for the new trip.</p>
 <div class="budget-fields">
-<fieldset><legend>Trip and quote details</legend><div class="budget-grid">
-${input(prefix, 'name', 'Quote / trip name', '')}
-${input(prefix, 'dates', 'Travel dates', '', { hint: 'For example: 2–9 June 2027. Use identical wording in both quotes when comparing.' })}
-${input(prefix, 'quoteDate', 'Quote checked date', '', { hint: 'Record when the quote was available; prices can change.' })}
+<div class="budget-actions budget-presets" data-enhanced hidden>
+${prefix === 'quote-b' ? '<button type="button" data-action="copy">Copy trip details from A</button>' : ''}
+<button type="button" data-action="uk">UK example for two</button>
+<button type="button" data-action="solo">UK solo example</button>
+</div>
+<p class="budget-instructions">${prefix === 'quote-b' ? 'Copy the dates, route, party, rooms, scope and contingency, then enter B’s own prices and terms. ' : ''}Loading an example replaces this quote. Save your figures as a CSV first if you need them.</p>
+<details class="budget-panel" data-trip>
+<summary>Trip and quote details <span data-party></span></summary>
+<p>Use GBP. Daily rates apply to every traveller, including children. Check whole-party quotes again after changing the dates or party size. These amounts stay as you entered them.</p>
+<div class="budget-grid">
+${input(prefix, 'name', 'Quote / trip name', b.name ?? '')}
+${input(prefix, 'dates', 'Travel dates', '', { hint: 'Try 2–8 June 2027. Use identical dates in both quotes.' })}
+${input(prefix, 'quoteDate', 'Quote checked date', '', { hint: 'When did you see this price?' })}
 ${input(prefix, 'route', 'Route and departure airport / station', '')}
 <div class="budget-field"><label for="${prefix}-scope">Budget scope</label><select id="${prefix}-scope" data-field="scope"><option${b.scope === 'Whole holiday' ? ' selected' : ''}>Whole holiday</option><option${b.scope === 'UK ground budget' ? ' selected' : ''}>UK ground budget</option></select></div>
 ${input(prefix, 'days', 'Trip days', b.days, { type: 'number', min: 1, max: 365, step: 1 })}
 ${input(prefix, 'nights', 'Paid nights', b.nights, { type: 'number', min: 0, max: 365, step: 1 })}
-${input(prefix, 'rooms', 'Rooms paid for each night', b.rooms, { type: 'number', min: 1, max: 100, step: 1 })}
+${input(prefix, 'rooms', 'Rooms per night', b.rooms, { type: 'number', min: 1, max: 100, step: 1 })}
 ${input(prefix, 'adults', 'Adults (18+)', b.adults, { type: 'number', min: 1, max: 100, step: 1 })}
 ${input(prefix, 'children', 'Children (0–17)', b.children, { type: 'number', min: 0, max: 99, step: 1 })}
-${input(prefix, 'ages', 'Child ages at travel, separated by commas', '', { hint: 'One age per child, for example 4, 10. Ages record the party; they do not change prices.' })}
+${input(prefix, 'ages', 'Child ages at travel, separated by commas', '', { hint: 'One age per child, e.g. 4, 10. Check each fare yourself.' })}
 ${input(prefix, 'travelMinutes', 'Total travel time, minutes (optional)', '', { type: 'number', min: 0, max: 100000, step: 1, hint: 'Include both directions and transfers. Time is shown separately from money.' })}
 ${input(prefix, 'contingency', 'Optional contingency (%)', 0, { type: 'number', min: 0, max: 100, step: '0.01', hint: 'Applied once to the known subtotal only.' })}
 </div>
 ${input(prefix, 'terms', 'Room type, board, baggage and cancellation terms', '', { hint: 'Record what is included, room occupancy, arrival times and any non-refundable restrictions.' })}
-</fieldset>
-<fieldset><legend>Enter each cost once</legend>
-<p>Choose <strong>Priced</strong> for a quote or your stated allowance, including a genuine £0 cost. Leave missing prices <strong>Unknown</strong>. Use <strong>Included elsewhere</strong> only when another entered price already covers the item and name that price in the note. <strong>Outside scope</strong> is excluded from this budget and still needs separate consideration.</p>
-<p>If a package quote includes flights and accommodation, enter its whole-party total on Flights / main transport, mark Accommodation Included elsewhere and note the package. For split stays, divide the total room bill by rooms × nights to enter an equivalent room-night rate; record the actual split in the note.</p>
+</details>
+<details class="budget-panel" data-prices>
+<summary>Enter costs <span data-progress></span></summary>
+<p>Choose <strong>Priced</strong> to enter a cost, including a real £0. Keep missing prices <strong>Unknown</strong>. <strong>Outside scope</strong> leaves an item out of the total.</p>
+<details class="budget-help"><summary>Package holidays and split stays</summary>
+<p>For a package, enter the total for everyone under Flights / main transport. Set any costs it covers to <strong>Included elsewhere</strong> and name the package in each note. For multiple hotels, divide the room bill by the total room nights and record the split below.</p></details>
 <div class="budget-costs">${COST_ITEMS.map(item => {
   const cost = b.costs[item.id] ?? { status: 'unknown', amount: '', note: '' };
-  return `<div class="budget-cost" data-cost="${item.id}"><h4>${item.label}</h4><p class="budget-unit">${item.unit}</p><div class="budget-cost-controls"><div class="budget-field"><label for="${prefix}-${item.id}-status">${item.label}: status</label><select id="${prefix}-${item.id}-status" data-cost-field="status"><option value="unknown"${cost.status === 'unknown' ? ' selected' : ''}>Unknown</option><option value="known"${cost.status === 'known' ? ' selected' : ''}>Priced</option><option value="included">Included elsewhere</option><option value="excluded"${cost.status === 'excluded' ? ' selected' : ''}>Outside scope</option></select></div><div class="budget-field"><label for="${prefix}-${item.id}-amount">${item.label}: amount (GBP)</label><input id="${prefix}-${item.id}-amount" data-cost-field="amount" type="number" min="0" max="1000000" step="0.01" value="${cost.amount}"${cost.status !== 'known' ? ' disabled' : ''}></div><div class="budget-field budget-note"><label for="${prefix}-${item.id}-note">${item.label}: source / inclusion note</label><input id="${prefix}-${item.id}-note" data-cost-field="note" type="text" value="${esc(cost.note)}"></div></div></div>`;
-}).join('\n')}</div></fieldset>
+  return `<div class="budget-cost" data-cost="${item.id}"><h4>${item.label}</h4><p class="budget-unit">${item.unit}</p><div class="budget-cost-controls"><div class="budget-field"><label for="${prefix}-${item.id}-status"><span class="budget-sr">${item.label} </span>Status</label><select id="${prefix}-${item.id}-status" data-cost-field="status"><option value="unknown"${cost.status === 'unknown' ? ' selected' : ''}>Unknown</option><option value="known"${cost.status === 'known' ? ' selected' : ''}>Priced</option><option value="included">Included elsewhere</option><option value="excluded"${cost.status === 'excluded' ? ' selected' : ''}>Outside scope</option></select></div><div class="budget-field"><label for="${prefix}-${item.id}-amount"><span class="budget-sr">${item.label} </span>Amount (£)</label><input id="${prefix}-${item.id}-amount" data-cost-field="amount" inputmode="decimal" type="number" min="0" max="1000000" step="0.01" value="${cost.amount}"${cost.status !== 'known' ? ' disabled' : ''}></div><div class="budget-field budget-note"><label for="${prefix}-${item.id}-note"><span class="budget-sr">${item.label} </span>Source or inclusion note</label><input id="${prefix}-${item.id}-note" data-cost-field="note" type="text" value="${esc(cost.note)}"></div></div></div>`;
+}).join('\n')}</div></details>
 </div>
-<div class="budget-actions" data-enhanced hidden><button type="button" data-action="calculate" class="budget-primary">Update budget</button><button type="button" data-action="uk">Load UK ground example</button><button type="button" data-action="reset">Clear this quote</button><button type="button" data-action="export">Download this quote (CSV)</button></div>
+<div class="budget-actions" data-enhanced hidden><button type="button" data-action="calculate" class="budget-primary">Update budget</button><button type="button" data-action="export">Save CSV</button><button type="button" data-action="reset">Clear quote</button></div>
 <p class="budget-error" role="alert" tabindex="-1" data-error></p>
-<div data-result class="budget-result" aria-live="polite" aria-atomic="true"><p>With JavaScript enabled, update the budget to see your known subtotal, missing prices and equal per-person share. The printable worksheet and worked example below also work without JavaScript.</p></div>
+<div data-result class="budget-result" aria-live="polite" aria-atomic="true"><p>Open the sections above to enter details and costs. Choose Update budget to see the breakdown.</p></div>
 </section>`;
 }
 function example() {
@@ -64,14 +74,14 @@ async function replace(relative, marker, html) {
   const generated = source.replace(expression, `<!-- ${marker}:start -->\n${html}\n<!-- ${marker}:end -->`);
   if (checkOnly) {
     if (generated !== source) throw new Error(`Stale ${marker} in ${relative}; run node scripts/build-budget-tools.mjs`);
-  } else await writeFile(target, generated);
+  } else if (generated !== source) await writeFile(target, generated);
 }
 await replace('calculator/index.html', 'budget-tool', editor('calc', 'Your holiday budget'));
 await replace('calculator/index.html', 'budget-example', example());
 await replace('calculator/index.html', 'budget-worksheet', worksheet());
-await replace('planner/index.html', 'budget-comparison', `${editor('quote-a', 'Quote A')}${editor('quote-b', 'Quote B')}<div class="budget-compare-actions" data-enhanced hidden><p><label class="budget-checkbox"><input type="checkbox" data-comparable> I have checked matching dates, party, journey endpoints, room occupancy, board, baggage, transfers and cancellation terms. Any differences are recorded in the quote notes.</label></p><button type="button" class="budget-primary" data-compare>Compare the two quotes</button><div data-comparison aria-live="polite" aria-atomic="true"></div></div>`);
+await replace('planner/index.html', 'budget-comparison', `${editor('quote-a', 'Quote A')}${editor('quote-b', 'Quote B')}<div class="budget-compare-actions" data-enhanced hidden><p><label class="budget-checkbox"><input type="checkbox" data-comparable> I’ve matched the dates, travellers, route, room, meals, bags, transfers and cancellation terms.</label></p><button type="button" class="budget-primary" data-compare>Compare the two quotes</button><div data-comparison aria-live="polite" aria-atomic="true" tabindex="-1"></div></div>`);
 await replace('planner/index.html', 'budget-worksheet', worksheet());
-await replace('visit-uk/uk-trip-cost-7-days/index.html', 'budget-tool', `<details class="budget-inline-tool"><summary>Edit the seven-day UK ground budget</summary>${editor('uk', 'Adapt the UK ground example', 'uk')}</details>`);
+await replace('visit-uk/uk-trip-cost-7-days/index.html', 'budget-tool', `${editor('uk', 'Your detailed UK budget', 'uk')}`);
 await replace('visit-uk/uk-trip-cost-7-days/index.html', 'budget-example', example());
 if (!checkOnly) await mkdir(path.join(root, 'assets/downloads'), { recursive: true });
 const blankRows = [['Holiday budget worksheet (GBP)'], ['Dates', ''], ['Quote checked date', ''], ['Days', ''], ['Paid nights', ''], ['Rooms', ''], ['Adults', ''], ['Children and ages', ''], ['Route / airport', ''], ['Room / board / baggage / cancellation terms', ''], ['Category', 'Unit', 'Status: priced / unknown / included / excluded', 'Entered GBP', 'Whole-party GBP', 'Source / inclusion note'], ...COST_ITEMS.map(item => [item.label, item.unit, 'unknown', '', '', '']), ['Known subtotal GBP', ''], ['Optional contingency %', ''], ['Contingency GBP', ''], ['Party total GBP', ''], ['Equal share per traveller GBP', ''], ['Unknown items still to price', ''], ['Items outside scope', ''], ['Travel time total minutes (both directions)', ''], ['Formula', 'Accommodation × rooms × nights; meals and local transport × all travellers × days; other lines are whole-party totals. Add contingency once to known subtotal. No automatic child discounts.']];
@@ -81,5 +91,11 @@ if (checkOnly) {
   // Git may check text out as LF on Linux or CRLF on Windows. Compare the
   // worksheet content without treating that transport difference as stale data.
   if ((await readFile(csvPath, 'utf8')).replaceAll('\r\n', '\n') !== csv.replaceAll('\r\n', '\n')) throw new Error('Stale blank worksheet; run node scripts/build-budget-tools.mjs');
-} else await writeFile(csvPath, csv);
+} else {
+  const existing = await readFile(csvPath, 'utf8').catch(error => {
+    if (error.code !== 'ENOENT') throw error;
+    return '';
+  });
+  if (existing.replaceAll('\r\n', '\n') !== csv.replaceAll('\r\n', '\n')) await writeFile(csvPath, csv);
+}
 console.log(checkOnly ? 'Static budget controls, UK examples and blank CSV match the shared model.' : 'Generated static budget controls, UK examples and blank CSV worksheet.');
